@@ -8,7 +8,7 @@ const PLACES = {
   vanity: { scene: vanityHtml, actor: ['mirror', 640, 308, 1.02], drift: 'bubble' },
   winter: { scene: winterHtml, actor: ['cafe', 610, 318, 1.02], drift: 'snow' },
   studio: { scene: studioHtml, actor: ['yoga', 690, 302, 1.05], drift: 'glow' },
-  park: { scene: parkHtml, actor: ['friends', 670, 318, 1], drift: 'balloon' },
+  park: { scene: parkHtml, actor: ['runners', 664, 322, 1], drift: 'balloon' },
   roof: { scene: roofHtml, actor: ['date', 648, 308, 1], drift: 'glow' },
   ride: { scene: rideHtml, actor: ['bike', 700, 318, 1.05], drift: 'petal' },
 };
@@ -26,7 +26,7 @@ const placeOf = (tab, group = 0) => PLACE_OF_TAB[tab][group];
 const placeHtml = (place) => {
   const { scene, actor } = PLACES[place];
   const [name, x, y, scale] = actor;
-  return `<div class="street" aria-hidden="true"><svg viewBox="0 0 1200 ${PLACE_HEIGHT}">${scene()}</svg>${actorHtml(name, x, y, scale, PLACE_HEIGHT)}</div>`;
+  return `<div class="street"><svg aria-hidden="true" viewBox="0 0 1200 ${PLACE_HEIGHT}">${scene()}</svg>${actorHtml(name, x, y, scale, PLACE_HEIGHT)}</div>`;
 };
 
 const DRIFT = {

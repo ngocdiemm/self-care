@@ -67,7 +67,8 @@ const parkHtml =
     ],
     ([x, tone]) => at(x, 268, tree(tone), 1.3),
   )}
-  ${at(960, 284, swing)}${at(400, 306, picnic)}${many([600, 900, 1040, 220, 40, 1220], (x, i) => at(x, 312 + (i % 2) * 14, flowers))}
+  <path fill="#f4cba8" d="M${-EDGE} 304Q300 292 760 304T1650 300V332Q1200 340 760 334T${-EDGE} 334Z"/><path fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="26 22" opacity=".8" d="M${-EDGE} 319Q300 308 760 319T1650 316"/>
+  ${at(960, 284, swing)}${at(380, 292, picnic, 0.8)}${many([600, 900, 1040, 220, 40, 1220], (x, i) => at(x, 292 + (i % 2) * 6, flowers, 0.85))}
   ${lightString(560, 170, 1130, 166, 60)}${lightString(90, 166, 560, 170, 60)}${at(620, 70, kite, 0.8)}${at(1050, 60, kite, 0.7)}`;
 
 /* A park in winter: snow on everything, camellias in bloom, and the cafe between the trees */

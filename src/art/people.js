@@ -174,48 +174,36 @@ const cooking = `<path fill="#b0764f" d="M-62 -66H-8V-58H-62ZM-56 -58H-50L-54 0H
   <path fill="#fff" d="M226 -96H278L272 -101H232Z"/><g fill="#e8a552" stroke="#ffd894" stroke-width="2"><rect x="234" y="-108" width="36" height="7" rx="3.500"/><rect x="236" y="-115" width="33" height="7" rx="3.500"/></g><circle cx="252" cy="-119" r="4.500" fill="#e8566f"/>
   <g class="rising" fill="#ff7fa8">${at(156, -196, `<path d="${HEART_PATH}"/>`, 1.3)}${at(174, -216, `<path d="${HEART_PATH}"/>`, 0.8)}</g>`;
 
-/* Standing poses are 230 tall, with the shoulders at y = -160 and the hips at y = -112 */
-const mirror = (html) => `<g transform="translate(100 0) scale(-1 1)">${html}</g>`;
-const standing = ({ hair, head, skin, leg, arms, clothes }) => `${at(50, -200, hair, HEAD)}
-  <g class="kick-1">${leg}</g><g class="kick-2">${mirror(leg)}</g>
-  <path fill="${skin}" d="M43 -186H57V-160H43Z"/>${arms}${clothes}${at(50, -200, head, HEAD)}`;
-
-const arm = (color, skin, path, hand) =>
-  `<path fill="none" stroke="${color}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" d="${path}"/><circle cx="${hand[0]}" cy="${hand[1]}" r="6" fill="${skin}"/>`;
-const armUp = (color, skin) => arm(color, skin, 'M34 -160Q15 -166 5 -196', [3, -206]);
-const armOut = (color, skin) => arm(color, skin, 'M66 -160Q86 -166 101 -185', [106, -192]);
-
+/* Standing people are 230 tall, with the shoulders at y = -160 and the hips at y = -112 */
 const torso = (color) =>
   `<path fill="${color}" d="M36 -112L36 -136 29 -158Q32 -168 44 -169H56Q68 -168 71 -158L64 -136 64 -112Z"/>`;
-const sneaker =
-  '<path fill="#fff" d="M20 -12H42V0H14Q12 -8 20 -12Z"/><path fill="#ff9fc6" d="M14 -1H42V3H14Z"/>';
 
-/* a short varsity jacket over a white tee, wide jeans */
-const jacketSide =
-  '<path fill="#ff9fc6" d="M43 -169Q31 -168 27 -158L32 -136 31 -114H45L47 -138Z"/><path stroke="#fff" stroke-width="3" d="M31 -117H45"/>';
-const girlLook = {
-  hair: looseHair,
-  head: girlHead(happyFace, hairClips),
-  skin: SKIN,
-  leg: `${sneaker}<path fill="#8fb4ec" d="M33 -116H53L47 -7H15Z"/><path stroke="#6a90cf" stroke-width="2" d="M36 -104L25 -10M16 -14H46"/>`,
-  arms: `<g class="wave-1">${armUp('#fff0f6', SKIN)}</g>${armOut('#fff0f6', SKIN)}`,
-  clothes: `${torso('#fff')}<path fill="#8fb4ec" d="M36 -120H64L67 -100H33Z"/><path stroke="#6a90cf" stroke-width="2" d="M35 -112H65"/>${at(50, -167, neckline(SKIN))}${jacketSide}${mirror(jacketSide)}`,
-};
+/* A leg that runs: the knee bends inside the swing of the hip. Hip at (0, 0), facing right. */
+const runningLeg = (order, skin, shorts, shoe) =>
+  `<g class="thigh ${order}"><path stroke="${skin}" stroke-width="15" stroke-linecap="round" d="M0 0V48"/><g transform="translate(0 48)"><g class="shin ${order}"><path stroke="${skin}" stroke-width="12" stroke-linecap="round" d="M0 0V44"/><path stroke="#fff" stroke-width="13" d="M0 32V46"/><path fill="${shoe}" d="M-9 43H8Q12 50 23 52V57H-9Z"/><path fill="#fff" d="M-10 56H24V60H-10Z"/></g></g><path stroke="${shorts}" stroke-width="23" stroke-linecap="round" d="M0 0V17"/></g>`;
+const runningArm = (order, skin) =>
+  `<g class="swing ${order}"><path fill="none" stroke="${skin}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="M0 0L-7 28 17 36"/><circle cx="19" cy="36" r="6.500" fill="${skin}"/></g>`;
+const sweat = (x, y) => `<path class="sweat" fill="#a9e4ff" d="M${x} ${y}q5 7 0 9 -5 -2 0 -9Z"/>`;
+const sweatband = (color) =>
+  `<path fill="${color}" d="M-26 -17Q0 -28 26 -17L27 -10Q0 -21 -27 -10Z"/>${earrings}`;
 
-/* a mint sweatshirt and a long denim skirt */
-const friendLook = {
-  hair: friendHair,
-  head: friendHead,
-  skin: FRIEND_SKIN,
-  leg: `<path stroke="${FRIEND_SKIN}" stroke-width="9" d="M41 -60L35 -5"/><path stroke="#fff" stroke-width="10" d="M37 -22L35 -8"/>${sneaker}`,
-  arms: `<g class="wave-2">${mirror(armUp('#7fdcc4', FRIEND_SKIN))}</g>${mirror(armOut('#7fdcc4', FRIEND_SKIN))}`,
-  clothes: `<path fill="#5c78c4" d="M34 -122H66Q74 -104 77 -44 50 -36 23 -44 26 -104 34 -122Z"/><path stroke="#fff" stroke-width="1.600" stroke-dasharray="4 3" opacity=".7" d="M50 -112V-42"/><path fill="#9aeed8" d="M33 -110L33 -136 28 -158Q31 -168 44 -169H56Q69 -168 72 -158L67 -136 67 -110Z"/><path stroke="#7fdcc4" stroke-width="5" d="M33 -112H67"/><path fill="none" stroke="#7fdcc4" stroke-width="4" d="M41 -169Q50 -158 59 -169"/>${at(50, -138, `<path fill="#fff" d="${HEART_PATH}"/>`, 1.3)}`,
-};
+const jogger = `<ellipse class="shadow" cx="60" cy="2" rx="48" ry="6" fill="${DARK}" opacity=".28"/><g class="jog">${at(62, -200, ponytail, HEAD)}
+  ${at(66, -156, runningArm('second', '#efbd9d'))}${at(60, -110, runningLeg('second', '#efbd9d', '#2f3f8f', '#ff9a4d'))}${at(56, -110, runningLeg('first', SKIN, '#4557b8', '#ff7f9d'))}
+  <path fill="${FAIR}" d="M54 -186H69V-158H54Z"/><path fill="#ff7f9d" d="M42 -112L41 -140 37 -156Q42 -167 53 -168 61 -160 70 -168 80 -166 84 -156L78 -138 77 -112Z"/><path stroke="#fff" stroke-width="4" d="M42 -128H78"/><path fill="#4557b8" d="M41 -118H78L80 -100H38Z"/><path stroke="#fff" stroke-width="2.500" d="M41 -114H78"/>
+  ${at(48, -154, runningArm('first', SKIN))}<g transform="rotate(4 62 -180)">${at(62, -200, girlHead(happyFace, sweatband('#8feae2')), HEAD)}</g>${sweat(30, -204)}${sweat(24, -190)}</g>`;
 
-/** Two friends dancing hand in hand. 250 wide, 250 tall. */
-const twoFriends = `<ellipse class="shadow" cx="125" cy="2" rx="100" ry="7" fill="${DARK}" opacity=".3"/><g class="jump">
-  ${at(20, 0, `<g class="lean-1">${standing(girlLook)}</g>`)}
-  ${at(130, 0, `<g class="lean-2">${standing(friendLook)}</g>`)}</g>`;
+/* she drinks, and dabs her forehead with one end of the towel round her neck */
+const drinker = `<ellipse cx="50" cy="2" rx="42" ry="6" fill="${DARK}" opacity=".28"/>${at(50, -200, friendHair, HEAD)}
+  <path fill="none" stroke="${FRIEND_SKIN}" stroke-width="14" stroke-linecap="round" d="M41 -100L36 -14M59 -100L66 -14"/><path stroke="#fff" stroke-width="15" d="M37 -30L36 -10M64.500 -30L66 -10"/><path fill="#8d6bdc" d="M16 -11H43V-1H14Q12 -8 16 -11ZM59 -11H86Q90 -8 88 -1H59Z"/><path fill="#fff" d="M13 -2H43V3H13ZM59 -2H89V3H59Z"/>
+  <path fill="#3b9a92" d="M34 -120H66L75 -78H53L50 -92 47 -78H25Z"/><path stroke="#fff" stroke-width="2.500" d="M34 -116H66M30 -98L27 -80M70 -98L73 -80"/><path fill="${FRIEND_SKIN}" d="M43 -186H57V-160H43Z"/>
+  <path fill="#ffd166" d="M35 -116L35 -138 29 -158Q32 -168 44 -169 50 -160 56 -169 68 -168 71 -158L65 -138 65 -116Z"/><path stroke="#fff" stroke-width="4" d="M35 -132H65"/>
+  ${at(50, -200, friendFace(calmFace), HEAD)}
+  <path fill="#fff" d="M30 -170Q50 -150 70 -170L76 -160 72 -116H58L62 -156Q50 -146 38 -156Z"/><path stroke="#ff9fc6" stroke-width="3" d="M59 -124H73M59 -130H73"/>
+  <g class="sip"><g transform="rotate(38 58 -186)"><rect x="50" y="-222" width="17" height="33" rx="5" fill="#bfeaff"/><rect x="50" y="-222" width="17" height="19" rx="5" fill="#5fb8f0"/><rect x="54" y="-190" width="9" height="7" rx="2" fill="#ff7f9d"/></g><path fill="none" stroke="${FRIEND_SKIN}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="M68 -157L96 -160 80 -200"/><circle cx="79" cy="-203" r="6.500" fill="${FRIEND_SKIN}"/></g>
+  <g class="dab"><path fill="#fff" d="M30 -170L40 -160 24 -178 34 -206 22 -214 8 -204 14 -178Z"/><path stroke="#ff9fc6" stroke-width="3" d="M13 -200L30 -204"/><path fill="none" stroke="${FRIEND_SKIN}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="M32 -157L4 -154 17 -192"/><circle cx="18" cy="-195" r="6.500" fill="${FRIEND_SKIN}"/></g>${sweat(90, -226)}`;
+
+/** Jogging in the park: one runs, one has a water break. 270 wide, 250 tall. */
+const runners = jogger + at(150, 0, drinker);
 
 /** He plays the grand piano in a suit; she stands beside him in red silk, clapping. 350 wide, 240 tall. */
 const redSilk = `${at(50, -200, looseHair, HEAD)}<path fill="#c9223f" d="M34 -6H46V2H43L41 -2 26 2Q24 -2 34 -6ZM54 -6H66Q76 -2 74 2L59 -2 57 2H54Z"/><path fill="${SKIN}" d="M43 -186H57V-160H43Z"/>${torso(SKIN)}
@@ -239,25 +227,33 @@ const pianist = `<path fill="#5b3a56" d="M84 -46H164V-36H84ZM92 -36H100V0H92ZM14
   <g transform="rotate(4 121 -140)">${at(121, -148, boyHead, 0.88)}</g></g>`;
 const recital = `<ellipse cx="50" cy="0" rx="44" ry="5" fill="${DARK}" opacity=".25"/><ellipse cx="230" cy="0" rx="130" ry="6" fill="${DARK}" opacity=".25"/>${redSilk}${grandPiano}${pianist}`;
 
-/* Who is in the picture: the drawing and the frame around it */
+/* Who is in the picture: the drawing, the frame around it, and where
+   the speech bubble of each person points */
 const PEOPLE = {
-  film: { html: filmGirl, box: '-60 -200 230 210' },
-  recital: { html: recital, box: '-6 -246 362 254' },
-  yoga: { html: yogaGirl, box: '-10 -204 180 214' },
-  date: { html: starryDate, box: '-10 -204 300 214' },
-  study: { html: studyGirl, box: '-4 -210 350 216' },
-  cafe: { html: cafeGirl, box: '-4 -190 268 196' },
-  mirror: { html: mirrorGirl, box: '-4 -196 268 202' },
-  bike: { html: bikeGirl, box: '-8 -230 206 240' },
-  cooking: { html: cooking, box: '-70 -250 470 256' },
-  friends: { html: twoFriends, box: '-10 -260 270 274' },
+  film: { html: filmGirl, box: '-60 -200 230 210', talk: { mia: [80, -186], mochi: [-28, -44] } },
+  recital: { html: recital, box: '-6 -246 362 254', talk: { mia: [50, -238], leo: [125, -190] } },
+  yoga: { html: yogaGirl, box: '-10 -204 180 214', talk: { mia: [80, -188] } },
+  date: { html: starryDate, box: '-10 -204 300 214', talk: { mia: [76, -186], leo: [200, -190] } },
+  study: { html: studyGirl, box: '-4 -210 350 216', talk: { mia: [170, -202] } },
+  cafe: { html: cafeGirl, box: '-4 -190 268 196', talk: { mia: [130, -174], mochi: [24, -46] } },
+  mirror: { html: mirrorGirl, box: '-4 -196 268 202', talk: { mia: [130, -196] } },
+  bike: { html: bikeGirl, box: '-8 -230 206 240', talk: { mia: [104, -220] } },
+  cooking: {
+    html: cooking,
+    box: '-70 -250 470 256',
+    talk: { mia: [84, -220], leo: [226, -228], mochi: [-36, -126] },
+  },
+  runners: { html: runners, box: '-20 -260 280 270', talk: { mia: [62, -240], suri: [200, -244] } },
 };
 
 /** People live in their own small picture, so that their movement stays cheap.
     x and y are the ground point in a scene of the given height, 1200 wide. */
 const actorHtml = (name, x, y, scale, height) => {
-  const { html, box } = PEOPLE[name];
-  const [, top, width, tall] = box.split(' ').map(Number);
+  const { html, box, talk: heads } = PEOPLE[name];
+  const [left, top, width, tall] = box.split(' ').map(Number);
   const below = (tall + top) * scale;
-  return `<div class="actor ${name}" style="left:${(x / 12).toFixed(2)}%;bottom:${(((height - y - below) / height) * 100).toFixed(2)}%;width:${((width * scale) / 12).toFixed(2)}%"><svg viewBox="${box}">${html}</svg></div>`;
+  const bubbles = Object.entries(heads).map(([who, [headX, headY]]) =>
+    talkBubbleHtml(who, ((headX - left) / width) * 100, ((headY - top) / tall) * 100),
+  );
+  return `<div class="actor ${name}" style="left:${(x / 12).toFixed(2)}%;bottom:${(((height - y - below) / height) * 100).toFixed(2)}%;width:${((width * scale) / 12).toFixed(2)}%"><svg viewBox="${box}" aria-hidden="true">${html}</svg>${bubbles.join('')}</div>`;
 };

@@ -11,6 +11,8 @@ Web self-care bằng tiếng Anh cho phụ nữ tự tin, hiện đại. Bối c
 
 Mỗi bài có 4 lời khuyên, một câu để tự nói với mình và một việc nhỏ để làm trong tối nay. Bài có thể lưu lại ở tab **Saved**. Dữ liệu chỉ nằm trong trình duyệt.
 
+Bấm vào bong bóng trên đầu nhân vật để trò chuyện với Mia, Leo, Suri hoặc chú mèo Mochi, bằng tiếng Anh hoặc tiếng Việt. Lời thoại soạn sẵn trong `src/content/talk.js`, không có gì được gửi đi.
+
 Nội dung là lời khuyên chung, không thay cho bác sĩ hay chuyên gia tâm lý.
 
 ## Mở web
@@ -24,14 +26,14 @@ index.html      khung trang và danh sách script
 assets/fonts    phông Baloo 2
 styles          màu, nền chung, thành phố, các trang
 src/core        danh sách bài, dữ liệu đã đọc và đã lưu
-src/art         hình rời, nhân vật, thành phố, năm khung cảnh, ánh sao
+src/art         hình rời, nhân vật, thành phố, mười khung cảnh, ánh sao
 src/content     nội dung, mỗi file một chủ đề
-src/app         trang chủ, trang bài đọc, điều hướng
+src/app         trang chủ, trang bài đọc, khung trò chuyện, điều hướng
 ```
 
 ### Khung cảnh
 
-Mỗi tab mở một khung cảnh: phòng làm việc, quán cà phê, bãi biển, công viên, sân khấu piano. Bảng `PLACE_OF_TAB` trong `src/art/places.js` quyết định tab nào ở đâu, màu trời nằm ở `styles/theme.css`.
+Mỗi mục trong tab mở một khung cảnh riêng: góc học bài, hòa nhạc bên biển, căn bếp, công viên mùa đông... Bảng `PLACE_OF_TAB` trong `src/art/places.js` quyết định tab nào ở đâu, màu trời nằm ở `styles/theme.css`.
 
 ### Thêm hoặc sửa bài
 

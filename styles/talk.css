@@ -1,0 +1,71 @@
+/* Speech bubbles over the pictures, and the box where you talk. */
+.bubble { position: absolute; display: flex; align-items: center; justify-content: center; gap: 4px; width: 46px; height: 36px; padding: 0; border: 0; border-radius: 18px; background: var(--paper); box-shadow: 0 4px 16px rgb(29 21 82 / .4); translate: -50% -118%; pointer-events: auto; transition: scale .2s; }
+.bubble::before { content: ''; position: absolute; inset: -6px; }
+.bubble::after { content: ''; position: absolute; left: 50%; bottom: -7px; border: 6px solid transparent; border-top-color: var(--paper); border-bottom: 0; translate: -50% 0; }
+.bubble:hover { scale: 1.15; }
+.bubble i { width: 7px; height: 7px; border-radius: 50%; background: #e0508a; animation: dots 1.5s ease-in-out infinite; }
+.bubble i:nth-child(2) { animation-delay: .2s; }
+.bubble i:nth-child(3) { animation-delay: .4s; }
+@keyframes dots { 30% { transform: translateY(-4px); } 60% { transform: none; } }
+
+#talk { width: min(560px, 100% - 24px); max-height: calc(100dvh - 24px); margin: auto; padding: 0; border: 0; border-radius: 28px; background: var(--paper); color: var(--ink); box-shadow: 0 20px 80px rgb(10 6 40 / .6); overflow: auto; }
+#talk::backdrop { background: rgb(18 12 56 / .62); }
+#talk[open] { animation: arrive .3s ease-out; }
+#talk :focus-visible { outline-color: var(--ink); }
+#talk .line:focus { outline: none; }
+.friends svg, .friend > svg { border-radius: 50%; }
+
+.talk-top { display: flex; align-items: center; gap: 8px; padding: 12px 14px; background: #ffe3ee; }
+.friends { display: flex; gap: 4px; margin-right: auto; }
+.friends button { display: grid; justify-items: center; padding: 4px 8px 2px; border: 0; border-radius: 16px; background: none; font-size: 15px; font-weight: 700; line-height: 1.2; }
+.friends svg { width: 42px; height: 42px; }
+.friends [aria-pressed='true'] { background: #fff; box-shadow: 0 2px 10px rgb(90 30 90 / .18); }
+.friends button:hover { background: #fff; }
+.language { min-height: 40px; padding: 4px 12px; border: 0; border-radius: 99px; background: none; font-size: 15px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.close { display: grid; place-items: center; flex: none; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; background: #fff; }
+.close svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; }
+
+.talk-body { padding: 16px 18px 18px; }
+.you { width: fit-content; max-width: 80%; margin: 0 0 12px auto; padding: 8px 16px; border-radius: 18px 18px 4px 18px; background: #5b3fa8; color: #fff; }
+.friend { display: grid; grid-template-columns: 84px 1fr; gap: 12px; align-items: end; }
+.friend > svg { width: 84px; }
+.line { padding: 12px 18px 14px; border-radius: 22px 22px 22px 4px; background: #fff; box-shadow: 0 4px 18px rgb(90 30 90 / .1); animation: arrive .35s ease-out; }
+.line small { color: var(--ink-soft); font-size: 15px; font-weight: 500; }
+.line p { margin-top: 2px; line-height: 1.4; }
+.read, .help { display: grid; margin-top: 12px; padding: 10px 18px; border-radius: 18px; background: #ffdf9e; text-decoration: none; line-height: 1.3; }
+.read:hover, .help:hover { background: #ffd27a; }
+.help { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.answers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 14px; }
+.answer { min-height: 44px; padding: 7px 14px; border: 2px solid #e9a3c4; border-radius: 16px; background: #fff; color: var(--ink); font-size: 17px; font-weight: 600; line-height: 1.2; text-align: left; transition: background .15s; }
+.answer:hover { background: #ffe3ee; }
+.honest { margin-top: 12px; color: var(--ink-soft); font-size: 15px; line-height: 1.3; }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.secret { display: grid; gap: 8px; margin-top: 12px; }
+.secret textarea { width: 100%; padding: 12px 16px; border: 2px solid #cbb6ea; border-radius: 18px; background: #fff; color: var(--ink); font: inherit; resize: none; }
+.secret .answer { justify-self: start; border-color: #5b3fa8; background: #5b3fa8; color: #fff; }
+.breath { position: relative; display: grid; place-items: center; height: 190px; margin-top: 12px; }
+.breath i { position: absolute; width: 170px; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(#ffc3da, #d3bcff); scale: .5; transition: scale 4s ease-in-out; }
+.breath.in i { scale: 1; }
+.breath.out i { transition-duration: 6s; }
+.breath b { position: relative; }
+
+.talk-link { padding: 6px 18px; border: 0; border-radius: 99px; background: var(--rose); color: var(--ink); font-size: 16px; font-weight: 700; }
+.talk-link:hover { box-shadow: 0 0 22px var(--rose); }
+
+@media (max-width: 480px) {
+  .bubble { width: 40px; height: 32px; }
+  .friends { gap: 0; }
+  .friends button { padding: 4px 5px 2px; }
+  .friends svg { width: 36px; height: 36px; }
+  .talk-top { padding: 10px; gap: 2px; }
+  .language { padding: 4px 6px; white-space: normal; line-height: 1.1; }
+  .friend { grid-template-columns: 60px 1fr; gap: 8px; }
+  .friend > svg { width: 60px; }
+  .answer { padding: 6px 11px; font-size: 16px; }
+}
+@media (max-width: 360px) {
+  .talk-top { flex-wrap: wrap; justify-content: flex-end; }
+  .friends { order: 3; justify-content: space-between; width: 100%; }
+  .answers { grid-template-columns: 1fr; }
+}
