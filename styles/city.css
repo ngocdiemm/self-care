@@ -93,15 +93,21 @@
 @keyframes tap { to { transform: rotate(-22deg); } }
 .flame { transform-origin: 16px -147px; animation: flicker .7s ease-in-out infinite alternate; }
 @keyframes flicker { to { transform: scale(.8, 1.15); } }
+.fire { transform-box: fill-box; transform-origin: 50% 100%; animation: flicker .7s ease-in-out infinite alternate; }
+.fire.late { animation-delay: -.4s; }
+.warmth { opacity: .5; animation: warmth 1.6s ease-in-out infinite alternate; }
+@keyframes warmth { to { opacity: .75; } }
+.pan { animation: pan 16s linear infinite; }
+@keyframes pan { to { transform: translateX(-220px); } }
 .jump { animation: jump .62s cubic-bezier(.3, 0, .5, 1) infinite alternate; }
-@keyframes jump { to { transform: translateY(-34px); } }
+@keyframes jump { to { transform: translateY(-16px); } }
 .shadow { transform-origin: 125px 2px; animation: shrink .62s cubic-bezier(.3, 0, .5, 1) infinite alternate; }
-@keyframes shrink { to { transform: scale(.62); } }
-.kick-1, .kick-2 { transform-origin: 50px -66px; animation: kick .62s ease-in-out infinite alternate; }
-.kick-2 { --turn: -16deg; }
-@keyframes kick { to { transform: rotate(var(--turn, 16deg)); } }
-.wave-1 { transform-origin: 32px -120px; }
-.wave-2 { transform-origin: 68px -120px; --turn: 16deg; }
+@keyframes shrink { to { transform: scale(.82); } }
+.kick-1, .kick-2 { transform-origin: 50px -114px; animation: kick .62s ease-in-out infinite alternate; }
+.kick-2 { --turn: -6deg; }
+@keyframes kick { to { transform: rotate(var(--turn, 6deg)); } }
+.wave-1 { transform-origin: 34px -160px; }
+.wave-2 { transform-origin: 66px -160px; --turn: 16deg; }
 .wave-1, .wave-2 { animation: wave .31s ease-in-out infinite alternate; }
 @keyframes wave { to { transform: rotate(var(--turn, -16deg)); } }
 .lean-1, .lean-2 { transform-origin: 50px 0; animation: lean 1.24s ease-in-out infinite alternate; }
@@ -112,15 +118,11 @@
 .drift { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
 .drift i { position: absolute; top: 0; height: 100%; opacity: .85; animation: rise 14s linear infinite; }
 .drift svg { fill: var(--gem); }
-.drift.petal i { animation-name: fall; }
 @keyframes rise { from { transform: translate(0, 100%) rotate(-8deg); } 50% { transform: translate(34px, 45%) rotate(8deg); } to { transform: translate(0, -12%) rotate(-8deg); } }
-@keyframes fall { from { transform: translate(0, -10%); } 50% { transform: translate(-60px, 45%); } to { transform: translate(-20px, 102%); } }
 
 /* The evening behind the guides */
 .evening { position: relative; overflow: hidden; background: linear-gradient(var(--sky-0), var(--sky-1) 38%, var(--sky-2) 72%, var(--sky-3) 88%); }
 .street { position: relative; width: min(100%, 1320px); margin-inline: auto; aspect-ratio: 1200 / 340; }
-.street .ride svg { bottom: 2%; }
-.street .left .ride svg { bottom: 8%; }
 .bokeh { position: absolute; inset: 0; pointer-events: none; }
 .bokeh i { position: absolute; aspect-ratio: 1; border-radius: 50%; background: var(--gem); opacity: .17; }
 

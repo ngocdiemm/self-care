@@ -127,7 +127,7 @@ const disc = (className, y, r) =>
   `<circle class="${className}-glow" cx="506" cy="${y}" r="${r * 2}"/><circle class="${className}" cx="506" cy="${y}" r="${r}"/>`;
 const HEAVENS = {
   room: disc('moon', 84, 27),
-  cafe: disc('sun', 150, 40),
+  cinema: disc('sun', 150, 40),
   sea: '<circle class="moon-glow" cx="506" cy="84" r="52"/><path class="moon" d="M514 54A31 31 0 1 0 536 98 27 27 0 0 1 514 54Z"/>',
   park: disc('sun', 96, 30) + balloon(590, 130, 0.55) + balloon(1150, 120, 0.7),
   stage: disc('moon', 84, 27),

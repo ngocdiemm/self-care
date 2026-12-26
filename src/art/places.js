@@ -9,12 +9,6 @@ const flowers = [0, 14, 28, 42, 56]
   )
   .join('');
 
-const cafe = `<path fill="url(#wall-skin)" d="M0 0V-150H230V0Z"/><path class="marquee b0" d="M0 0V-150H230V0"/><path class="marquee b1" stroke-dashoffset="6" d="M0 0V-150H230V0"/>
-  <rect x="18" y="-92" width="120" height="66" rx="6" fill="#ffe3a3"/><rect x="156" y="-96" width="54" height="96" rx="6" fill="#ffd07f"/>
-  <path fill="#7a3a6b" d="M34 -26V-50H48V-26ZM104 -26V-58Q112 -66 120 -58V-26ZM18 -30H138V-24H18Z"/><circle cx="76" cy="-78" r="9" fill="#fff"/><path stroke="#7a3a6b" stroke-width="2" d="M76 -92V-86"/>
-  ${[0, 1, 2, 3, 4, 5, 6].map((i) => `<path fill="${i % 2 ? '#fff6ee' : '#ff7fb2'}" d="M${i * 34 - 4} -112H${i * 34 + 30}V-96Q${i * 34 + 13} -84 ${i * 34 - 4} -96Z"/>`).join('')}
-  <text class="sign gold-sign" x="115" y="-124">SLOW CAFE</text>`;
-
 const many = (list, draw) => list.map(draw).join('');
 const lampRow = (xs, y, height) =>
   many(
@@ -47,20 +41,30 @@ const roomHtml =
   ${at(200, FLOOR + 8, bookshelf)}${at(985, FLOOR + 8, bookshelf)}${at(-240, FLOOR + 8, bookshelf)}${at(1400, FLOOR + 8, bookshelf)}${many([460, 900, 60, 1260], (x) => at(x, 40, hangingPlant))}
   ${at(560, FLOOR + 40, lamp(170))}${at(500, FLOOR + 34, cat, 1.1)}`;
 
-const cafeHtml = () => `${farBuildings(53, 236, 60, 170, 'far-2')}${farBuildings(91, 236, 24, 100, 'far-1')}
-  ${many(
-    [
-      [60, 'violet'],
-      [250, 'pink'],
-      [430, 'gold'],
-      [1160, 'pink'],
-      [1340, 'violet'],
-      [-150, 'pink'],
-    ],
-    ([x, tone]) => at(x, 240, tree(tone), 1.25),
-  )}
-  ${at(884, 240, cafe)}${lampRow([-320, -40, 340, 560, 850, 1240, 1500], 240, 134)}${road(236)}
-  ${at(562, 206, terrace, 1.1)}`;
+/* A film night at home: the film above the fire, the sofa in front of them */
+const film = `<rect x="-6" y="-8" width="232" height="134" rx="5" fill="#fff6ee"/><svg width="220" height="118" viewBox="0 0 220 118">
+  <rect width="220" height="118" fill="#2b2f7a"/><rect y="50" width="220" height="68" fill="#e8788a"/><rect y="34" width="220" height="26" fill="#7d4a9c"/><circle cx="158" cy="54" r="20" fill="#ffe3a3"/>
+  <g class="pan"><path fill="#4b3a8c" d="M0 84Q55 50 110 84T220 84 330 84 440 84V118H0Z"/></g><path fill="#231c4a" d="M0 98H220V118H0Z"/>
+  <g fill="#231c4a"><circle cx="93" cy="62" r="7"/><path d="M83 100L85 76Q93 68 101 76L103 100Z"/><circle cx="112" cy="58" r="7"/><path d="M103 100L104 72Q112 64 121 72L122 100Z"/></g></svg>`;
+const fire = `<g class="fire"><path fill="#ff7a3d" d="M-34 0Q-46 -26 -26 -44 -24 -30 -16 -30 -18 -54 2 -68 2 -46 14 -38 20 -44 20 -52 42 -28 32 0Z"/></g>
+  <g class="fire late"><path fill="#ffc34d" d="M-20 0Q-28 -18 -12 -30 -8 -18 -2 -22 -2 -36 6 -44 8 -28 18 -20 24 -10 18 0Z"/></g><path fill="#fff1b8" d="M-9 0Q-12 -10 0 -20 12 -10 9 0Z"/>`;
+const fireplace = `<ellipse class="warmth" cy="-30" rx="230" ry="150" fill="url(#warm-glow)"/><path fill="#fff0e4" d="M-96 0V-104H96V0Z"/><path fill="#f0d3c4" d="M-96 -92H96V-86H-96Z"/><path fill="#fffaf4" d="M-108 -116H108V-102H-108Z"/>
+  <path fill="#3a1f3c" d="M-60 0V-58Q-60 -80 -36 -80H36Q60 -80 60 -58V0Z"/>${at(0, -8, fire)}<path stroke="#7a4636" stroke-width="10" stroke-linecap="round" d="M-34 -7L30 -4M-28 -3L36 -9"/><path fill="#d9b6a8" d="M-112 -2H112V8H-112Z"/>`;
+const sofa = `<ellipse cx="160" cy="66" rx="190" ry="11" fill="#2a1440" opacity=".35"/><path fill="#7a4636" d="M26 50H38V66H28ZM282 50H294L292 66H282Z"/>
+  <path fill="#c98f86" d="M18 24V-62Q18 -88 46 -88H274Q302 -88 302 -62V24Z"/><path stroke="#b0756f" stroke-width="3" d="M160 -86V4"/><path fill="#e0aaa0" d="M20 2H300V28H20Z"/><path fill="#c98f86" d="M20 26H300V54H20Z"/><path stroke="#b0756f" stroke-width="3" d="M160 4V28"/>
+  <path fill="#d79d94" d="M-4 54V-20Q-4 -36 13 -36 30 -36 30 -20V54ZM290 54V-20Q290 -36 307 -36 324 -36 324 -20V54Z"/>
+  <rect x="236" y="-46" width="50" height="46" rx="9" fill="#fff0d9" transform="rotate(12 260 -22)"/><path fill="#f4e3d2" d="M284 -38H316Q326 -38 326 -28V34L318 40 310 34 302 40 294 34 284 40Z"/><path stroke="#d3a878" stroke-width="3" d="M284 14H326M284 22H326"/>`;
+const popcorn = `<g fill="#fff3c9"><circle cx="-10" cy="-20" r="6"/><circle cy="-24" r="7"/><circle cx="10" cy="-20" r="6"/></g><path fill="#d4526a" d="M-19 -19H19Q17 0 8 0H-8Q-17 0 -19 -19Z"/>`;
+const nightWindow = `<rect width="230" height="170" rx="6" fill="#2a2360"/>${many([0, 1, 2, 3, 4, 5], (i) => `<rect x="${i * 38 + 2}" y="${92 - ((i * 37) % 50)}" width="36" height="${78 + ((i * 37) % 50)}" fill="#4a3a92"/><rect class="g${i % 5}" x="${i * 38 + 10}" y="${108 - ((i * 37) % 50)}" width="7" height="9"/><rect class="g${(i + 2) % 5}" x="${i * 38 + 22}" y="${130 - ((i * 37) % 50)}" width="7" height="9"/>`)}
+  <circle cx="176" cy="34" r="13" fill="#fff1b8"/><path fill="none" stroke="#fff0e4" stroke-width="8" d="M0 0H230V170H0ZM115 0V170"/><path fill="#d98a9c" d="M-34 -14H30Q28 90 6 186H-34ZM264 -14H200Q202 90 224 186H264Z"/><path stroke="#ffd166" stroke-width="5" stroke-linecap="round" d="M-46 -14H276"/>`;
+
+const cinemaHtml =
+  () => `<rect ${FULL} y="${FLOOR}" height="90" fill="#6b3b56"/><path stroke="#5a2f4a" stroke-width="3" d="M${-EDGE} 284H${1200 + EDGE}M${-EDGE} 312H${1200 + EDGE}"/><rect ${FULL} y="${FLOOR - 8}" height="8" fill="#fff0e4" opacity=".55"/>
+  ${at(180, 46, nightWindow)}${at(-230, 46, nightWindow)}${at(1290, 46, nightWindow)}${lightString(-440, 22, 160, 22, 26)}${lightString(160, 22, 560, 22, 30)}${lightString(1160, 22, 1700, 22, 34)}
+  <ellipse cx="800" cy="312" rx="330" ry="20" fill="#f3d9c6"/><ellipse cx="800" cy="312" rx="290" ry="14" fill="#fff0e4"/>
+  ${at(1010, FLOOR + 8, fireplace)}${at(900, 14, film)}
+  <path fill="#fff6d8" opacity=".13" d="M508 152L900 14V132Z"/><path fill="#7a4636" d="M452 184H516V192H452ZM460 192H468V${FLOOR + 22}H460ZM500 192H508V${FLOOR + 22}H500Z"/><rect x="458" y="140" width="50" height="44" rx="8" fill="#fff6ee"/><circle cx="502" cy="154" r="8" fill="#ffe3a3"/>
+  ${at(556, 236, sofa)}${at(822, 240, popcorn)}`;
 
 const seaHtml = () => {
   const random = seededRandom(31);
@@ -118,12 +122,7 @@ const stageHtml =
 /* scene: the drawing, actor: [who, x, ground, scale], drift: what floats, and which way */
 const PLACES = {
   room: { scene: roomHtml, actor: ['working', 640, 306, 1], drift: 'glow' },
-  cafe: {
-    scene: cafeHtml,
-    actor: ['chill', 605, 211, 0.92],
-    drift: 'petal',
-    traffic: true,
-  },
+  cinema: { scene: cinemaHtml, actor: ['movie', 598, 246, 0.92], drift: 'glow' },
   sea: { scene: seaHtml, actor: ['chill', 640, 304, 1], drift: 'bubble' },
   park: { scene: parkHtml, actor: ['friends', 670, 318, 1], drift: 'balloon' },
   stage: { scene: stageHtml, actor: ['piano', 680, 296, 1.05], drift: 'note' },
@@ -132,22 +131,21 @@ const PLACES = {
 /* Every tab has its own place; the topics inside a tab change it again. */
 const PLACE_OF_TAB = {
   mental: ['room', 'sea', 'stage'],
-  skin: ['cafe', 'room'],
+  skin: ['cinema', 'room'],
   body: ['sea', 'stage'],
-  physical: ['park', 'cafe'],
+  physical: ['park', 'cinema'],
   saved: ['stage'],
 };
 const placeOf = (tab, group = 0) => PLACE_OF_TAB[tab][group];
 
 const placeHtml = (place) => {
-  const { scene, actor, traffic } = PLACES[place];
+  const { scene, actor } = PLACES[place];
   const [name, x, y, scale] = actor;
-  return `<div class="street" aria-hidden="true"><svg viewBox="0 0 1200 ${PLACE_HEIGHT}">${scene()}</svg>${actorHtml(name, x, y, scale, PLACE_HEIGHT)}${traffic ? trafficHtml(9) : ''}</div>`;
+  return `<div class="street" aria-hidden="true"><svg viewBox="0 0 1200 ${PLACE_HEIGHT}">${scene()}</svg>${actorHtml(name, x, y, scale, PLACE_HEIGHT)}</div>`;
 };
 
 const DRIFT = {
   glow: '<circle cx="10" cy="10" r="4"/><circle cx="10" cy="10" r="9" opacity=".3"/>',
-  petal: '<path d="M10 1Q19 8 10 19 1 8 10 1Z"/>',
   bubble:
     '<circle cx="10" cy="10" r="8" fill-opacity=".25" stroke="#fff" stroke-width="1.4"/><path fill="none" stroke="#fff" stroke-width="1.6" d="M6 8Q7 5 10 5"/>',
   balloon:

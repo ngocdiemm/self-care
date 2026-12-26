@@ -32,7 +32,7 @@
 
 /* The sky of a place, see art/places.js */
 .at-room { --sky-0: #1d1552; --sky-1: #5b2f9c; --sky-2: #d65fae; --sky-3: #ffb48f; }
-.at-cafe { --sky-0: #431a60; --sky-1: #a83684; --sky-2: #ff7d6e; --sky-3: #ffd488; }
+.at-cinema { --sky-0: #2b1748; --sky-1: #5b2a63; --sky-2: #8d4566; --sky-3: #b0636c; }
 .at-sea { --sky-0: #0d1f55; --sky-1: #1c5ba6; --sky-2: #35aebf; --sky-3: #d6b4f5; }
 .at-park { --sky-0: #2f3ca0; --sky-1: #5a68cf; --sky-2: #f7a0c0; --sky-3: #ffe0a6; }
 .at-stage { --sky-0: #140c36; --sky-1: #3c2390; --sky-2: #8c4fd8; --sky-3: #f58ac6; }
