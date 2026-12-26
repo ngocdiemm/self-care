@@ -1,7 +1,7 @@
 /* Ten places in the city, one for every topic. Each has its sky, its people and what floats in the air.
    scene: the drawing, actor: [who, x, ground, scale], drift: what floats. The colours are in theme.css. */
 const PLACES = {
-  room: { scene: roomHtml, actor: ['working', 640, 306, 1], drift: 'glow' },
+  room: { scene: roomHtml, actor: ['study', 628, 326, 1.08], drift: 'glow' },
   sea: { scene: seaHtml, actor: ['guitar', 676, 304, 1.05], drift: 'bubble' },
   stage: { scene: stageHtml, actor: ['piano', 680, 296, 1.05], drift: 'note' },
   cinema: { scene: cinemaHtml, actor: ['film', 598, 246, 0.92], drift: 'glow' },
@@ -44,10 +44,13 @@ const DRIFT = {
 const driftHtml = (place, count) => {
   const { drift } = PLACES[place];
   const random = seededRandom(41);
-  return `<div class="drift ${drift}" aria-hidden="true">${Array.from({ length: drift === 'snow' ? count * 3 : count }, (_, i) => {
-    const seconds = 11 + random() * 10;
-    return `<i style="left:${(random() * 98).toFixed(1)}%;animation-duration:${seconds.toFixed(1)}s;animation-delay:-${(random() * seconds).toFixed(1)}s"><svg class="g${i % 5}" viewBox="0 0 20 20" width="${(16 + random() * 16).toFixed()}">${DRIFT[drift]}</svg></i>`;
-  }).join('')}</div>`;
+  return `<div class="drift ${drift}" aria-hidden="true">${Array.from(
+    { length: drift === 'snow' ? count * 3 : count },
+    (_, i) => {
+      const seconds = 11 + random() * 10;
+      return `<i style="left:${(random() * 98).toFixed(1)}%;animation-duration:${seconds.toFixed(1)}s;animation-delay:-${(random() * seconds).toFixed(1)}s"><svg class="g${i % 5}" viewBox="0 0 20 20" width="${(16 + random() * 16).toFixed()}">${DRIFT[drift]}</svg></i>`;
+    },
+  ).join('')}</div>`;
 };
 
 /** Soft out-of-focus lights behind the text. */

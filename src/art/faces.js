@@ -13,6 +13,8 @@ const brows =
 const calmFace = `${brows}<path fill="none" stroke="${DARK}" stroke-width="2.200" stroke-linecap="round" d="M-18 1Q-11 7 -5 3M5 3Q11 7 18 1"/><path fill="${LIPS}" d="M-6 15Q-2 12.500 0 14 2 12.500 6 15 0 20 -6 15Z"/>`;
 /* eyes open, looking to her right */
 const watchFace = `${brows}<path fill="#fff" d="M-17 3Q-11 -4 -5 3 -11 8 -17 3ZM5 3Q11 -4 17 3 11 8 5 3Z"/><circle cx="-9" cy="2.500" r="3.200" fill="${DARK}"/><circle cx="13" cy="2.500" r="3.200" fill="${DARK}"/><path fill="none" stroke="${DARK}" stroke-width="2.200" stroke-linecap="round" d="M-19 2Q-11 -5 -5 2M5 2Q11 -5 19 2"/><path fill="${LIPS}" d="M-7 13Q0 16 7 13 4 20 0 20 -4 20 -7 13Z"/>`;
+/* awake, looking down at what she writes */
+const studyFace = `${brows}<path fill="#fff" d="M-17 4Q-11 -1 -5 4 -6 9 -11 9.500 -16 9 -17 4ZM5 4Q11 -1 17 4 16 9 11 9.500 6 9 5 4Z"/><circle cx="-10.500" cy="6" r="3.300" fill="${DARK}"/><circle cx="11.500" cy="6" r="3.300" fill="${DARK}"/><path fill="none" stroke="${DARK}" stroke-width="2.600" stroke-linecap="round" d="M-19 5Q-11 -2 -4 4M4 4Q11 -2 19 5"/><path fill="none" stroke="${LIPS}" stroke-width="2.400" stroke-linecap="round" d="M-5 16Q0 20 5 16"/>`;
 const happyFace = `${brows}<path fill="none" stroke="${DARK}" stroke-width="2.200" stroke-linecap="round" d="M-18 4Q-11 -3 -5 3M5 3Q11 -3 18 4"/><path fill="#fff" stroke="${LIPS}" stroke-width="2.200" stroke-linejoin="round" d="M-8 12Q0 15 8 12 6 20 0 20 -6 20 -8 12Z"/>`;
 const blush =
   '<ellipse cx="-15" cy="10" rx="5" ry="3.500" fill="#ff8f9f" opacity=".5"/><ellipse cx="15" cy="10" rx="5" ry="3.500" fill="#ff8f9f" opacity=".5"/>';
@@ -22,8 +24,6 @@ const oval = (skin) =>
 /* What she wears on her head */
 const earrings =
   '<circle cx="-22" cy="13" r="2.600" fill="#ffd166"/><circle cx="22" cy="13" r="2.600" fill="#ffd166"/>';
-const headphones = (color) =>
-  `<path fill="none" stroke="#fff6ee" stroke-width="4.500" d="M-28 -4Q-31 -41 0 -41 31 -41 28 -4"/><rect x="-34" y="-10" width="11" height="22" rx="5.500" fill="${color}"/><rect x="23" y="-10" width="11" height="22" rx="5.500" fill="${color}"/>`;
 const hairClips = `${earrings}<path stroke="#ffd166" stroke-width="3.500" stroke-linecap="round" d="M17 -21L25 -13M20 -26L28 -18"/>`;
 const earmuffs =
   '<path fill="none" stroke="#ff9fc6" stroke-width="5" d="M-27 -4Q-31 -41 0 -41 31 -41 27 -4"/><circle cx="-27" cy="2" r="10.500" fill="#fff"/><circle cx="27" cy="2" r="10.500" fill="#fff"/><circle cx="-27" cy="2" r="6" fill="#ffe3ee"/><circle cx="27" cy="2" r="6" fill="#ffe3ee"/>';

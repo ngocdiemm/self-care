@@ -1,18 +1,69 @@
 /* Scenes inside: her study, a film night, her mirror, a yoga studio and the little stage. */
-const bookshelf = `<rect x="0" y="-190" width="130" height="190" rx="6" fill="#6d3f96"/>${many([-134, -78, -22], (y) => `<rect x="8" y="${y - 48}" width="114" height="48" fill="#4c2a78"/>${many([0, 1, 2, 3, 4, 5, 6], (i) => `<rect class="g${(i - y) % 5}" x="${14 + i * 14}" y="${y - 28 - ((i * 7) % 14)}" width="10" height="${28 + ((i * 7) % 14)}" rx="2"/>`)}`)}`;
-const hangingPlant = `<path stroke="#fff6ee" stroke-width="2" d="M0 0V54"/><path fill="#ff9a76" d="M-16 54H16L10 76H-10Z"/><path fill="none" stroke="#57c9a0" stroke-width="6" stroke-linecap="round" d="M-10 56Q-28 70 -24 100M0 56Q-4 84 2 112M10 56Q28 70 22 94"/>`;
-
 const curtain = (flip) =>
   `<g transform="scale(${flip} 1)"><path fill="#d6407f" d="M0 0H120Q100 120 40 160 60 200 50 262H0Z"/><path fill="none" stroke="#a82a66" stroke-width="5" d="M24 0Q24 100 14 160V262M56 0Q52 100 28 158 38 200 34 262M90 0Q78 100 38 156"/><path fill="#ffd166" d="M0 152H48V164H0Z"/></g>`;
 
+/* Her study at dusk: a wall of books, an armchair, and a wide window over the bay */
+const bookRow = (seed, width) => {
+  const random = seededRandom(seed);
+  const tones = ['#c98a7a', '#8a9bc9', '#e0c08a', '#7fae9f', '#b58ac0', '#e8dccb'];
+  let row = '';
+  for (let x = 0; x < width;) {
+    const w = 8 + Math.floor(random() * 8);
+    const h = 28 + Math.floor(random() * 16);
+    row += `<rect x="${x}" y="${-h}" width="${w - 1}" height="${h}" rx="1.500" fill="${tones[Math.floor(random() * 6)]}"/>`;
+    x += w;
+  }
+  return row;
+};
+const photo = `<rect x="0" y="-36" width="30" height="36" rx="2" fill="#d3a878"/><rect x="4" y="-32" width="22" height="28" fill="#8fb4ec"/><path fill="#ffe3a3" d="M4 -12L12 -20 18 -14 26 -22V-4H4Z"/>`;
+const smallPlant = `<path fill="none" stroke="#57b08c" stroke-width="6" stroke-linecap="round" d="M12 -14Q8 -30 -2 -34M12 -14V-40M12 -14Q18 -30 28 -32"/><path fill="#f0dcc8" d="M2 -16H22L19 0H5Z"/>`;
+const bookcase = `<rect x="0" y="-262" width="230" height="262" rx="5" fill="#6b4148"/>${many([0, 1, 2, 3], (i) => `<rect x="9" y="${-253 + i * 63}" width="212" height="55" fill="#40262f"/>`)}
+  ${at(14, -198, bookRow(5, 96))}${at(124, -198, photo)}${at(170, -198, bookRow(8, 40))}${at(14, -135, smallPlant)}${at(54, -135, bookRow(12, 90))}${at(168, -135, photo)}
+  ${at(14, -72, bookRow(21, 60))}${at(92, -72, photo)}${at(134, -72, bookRow(3, 78))}${at(14, -9, bookRow(17, 110))}${at(140, -9, smallPlant)}${at(178, -9, bookRow(30, 34))}`;
+
+const bayWindow = () => {
+  const random = seededRandom(64);
+  const lights = Array.from({ length: 130 }, () => {
+    const x = 250 + random() * 370;
+    const y = Math.max(158 + random() * 84, 250 - (x - 232) * 0.9);
+    return `<circle class="g${Math.floor(random() * 5)}" cx="${x.toFixed()}" cy="${y.toFixed()}" r="${(0.9 + random() * 1.5).toFixed(1)}"/>`;
+  });
+  return `<rect width="620" height="248" fill="url(#dusk)"/><circle cx="150" cy="142" r="22" fill="#fff1b8"/><circle cx="150" cy="142" r="44" fill="#ffd08a" opacity=".35"/>
+  <g fill="#7a5cae" opacity=".75"><path d="M20 52Q60 34 110 48 160 34 220 54 160 64 110 60 60 66 20 52ZM330 34Q380 16 440 30 500 18 580 38 500 50 440 44 380 52 330 34ZM250 88Q310 74 370 86 430 78 480 92 400 100 350 97 300 100 250 88Z"/></g><path fill="#ff9fb0" opacity=".7" d="M60 100Q130 88 220 102 130 112 60 100ZM380 114Q450 104 540 116 450 124 380 114Z"/>
+  <rect y="142" width="620" height="106" fill="#5a5fb5"/><path fill="#ffc98a" opacity=".6" d="M118 142H182L210 248H86Z"/>${many(
+    [
+      [96, 156, 50],
+      [150, 168, 60],
+      [40, 180, 44],
+      [120, 196, 80],
+      [190, 184, 34],
+      [60, 216, 70],
+    ],
+    ([x, y, w]) => `<rect x="${x}" y="${y}" width="${w}" height="2.500" rx="1" fill="#ffe3c0" opacity=".7"/>`,
+  )}
+  <path fill="#4b3f8f" d="M300 146Q360 116 420 126 480 104 540 118 590 110 620 116V160H300Z"/><path fill="#2f2a6b" d="M232 248Q240 176 330 158 460 146 620 152V248Z"/>
+  ${many(
+    [
+      [330, 190, 34, 58],
+      [380, 206, 44, 42],
+      [440, 180, 38, 68],
+      [494, 200, 46, 48],
+      [556, 184, 44, 64],
+    ],
+    ([x, y, w, h]) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#3d3784"/>`,
+  )}${lights.join('')}
+  <path fill="none" stroke="#4a2f3e" stroke-width="10" d="M0 0H620V248H0ZM310 0V248"/><path fill="#4a2f3e" d="M-12 244H632V256H-12Z"/>`;
+};
+const armchair = `<path fill="#5a3636" d="M8 0V-14H20V0ZM118 0V-14H130V0Z"/><path fill="#a8707a" d="M14 -20V-104Q14 -126 40 -126H98Q124 -126 124 -104V-20Z"/><path fill="#c58a90" d="M22 -56H116V-26H22Z"/><path fill="#8f5c66" d="M-2 -10V-62Q-2 -74 10 -74 22 -74 22 -62V-10ZM116 -10V-62Q116 -74 128 -74 140 -74 140 -62V-10ZM10 -28H128V-10H10Z"/>
+  <rect x="28" y="-96" width="42" height="40" rx="8" fill="#f0dcc8" transform="rotate(-10 49 -76)"/><path fill="#7fa3c9" d="M82 -127H118L128 -70 122 -30 112 -38 102 -28 92 -38 84 -30Z"/><path fill="none" stroke="#f0e6da" stroke-width="3" d="M83 -104H122M84 -84H125M85 -62H127"/>${at(36, -54, cat, 0.9)}`;
+
 const roomHtml =
-  () => `${farBuildings(53, FLOOR, 60, 190, 'far-2')}${farBuildings(91, FLOOR, 24, 110, 'far-1')}
-  <g class="frame"><path d="M${-EDGE} 40H${1200 + EDGE}M${-EDGE} 120H${1200 + EDGE}${many([-440, -240, -40, 160, 360, 560, 760, 960, 1160, 1360, 1560], (x) => `M${x} 40V${FLOOR}`)}"/></g>
-  ${many([-440, -40, 360, 760, 1160], (x, i, all) => (all[i + 1] ? lightString(x, 44, all[i + 1], 44, 44) : ''))}
-  <rect ${FULL} y="${FLOOR}" height="90" fill="#7d4a94"/><path stroke="#6a3b83" stroke-width="3" d="M${-EDGE} 282H${1200 + EDGE}M${-EDGE} 308H${1200 + EDGE}"/>
-  <ellipse cx="780" cy="306" rx="230" ry="20" fill="#ff9fc6"/><ellipse cx="780" cy="306" rx="190" ry="14" fill="#ffc3da"/>
-  ${at(200, FLOOR + 8, bookshelf)}${at(985, FLOOR + 8, bookshelf)}${at(-240, FLOOR + 8, bookshelf)}${at(1400, FLOOR + 8, bookshelf)}${many([460, 900, 60, 1260], (x) => at(x, 40, hangingPlant))}
-  ${at(560, FLOOR + 40, lamp(170))}${at(500, FLOOR + 34, cat, 1.1)}`;
+  () => `<rect ${FULL} y="${FLOOR}" height="90" fill="#573543"/><path stroke="#482a38" stroke-width="3" d="M${-EDGE} 284H${1200 + EDGE}M${-EDGE} 312H${1200 + EDGE}"/>
+  ${at(530, 6, bayWindow())}${at(-160, 6, bayWindow())}${at(1330, 6, bayWindow())}<path fill="#8a5a78" d="M508 0H556Q560 130 540 262H504ZM1130 0H1176L1184 262H1146Q1124 130 1130 0Z"/>
+  ${at(282, FLOOR + 6, bookcase)}${at(-400, FLOOR + 6, bookcase)}
+  <g class="fairy">${lightString(546, 12, 840, 12, 20)}${lightString(840, 12, 1140, 12, 20)}${lightString(290, 12, 546, 12, 26)}${lightString(552, 14, 540, 250, 0)}${lightString(1134, 14, 1146, 250, 0)}${lightString(540, 254, 1146, 254, 8)}</g>
+  <ellipse cx="800" cy="318" rx="330" ry="22" fill="#8a5560"/><ellipse cx="800" cy="318" rx="296" ry="16" fill="#a56c72"/>
+  ${at(990, 296, armchair)}${at(516, 300, pottedPlant)}`;
 
 /* A film night at home: the film above the fire, the sofa in front of them */
 const film = `<rect x="-6" y="-8" width="232" height="134" rx="5" fill="#fff6ee"/><svg width="220" height="118" viewBox="0 0 220 118">
