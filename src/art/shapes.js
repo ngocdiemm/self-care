@@ -55,15 +55,6 @@ const cat = `<path fill="#fff3ea" d="M4 0Q0 -20 12 -26L10 -40 18 -34H26L34 -40 3
   <path fill="#ffab85" d="M10 -40L18 -34 11 -29ZM30 -12Q42 -14 40 0H28Z"/>
   <path fill="none" stroke="#3a2350" stroke-width="1.8" stroke-linecap="round" d="M14 -26Q16 -23 18 -26M25 -26Q27 -23 29 -26M20 -22L21.500 -20.500 23 -22"/>`;
 
-/** A wooden terrace, 256 wide, with a flower hedge between the people and the road. */
-const terraceBack = `<path class="rail" d="M4 0V-34M52 0V-34M100 0V-34M148 0V-34M196 0V-34M252 0V-34M0 -34H256M0 -18H256"/>
-  <path fill="#ffc98f" d="M-6 14L6 -6H250L262 14Z"/><path fill="#d98f5c" d="M-6 14H262V24H-6Z"/><ellipse cx="128" cy="4" rx="104" ry="8" fill="#fff0f6" opacity=".8"/>`;
-const terraceFront = `<g fill="#2f9f8f">${Array.from({ length: 14 }, (_, i) => `<circle cx="${i * 20 - 2}" cy="24" r="12"/>`).join('')}<rect x="-12" y="24" width="282" height="12"/></g>${Array.from(
-  { length: 18 },
-  (_, i) => `<circle class="g${i % 5}" cx="${i * 15.5 - 4}" cy="${20 + (i % 3) * 5}" r="3.6"/>`,
-).join('')}`;
-const terrace = terraceBack + terraceFront;
-
 /* Vehicles face right. Each one is its own small picture, so the browser can move it cheaply. */
 const wheels = (...xs) =>
   xs

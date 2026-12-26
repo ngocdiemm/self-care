@@ -6,7 +6,7 @@ const PLACES = {
   stage: { scene: stageHtml, actor: ['piano', 680, 296, 1.05], drift: 'note' },
   cinema: { scene: cinemaHtml, actor: ['film', 598, 246, 0.92], drift: 'glow' },
   vanity: { scene: vanityHtml, actor: ['mirror', 640, 308, 1.02], drift: 'bubble' },
-  cafe: { scene: cafeHtml, actor: ['cafe', 582, 213, 0.95], drift: 'petal', traffic: true },
+  winter: { scene: winterHtml, actor: ['cafe', 610, 318, 1.02], drift: 'snow' },
   studio: { scene: studioHtml, actor: ['yoga', 690, 302, 1.05], drift: 'glow' },
   park: { scene: parkHtml, actor: ['friends', 670, 318, 1], drift: 'balloon' },
   roof: { scene: roofHtml, actor: ['date', 648, 308, 1], drift: 'glow' },
@@ -17,21 +17,22 @@ const PLACES = {
 const PLACE_OF_TAB = {
   mental: ['room', 'sea', 'stage'],
   skin: ['cinema', 'vanity'],
-  body: ['cafe', 'studio'],
+  body: ['winter', 'studio'],
   physical: ['park', 'roof'],
   saved: ['ride'],
 };
 const placeOf = (tab, group = 0) => PLACE_OF_TAB[tab][group];
 
 const placeHtml = (place) => {
-  const { scene, actor, traffic } = PLACES[place];
+  const { scene, actor } = PLACES[place];
   const [name, x, y, scale] = actor;
-  return `<div class="street" aria-hidden="true"><svg viewBox="0 0 1200 ${PLACE_HEIGHT}">${scene()}</svg>${actorHtml(name, x, y, scale, PLACE_HEIGHT)}${traffic ? trafficHtml(9) : ''}</div>`;
+  return `<div class="street" aria-hidden="true"><svg viewBox="0 0 1200 ${PLACE_HEIGHT}">${scene()}</svg>${actorHtml(name, x, y, scale, PLACE_HEIGHT)}</div>`;
 };
 
 const DRIFT = {
   glow: '<circle cx="10" cy="10" r="4"/><circle cx="10" cy="10" r="9" opacity=".3"/>',
   petal: '<path d="M10 1Q19 8 10 19 1 8 10 1Z"/>',
+  snow: '<circle cx="10" cy="10" r="5"/><circle cx="3" cy="3" r="2"/>',
   bubble:
     '<circle cx="10" cy="10" r="8" fill-opacity=".25" stroke="#fff" stroke-width="1.4"/><path fill="none" stroke="#fff" stroke-width="1.6" d="M6 8Q7 5 10 5"/>',
   balloon:
@@ -43,7 +44,7 @@ const DRIFT = {
 const driftHtml = (place, count) => {
   const { drift } = PLACES[place];
   const random = seededRandom(41);
-  return `<div class="drift ${drift}" aria-hidden="true">${Array.from({ length: count }, (_, i) => {
+  return `<div class="drift ${drift}" aria-hidden="true">${Array.from({ length: drift === 'snow' ? count * 3 : count }, (_, i) => {
     const seconds = 11 + random() * 10;
     return `<i style="left:${(random() * 98).toFixed(1)}%;animation-duration:${seconds.toFixed(1)}s;animation-delay:-${(random() * seconds).toFixed(1)}s"><svg class="g${i % 5}" viewBox="0 0 20 20" width="${(16 + random() * 16).toFixed()}">${DRIFT[drift]}</svg></i>`;
   }).join('')}</div>`;

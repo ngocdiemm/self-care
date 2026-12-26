@@ -129,7 +129,7 @@ const HEAVENS = {
   room: disc('moon', 84, 27),
   cinema: disc('sun', 150, 40),
   vanity: disc('moon', 70, 32),
-  cafe: disc('sun', 150, 40),
+  winter: disc('moon', 84, 32),
   studio: disc('sun', 120, 36),
   roof: disc('moon', 70, 36),
   ride: disc('sun', 170, 44),

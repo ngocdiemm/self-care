@@ -25,6 +25,8 @@ const earrings =
 const headphones = (color) =>
   `<path fill="none" stroke="#fff6ee" stroke-width="4.500" d="M-28 -4Q-31 -41 0 -41 31 -41 28 -4"/><rect x="-34" y="-10" width="11" height="22" rx="5.500" fill="${color}"/><rect x="23" y="-10" width="11" height="22" rx="5.500" fill="${color}"/>`;
 const hairClips = `${earrings}<path stroke="#ffd166" stroke-width="3.500" stroke-linecap="round" d="M17 -21L25 -13M20 -26L28 -18"/>`;
+const earmuffs =
+  '<path fill="none" stroke="#ff9fc6" stroke-width="5" d="M-27 -4Q-31 -41 0 -41 31 -41 27 -4"/><circle cx="-27" cy="2" r="10.500" fill="#fff"/><circle cx="27" cy="2" r="10.500" fill="#fff"/><circle cx="-27" cy="2" r="6" fill="#ffe3ee"/><circle cx="27" cy="2" r="6" fill="#ffe3ee"/>';
 const spaBand =
   '<path fill="#ff9fc6" d="M-29 -10Q-27 -36 0 -37 27 -36 29 -10 24 -14 21 -13 16 -26 0 -26 -16 -26 -21 -13 -24 -14 -29 -10Z"/><path fill="#ff7fb2" d="M0 -32L-15 -45V-24ZM0 -32L15 -45V-24Z"/><circle cy="-33" r="4.500" fill="#ffc3da"/>';
 

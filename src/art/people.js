@@ -103,20 +103,24 @@ const workingGirl = `${atTable({ hair: looseHair, head: girlHead(calmFace, headp
   <path fill="#8feae2" d="M196 -62H216V-46H196Z"/><path fill="none" stroke="#8feae2" stroke-width="4" d="M216 -59q8 0 6 6 -2 3 -6 3"/>${steam(202, -66)}
   <path fill="none" stroke="#ffdf9e" stroke-width="4" d="M246 -46V-88L228 -100"/><path fill="#ffdf9e" d="M214 -92L232 -112 240 -100Z"/><path fill="#fff1b8" opacity=".35" d="M214 -92L240 -100 232 -46H180Z"/>`;
 
-/** Coffee and cake at the Slow Cafe, with the cat. 250 wide. */
-const cafeGirl = `<path fill="#d98f5c" d="M98 -40H162V-32H98ZM102 -32H110V0H102ZM150 -32H158V0H150Z"/><path fill="none" stroke="#8fb4ec" stroke-width="23" d="M116 -44V-8M145 -44V-8"/><path fill="#fff" d="M102 -10H128V2H98Q96 -6 102 -10ZM133 -10H159Q165 -6 163 2H133Z"/>
+/* a thick knitted scarf; the neck is at (0, 0) */
+const scarf =
+  '<path fill="#d9405c" d="M4 6L12 40H28L20 2Z"/><path fill="#f0607a" d="M-22 -8Q0 4 22 -8 28 6 18 14 0 22 -18 14 -28 6 -22 -8Z"/><path fill="none" stroke="#fff" stroke-width="2.500" opacity=".7" d="M-12 -2L-15 14M0 1V18M12 -2L15 14M10 32H26"/>';
+
+/** Hot chocolate and cake in the snow, in a coat, a scarf and earmuffs, with the cat. 250 wide. */
+const cafeGirl = `<path fill="#d98f5c" d="M98 -40H162V-32H98ZM102 -32H110V0H102ZM150 -32H158V0H150Z"/><path fill="none" stroke="#8fb4ec" stroke-width="23" d="M116 -44V-8M145 -44V-8"/><path fill="#a8643f" d="M104 -20H128V2H98Q96 -6 104 -10ZM133 -20H157V-10Q165 -6 163 2H133Z"/>
   ${atTable({
     hair: looseHair,
-    head: girlHead(happyFace, hairClips),
-    top: '#fff',
+    head: girlHead(happyFace, earmuffs),
+    top: '#ffb8d2',
     shade: '#ff9fc6',
     arms: 'M96 -84Q78 -54 112 -56M164 -84Q182 -54 148 -56',
-    detail: `<path fill="#ffb8d2" d="M118 -100Q94 -98 90 -78V-40H112L116 -84ZM142 -100Q166 -98 170 -78V-40H148L144 -84Z"/>${at(130, -98, neckline(SKIN))}`,
+    detail: `<path fill="#ffb8d2" d="M118 -100Q94 -98 90 -78V-40H112L116 -84ZM142 -100Q166 -98 170 -78V-40H148L144 -84Z"/>${at(130, -104, scarf)}`,
   })}
   <path fill="#ff7f8f" d="M117 -70H143V-54Q143 -46 135 -46H125Q117 -46 117 -54Z"/><path fill="#a8643f" d="M119 -70H141V-66H119Z"/><circle cx="115" cy="-57" r="6.500" fill="${SKIN}"/><circle cx="145" cy="-57" r="6.500" fill="${SKIN}"/>${steam(126, -74)}
   <path fill="#fff6ee" d="M56 -46H204V-37H56Z"/><path fill="#ffdfe9" d="M62 -37H198L192 -22Q181 -14 170 -22 159 -14 148 -22 137 -14 126 -22 115 -14 104 -22 93 -14 82 -22 75 -17 68 -22Z"/><path fill="#d98f5c" d="M126 -20H134V-2H150V3H110V-2H126Z"/>
   <path fill="#fff3da" d="M170 -48V-66L196 -60V-48Z"/><path stroke="#ff7fb2" stroke-width="4" d="M170 -57L196 -53"/><circle cx="178" cy="-69" r="5" fill="#e8566f"/><path fill="#ffd166" d="M70 -46L74 -62H86L90 -46Z"/><path fill="none" stroke="#57c9a0" stroke-width="2.500" d="M80 -62V-76"/><circle cx="80" cy="-80" r="7" fill="#ff8fbd"/><circle cx="80" cy="-80" r="2.500" fill="#ffef9f"/>
-  ${at(0, 0, cat, 1.1)}`;
+  ${at(0, 0, `${cat}<path fill="none" stroke="#e8566f" stroke-width="6" stroke-linecap="round" d="M10 -17Q22 -10 35 -17M30 -14L33 -4"/>`, 1.1)}`;
 
 /** Evening skin care at her mirror, in mint pyjamas. 260 wide. */
 const mirrorGirl = `${atTable({
