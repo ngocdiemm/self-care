@@ -1,7 +1,4 @@
-/* Scenes inside: her study, a film night, her mirror, a yoga studio and the little stage. */
-const curtain = (flip) =>
-  `<g transform="scale(${flip} 1)"><path fill="#d6407f" d="M0 0H120Q100 120 40 160 60 200 50 262H0Z"/><path fill="none" stroke="#a82a66" stroke-width="5" d="M24 0Q24 100 14 160V262M56 0Q52 100 28 158 38 200 34 262M90 0Q78 100 38 156"/><path fill="#ffd166" d="M0 152H48V164H0Z"/></g>`;
-
+/* Scenes inside: her study, a film night, her mirror, a yoga studio and the kitchen. */
 /* Her study at dusk: a wall of books, an armchair, and a wide window over the bay */
 const bookRow = (seed, width) => {
   const random = seededRandom(seed);
@@ -115,21 +112,41 @@ const studioHtml =
   <path fill="#7a6be0" d="M626 316L668 276H900L942 316Z"/><path fill="none" stroke="#fff" stroke-width="2.500" opacity=".6" d="M642 310L676 281H892L926 310Z"/>
   <path fill="#5fd0c0" d="M960 316V296Q960 288 968 288H1010V316Z"/><circle cx="1010" cy="302" r="14" fill="#8feae2"/><circle cx="1010" cy="302" r="7" fill="#5fd0c0"/>${many([598, 612], (x, i) => `<path fill="#fff6ee" d="M${x - 5} 314V${298 + i * 5}H${x + 5}V314Z"/>` + at(x, 297 + i * 5, '<path class="fire" fill="#ffd166" d="M0 -13Q6 -5 0 -1 -6 -5 0 -13Z"/>'))}`;
 
-const stageHtml =
-  () => `${farBuildings(53, FLOOR, 60, 170, 'far-2')}${farBuildings(91, FLOOR, 24, 100, 'far-1')}
-  ${many(
+/* The kitchen in the evening: shelves, warm lamps, something good on the stove */
+const pendantLamp = (length) =>
+  `<path stroke="#5b3a56" stroke-width="3" d="M0 -20V${length}"/><ellipse cy="${length + 20}" rx="70" ry="42" fill="url(#warm-glow)" opacity=".7"/><path fill="#ffd166" d="M-24 ${length + 20}Q-22 ${length - 4} 0 ${length - 4} 22 ${length - 4} 24 ${length + 20}Z"/><ellipse cy="${length + 20}" rx="24" ry="4" fill="#fff3c4"/>`;
+const plates = `${many([0, 26, 52], (x) => `<circle cx="${x + 14}" cy="-17" r="17" fill="#fff"/><circle cx="${x + 14}" cy="-17" r="10" fill="${x === 26 ? '#ffc3da' : '#bfeee4'}"/>`)}<path fill="#ff8fbd" d="M92 -22H114V-4Q114 0 110 0H96Q92 0 92 -4Z"/><path fill="none" stroke="#ff8fbd" stroke-width="4" d="M114 -17q9 0 7 7 -2 4 -7 4"/><path fill="#ffd166" d="M124 -20H144V-3Q144 0 140 0H128Q124 0 124 -3Z"/>`;
+const jars = many(
+  [0, 1, 2, 3, 4],
+  (i) =>
+    `<rect x="${4 + i * 29}" y="${-28 - (i % 2) * 8}" width="22" height="${28 + (i % 2) * 8}" rx="4" fill="#fff" opacity=".85"/><rect class="g${i}" x="${6 + i * 29}" y="${-17 - (i % 2) * 6}" width="18" height="${15 + (i % 2) * 6}" rx="2"/><rect x="${3 + i * 29}" y="${-34 - (i % 2) * 8}" width="24" height="7" rx="2" fill="#b0764f"/>`,
+);
+const kitchenShelf = (things) =>
+  `${things}<path fill="#b0764f" d="M-6 0H156V8H-6ZM8 8H14V20H8ZM136 8H142V20H136Z"/>`;
+const fridge = `<rect x="0" y="-216" width="104" height="216" rx="14" fill="#a8ecd8"/><path stroke="#7fd0ba" stroke-width="4" d="M0 -140H104"/><path stroke="#fff" stroke-width="6" stroke-linecap="round" d="M14 -186V-158M14 -124V-86"/><path fill="#fff" d="M46 -122H80V-88H46Z"/>${at(63, -104, `<path fill="#ff7fa8" d="${HEART_PATH}"/>`, 1.3)}<circle cx="63" cy="-122" r="3.500" fill="#e8566f"/><path fill="#ffe08a" d="M40 -196H62V-174H40Z"/>`;
+const soupPot = `<path class="steam rising" stroke-width="3" d="M22 -52q-7 -9 0 -18t0 -18M40 -52q-7 -9 0 -18t0 -18"/><path fill="#e8566f" d="M2 -34H60V-8Q60 0 52 0H10Q2 0 2 -8Z"/><path fill="#ff8a98" d="M-2 -42H64V-34H-2Z"/><circle cx="31" cy="-45" r="4" fill="#ffd166"/><path stroke="#c23a56" stroke-width="5" stroke-linecap="round" d="M-6 -24H2M60 -24H68"/>`;
+
+const kitchenHtml =
+  () => `<rect ${FULL} y="112" height="80" fill="#fff0e4"/><path stroke="#f3d3c4" stroke-width="2" d="M${-EDGE} 138H${1200 + EDGE}M${-EDGE} 164H${1200 + EDGE}${many(
+    Array.from({ length: 53 }, (_, i) => i * 40 - 450),
+    (x) => `M${x} 112V192`,
+  )}"/>
+  <rect ${FULL} y="198" height="66" fill="#7cc7b8"/>${many(
+    Array.from({ length: 24 }, (_, i) => i * 88 - 450),
+    (x) =>
+      `<rect x="${x + 5}" y="205" width="78" height="52" rx="4" fill="#94d8ca"/><path stroke="#fff6ee" stroke-width="4" stroke-linecap="round" d="M${x + 36} 214H${x + 52}"/>`,
+  )}<rect ${FULL} y="190" height="10" fill="#c98d5e"/>
+  <rect ${FULL} y="${FLOOR}" height="90" fill="#d98f7a"/><path stroke="#c67a66" stroke-width="3" d="M${-EDGE} 286H${1200 + EDGE}M${-EDGE} 314H${1200 + EDGE}"/>
+  ${at(742, 8, nightWindow, 0.86)}${at(-220, 8, nightWindow, 0.86)}${many(
     [
-      [60, 'violet'],
-      [260, 'pink'],
-      [1340, 'pink'],
-      [-150, 'gold'],
-      [1500, 'violet'],
+      [548, jars],
+      [352, plates],
+      [80, jars],
+      [1300, plates],
+      [-420, plates],
     ],
-    ([x, tone]) => at(x, FLOOR + 4, tree(tone), 1.25),
+    ([x, things]) => at(x, 88, kitchenShelf(things)),
   )}
-  ${lampRow([-320, -40, 160, 400], FLOOR + 4, 134)}${lampRow([1290, 1440, 1660], FLOOR + 4, 134)}
-  <rect class="pavement" ${FULL} y="${FLOOR}" height="90"/><path fill="#5a2a80" d="M480 0H1190V${FLOOR}H480Z"/>
-  <path fill="#fff1b8" opacity=".2" d="M760 0H860L980 ${FLOOR}H640Z"/>${many([0, 1, 2, 3, 4, 5, 6, 7, 8, 9], (i) => `<path fill="${i % 2 ? '#d6407f' : '#ff6fa8'}" d="M${480 + i * 71} 0h71v30q-35 26 -71 0Z"/>`)}
-  ${at(480, 0, curtain(1))}${at(1190, 0, curtain(-1))}${lightString(500, 40, 835, 40, 60)}${lightString(835, 40, 1170, 40, 60)}
-  <path fill="#ffb27a" d="M450 ${FLOOR}H1220V${FLOOR + 40}H450Z"/><path fill="#e08a5c" d="M450 ${FLOOR + 40}H1220V${FLOOR + 62}H450Z"/><path class="marquee b1" d="M460 ${FLOOR + 51}H1212"/><path class="marquee b0" stroke-dashoffset="6" d="M460 ${FLOOR + 51}H1212"/>
-  ${at(610, FLOOR + 30, flowers)}${at(1010, FLOOR + 30, flowers)}`;
+  ${at(200, 190, soupPot, 0.9)}${at(580, 190, soupPot, 0.9)}${at(420, 190, smallPlant, 1.2)}${at(1010, 190, smallPlant, 1.2)}${at(1250, 190, soupPot, 0.9)}${at(1062, FLOOR + 14, fridge)}${at(-20, FLOOR + 14, fridge)}
+  <ellipse cx="826" cy="322" rx="262" ry="15" fill="#fff0e4"/><ellipse cx="826" cy="322" rx="232" ry="10" fill="#ffd3c0"/>
+  ${lightString(-420, 14, 160, 14, 26)}${lightString(160, 14, 700, 14, 26)}${lightString(980, 14, 1560, 14, 26)}${many([300, 668, 1006, 1400, -120], (x) => at(x, 0, pendantLamp(30)))}`;

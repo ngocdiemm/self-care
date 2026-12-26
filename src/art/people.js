@@ -67,7 +67,7 @@ const starryDate = `${at(118, 0, sitting({ head: boyHead, size: 0.9, skin: '#f5c
 
 /* ---- Behind a table: the upper body, centred on x = 130 ---- */
 const atTable = ({
-  hair,
+  hair = '',
   head,
   top,
   shade,
@@ -137,21 +137,42 @@ const bikeGirl = `<ellipse cx="96" cy="2" rx="100" ry="6" fill="${DARK}" opacity
   <path fill="#fff" d="M46 -112Q44 -88 62 -88 78 -90 74 -112Z"/><path fill="none" stroke="#fff" stroke-width="2.500" d="M48 -112L98 -148"/><path fill="${LIPS}" d="M60 -96Q54 -101 57 -104 59 -105 60 -103 61 -105 63 -104 66 -101 60 -96Z"/>
   ${at(100, -184, `<g transform="rotate(4)">${girlHead(happyFace, hairClips)}</g>`, HEAD)}</g>`;
 
-/** She plays, he counts the beat beside her. 300 wide, 200 tall. */
-const pianoLesson = `<path fill="#4b2478" d="M0 0V-122Q0 -130 8 -130H52V-82H112V-68H60V0Z"/><path fill="#ffd166" d="M0 -118H52V-113H0ZM60 -68H112V-64H60Z"/><path fill="#fff" d="M56 -88H112V-82H56Z"/>
-  <path stroke="${DARK}" stroke-width="4" stroke-dasharray="4 5" d="M60 -90H108"/><path fill="#6b3aa0" d="M100 -64H108V0H100Z"/>
-  <path fill="#fff6ee" d="M54 -134L84 -138 88 -98 58 -96Z"/><path stroke="#a78bd0" stroke-width="2" d="M60 -126L82 -129M61 -118L83 -121M62 -110L84 -113"/>
-  <path fill="#ffd9a0" d="M12 -130V-146H20V-130Z"/><path class="flame" fill="#ffef9f" d="M16 -164Q24 -152 16 -147 8 -152 16 -164Z"/>
-  <g class="sway">${at(178, -138, looseHair, HEAD)}<path fill="#f6c6a6" d="M169 -120H187V-98H169Z"/></g>
-  <g class="beat"><path fill="none" stroke="#6f86b8" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" d="M242 -48H226V-14M264 -48H280V-14"/><path fill="#fff" d="M210 -8H236V2H210ZM270 -8H296V2H270Z"/>
-  <path fill="#23202b" d="M222 -44L220 -92Q222 -114 244 -116 252 -110 260 -116 282 -114 284 -92L282 -44Z"/><path fill="#7dbb86" d="M221 -96Q223 -113 243 -116H261Q281 -113 283 -96L262 -108H242Z"/><path fill="#f5c49f" d="M243 -120H261L252 -98Z"/><path fill="#93cf9b" stroke="#5f9c69" stroke-width="1" d="M242 -119L252 -98 240 -88 232 -112ZM262 -119L252 -98 264 -88 272 -112Z"/><path stroke="#4a4558" stroke-width="1.600" d="M252 -96V-46"/>
-  <path fill="none" stroke="#34303f" stroke-width="17" stroke-linecap="round" d="M278 -98Q292 -74 276 -56"/><circle cx="274" cy="-53" r="7" fill="#f5c49f"/>
-  <g class="tap"><path fill="none" stroke="#34303f" stroke-width="16" stroke-linecap="round" d="M226 -98Q214 -84 212 -98"/><circle cx="211" cy="-110" r="7.500" fill="#f5c49f"/></g>
-  <g transform="rotate(-7 252 -146)">${at(252, -146, boyHead, 0.88)}</g></g>
-  <path fill="#ff9fc6" d="M136 -44H296V-34H136Z"/><path fill="#8d4f9e" d="M146 -34H154V0H146ZM278 -34H286V0H278Z"/>
-  <g class="sway"><path fill="#ffb8d2" d="M162 -56L157 -86Q160 -104 178 -104 196 -104 200 -86L198 -56Z"/>
-  <path stroke="${SKIN}" stroke-width="9" d="M139 -22L136 -4"/><path fill="#fff0dd" d="M160 -60H200L205 -36H154L149 -14H128L133 -48Q136 -58 160 -60Z"/><path fill="#fff" d="M122 -9H144V2H118Q115 -6 122 -9Z"/><path fill="none" stroke="#ff9fc6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" d="M176 -92L158 -72 122 -88"/><g class="type-1"><circle cx="113" cy="-92" r="7" fill="${SKIN}"/></g>
-  ${at(178, -103, neckline(SKIN))}<g transform="rotate(-6 178 -138)">${at(178, -138, girlHead(calmFace, hairClips), HEAD)}</g></g>`;
+/** Pancakes for two: she whisks, he flips, the cat supervises. 470 wide, 250 tall. */
+const apron = (color, line) =>
+  `<path fill="none" stroke="${color}" stroke-width="5" d="M114 -84L120 -102M146 -84L140 -102"/><path fill="${color}" d="M112 -86H148Q150 -66 164 -60L166 -40H94L96 -60Q110 -66 112 -86Z"/><path fill="none" stroke="${line}" stroke-width="2" d="M114 -81H146"/>${at(130, -66, `<path fill="${line}" d="${HEART_PATH}"/>`)}`;
+const cooking = `<path fill="#b0764f" d="M-62 -66H-8V-58H-62ZM-56 -58H-50L-54 0H-60ZM-20 -58H-14L-10 0H-16Z"/><path stroke="#b0764f" stroke-width="4" d="M-56 -28H-13"/>
+  ${at(-58, -66, `${cat}<path fill="#fff" d="M11 -37Q4 -52 14 -53 21 -62 29 -53 39 -52 32 -37Z"/><path stroke="#e3d7ee" stroke-width="2" d="M12 -40H31"/><path fill="none" stroke="#7dbb86" stroke-width="5" stroke-linecap="round" d="M10 -17Q22 -10 35 -17"/>`)}
+  ${at(
+    -40,
+    -48,
+    atTable({
+      hair: ponytail,
+      head: `<g transform="rotate(5)">${girlHead(happyFace)}<ellipse cx="17" cy="13" rx="5" ry="3" fill="#fff"/></g>`,
+      top: '#fff3c9',
+      shade: '#ffe3a0',
+      arms: 'M96 -84Q72 -60 100 -62M164 -84Q186 -64 150 -80',
+      detail: `${at(130, -99, neckline(SKIN))}${apron('#ff9fc6', '#fff')}`,
+    }),
+  )}
+  ${at(
+    96,
+    -54,
+    atTable({
+      head: `<g transform="rotate(-5)">${boyHead}</g>`,
+      top: '#f7f4fd',
+      shade: '#dfd8ef',
+      arms: 'M96 -84Q76 -58 96 -56M164 -84Q184 -58 194 -64',
+      detail: `<path fill="#f5c49f" d="M121 -104H139L130 -90Z"/><path fill="#fff" stroke="#cfc6e2" stroke-width="1" d="M120 -103L130 -90 118 -84 110 -98ZM140 -103L130 -90 142 -84 150 -98Z"/>${apron('#6cae78', '#fff')}`,
+    }),
+  )}
+  <path fill="#fff6ee" d="M-4 -96H394V-86H-4Z"/><path fill="#ff9a8a" d="M6 -86H384V0H6Z"/><g fill="none" stroke="#ffc3b4" stroke-width="3"><rect x="18" y="-76" width="110" height="64" rx="5"/><rect x="140" y="-76" width="110" height="64" rx="5"/><rect x="262" y="-76" width="110" height="64" rx="5"/></g><path stroke="#fff6ee" stroke-width="4" stroke-linecap="round" d="M62 -66H84M184 -66H206M306 -66H328"/>
+  <circle cx="60" cy="-110" r="6.500" fill="${SKIN}"/><path fill="#8feae2" d="M58 -124H122Q120 -96 102 -96H78Q60 -96 58 -124Z"/><path fill="#fff3c9" d="M62 -124H118L116 -119H64Z"/><g class="write"><path fill="none" stroke="#d9d3ea" stroke-width="2.500" d="M108 -132L98 -120M108 -132Q92 -126 94 -118M108 -132Q108 -120 100 -117"/><path stroke="#8d4f9e" stroke-width="5" stroke-linecap="round" d="M108 -132L117 -146"/><circle cx="112" cy="-138" r="6.500" fill="${SKIN}"/></g>
+  <path fill="#fff" d="M140 -96V-126L144 -132V-140H156V-132L160 -126V-96Z"/><path fill="#8fb4ec" d="M140 -120H160V-106H140ZM143 -143H157V-138H143Z"/><ellipse cx="172" cy="-102" rx="6" ry="7" fill="#ffdcbc"/><ellipse cx="184" cy="-101" rx="6" ry="6" fill="#fff0e0"/>
+  <circle cx="192" cy="-110" r="6.500" fill="#f5c49f"/><path stroke="#b0764f" stroke-width="4" stroke-linecap="round" d="M190 -108L212 -132"/><path fill="#b0764f" d="M208 -130L220 -146 226 -140 214 -126Z"/>
+  <path fill="#5b4a72" d="M318 -108H374V-96H318Z"/><g fill="#ffb84d"><path d="M328 -108l4 -7 4 7ZM342 -108l4 -8 4 8ZM356 -108l4 -7 4 7Z"/></g><path fill="#2f2a48" d="M310 -128H380L372 -115H318Z"/><path stroke="#2f2a48" stroke-width="6" stroke-linecap="round" d="M314 -125L286 -119"/><circle cx="290" cy="-119" r="6.500" fill="#f5c49f"/>
+  <g class="flip"><ellipse cx="345" cy="-131" rx="24" ry="5.500" fill="#e8a552"/><ellipse cx="345" cy="-133" rx="22" ry="4" fill="#ffd894"/></g>
+  <path fill="#fff" d="M226 -96H278L272 -101H232Z"/><g fill="#e8a552" stroke="#ffd894" stroke-width="2"><rect x="234" y="-108" width="36" height="7" rx="3.500"/><rect x="236" y="-115" width="33" height="7" rx="3.500"/></g><circle cx="252" cy="-119" r="4.500" fill="#e8566f"/>
+  <g class="rising" fill="#ff7fa8">${at(156, -196, `<path d="${HEART_PATH}"/>`, 1.3)}${at(174, -216, `<path d="${HEART_PATH}"/>`, 0.8)}</g>`;
 
 /* Standing poses are 230 tall, with the shoulders at y = -160 and the hips at y = -112 */
 const mirror = (html) => `<g transform="translate(100 0) scale(-1 1)">${html}</g>`;
@@ -228,7 +249,7 @@ const PEOPLE = {
   cafe: { html: cafeGirl, box: '-4 -190 268 196' },
   mirror: { html: mirrorGirl, box: '-4 -196 268 202' },
   bike: { html: bikeGirl, box: '-8 -230 206 240' },
-  piano: { html: pianoLesson, box: '-6 -196 310 204' },
+  cooking: { html: cooking, box: '-70 -250 470 256' },
   friends: { html: twoFriends, box: '-10 -260 270 274' },
 };
 

@@ -40,7 +40,7 @@
 .at-ride { --sky-0: #3a2380; --sky-1: #8f4bb8; --sky-2: #ff8f9a; --sky-3: #ffd59a; }
 .at-sea { --sky-0: #0d1f55; --sky-1: #1c5ba6; --sky-2: #35aebf; --sky-3: #d6b4f5; }
 .at-park { --sky-0: #2f3ca0; --sky-1: #5a68cf; --sky-2: #f7a0c0; --sky-3: #ffe0a6; }
-.at-stage { --sky-0: #140c36; --sky-1: #3c2390; --sky-2: #8c4fd8; --sky-3: #f58ac6; }
+.at-kitchen { --sky-0: #2a1c60; --sky-1: #6a3f94; --sky-2: #d0708f; --sky-3: #f5a98c; }
 
 /* Rhinestone and bulb colours */
 .g0 { --gem: var(--rose); }

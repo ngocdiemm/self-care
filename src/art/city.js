@@ -135,7 +135,7 @@ const HEAVENS = {
   ride: disc('sun', 170, 44),
   sea: '<circle class="moon-glow" cx="506" cy="84" r="52"/><path class="moon" d="M514 54A31 31 0 1 0 536 98 27 27 0 0 1 514 54Z"/>',
   park: disc('sun', 96, 30) + balloon(590, 130, 0.55) + balloon(1150, 120, 0.7),
-  stage: disc('moon', 84, 27),
+  kitchen: disc('moon', 84, 27),
 };
 
 const cityHtml = (place) => `<div class="city"><div class="beam one"></div><div class="beam two"></div>

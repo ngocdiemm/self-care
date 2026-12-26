@@ -87,12 +87,6 @@
 .type-1, .type-2 { animation: type .5s ease-in-out infinite alternate; }
 .type-2 { animation-delay: -.3s; }
 @keyframes type { to { transform: translateY(-4px); } }
-.sway { transform-origin: 180px -44px; animation: sway 3.2s ease-in-out infinite alternate; }
-.beat { transform-origin: 252px -44px; animation: sway 3.2s ease-in-out -.8s infinite alternate-reverse; }
-@keyframes sway { from { transform: rotate(-2.5deg); } to { transform: rotate(2.5deg); } }
-.tap { transform-origin: 226px -98px; animation: tap .8s ease-in-out infinite alternate; }
-@keyframes tap { to { transform: rotate(-22deg); } }
-.flame { transform-origin: 16px -147px; animation: flicker .7s ease-in-out infinite alternate; }
 @keyframes flicker { to { transform: scale(.8, 1.15); } }
 .fire { transform-box: fill-box; transform-origin: 50% 100%; animation: flicker .7s ease-in-out infinite alternate; }
 .fire.late { animation-delay: -.4s; }
@@ -113,6 +107,8 @@
 .clap.other { --side: 5px; }
 @keyframes clap { to { transform: translateX(var(--side, -5px)); } }
 .lean-in { transform-origin: 121px -46px; animation: lean 1.8s ease-in-out infinite alternate; --turn: 3deg; }
+.flip { transform-box: fill-box; transform-origin: center; animation: flip 2.2s ease-in-out infinite; }
+@keyframes flip { 0%, 45% { transform: none; } 70% { transform: translateY(-46px) rotate(180deg); } 95%, 100% { transform: rotate(360deg); } }
 .spin { transform-box: fill-box; transform-origin: center; animation: spin 1.6s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .ride-bob { animation: breathe .8s ease-in-out infinite; }
