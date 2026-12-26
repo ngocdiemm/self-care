@@ -59,9 +59,10 @@
 .pavement { fill: #f3b6d3; }
 .road { fill: #33286f; }
 .lane-marks { stroke: #ffe3a3; stroke-width: 3; stroke-dasharray: 34 26; }
+.rail { fill: none; stroke: #fff0f6; stroke-width: 4; stroke-linecap: round; }
 .trunk { fill: #6b3f6e; }
 .pink { fill: #ff9ccb; } .gold { fill: #ffc36e; } .violet { fill: #b79bff; }
-.hair { fill: #4a2a5e; }
+.hair { fill: #4b2c3a; }
 .gold-sign { --light: var(--champagne); }
 .frame { fill: none; stroke: #fff0f6; stroke-width: 7; opacity: .85; }
 .steam { fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; opacity: .8; }
@@ -72,7 +73,7 @@
 .ride { animation: drive 22s linear infinite; }
 .ride svg { position: absolute; bottom: 1%; left: 0; overflow: visible; }
 .left .ride { animation-name: drive-left; }
-.left .ride svg { bottom: 8%; transform: scaleX(-1); }
+.left .ride svg { bottom: 5.5%; transform: scaleX(-1); }
 @keyframes drive { from { transform: translateX(-60%); } to { transform: translateX(150%); } }
 @keyframes drive-left { from { transform: translateX(150%); } to { transform: translateX(-60%); } }
 
@@ -119,7 +120,7 @@
 .evening { position: relative; overflow: hidden; background: linear-gradient(var(--sky-0), var(--sky-1) 38%, var(--sky-2) 72%, var(--sky-3) 88%); }
 .street { position: relative; width: min(100%, 1320px); margin-inline: auto; aspect-ratio: 1200 / 340; }
 .street .ride svg { bottom: 2%; }
-.street .left .ride svg { bottom: 15%; }
+.street .left .ride svg { bottom: 8%; }
 .bokeh { position: absolute; inset: 0; pointer-events: none; }
 .bokeh i { position: absolute; aspect-ratio: 1; border-radius: 50%; background: var(--gem); opacity: .17; }
 
@@ -134,7 +135,6 @@
 @media (max-width: 560px) {
   .hero { height: calc(296px + 96vw); }
   .city { left: -91vw; width: 203vw; }
-  .city .actor { margin-left: 39%; }
   .street { width: 203vw; margin-left: -91vw; }
 }
 @media (max-width: 360px) {

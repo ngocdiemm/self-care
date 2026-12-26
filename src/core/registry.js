@@ -3,7 +3,7 @@
 const DISTRICTS = [];
 const GUIDES = [];
 
-/** @param {{id, title, sign, blurb, note}} district */
+/** @param {{id, title, sign, blurb}} district */
 const defineDistrict = (district) => DISTRICTS.push({ ...district, groups: [] });
 
 /**

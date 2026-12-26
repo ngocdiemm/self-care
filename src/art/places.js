@@ -60,7 +60,7 @@ const cafeHtml = () => `${farBuildings(53, 236, 60, 170, 'far-2')}${farBuildings
     ([x, tone]) => at(x, 240, tree(tone), 1.25),
   )}
   ${at(884, 240, cafe)}${lampRow([-320, -40, 340, 560, 850, 1240, 1500], 240, 134)}${road(236)}
-  <path fill="#ffb3cf" d="M596 242V214H834V242Z"/><path fill="#ff8fbd" d="M568 206H842V216H568Z"/>${at(792, 208, flowers, 0.7)}`;
+  ${at(562, 206, terrace, 1.1)}`;
 
 const seaHtml = () => {
   const random = seededRandom(31);
@@ -117,17 +117,16 @@ const stageHtml =
 
 /* scene: the drawing, actor: [who, x, ground, scale], drift: what floats, and which way */
 const PLACES = {
-  room: { scene: roomHtml, actor: ['working', 640, 306, 1], hero: ['working', 366, 0.62], drift: 'glow' },
+  room: { scene: roomHtml, actor: ['working', 640, 306, 1], drift: 'glow' },
   cafe: {
     scene: cafeHtml,
-    actor: ['chill', 585, 210, 0.92],
-    hero: ['chill', 340, 0.62],
+    actor: ['chill', 605, 211, 0.92],
     drift: 'petal',
     traffic: true,
   },
-  sea: { scene: seaHtml, actor: ['chill', 640, 304, 1], hero: ['chill', 340, 0.62], drift: 'bubble' },
-  park: { scene: parkHtml, actor: ['friends', 670, 318, 1], hero: ['friends', 370, 0.62], drift: 'balloon' },
-  stage: { scene: stageHtml, actor: ['piano', 680, 296, 1.05], hero: ['piano', 352, 0.62], drift: 'note' },
+  sea: { scene: seaHtml, actor: ['chill', 640, 304, 1], drift: 'bubble' },
+  park: { scene: parkHtml, actor: ['friends', 670, 318, 1], drift: 'balloon' },
+  stage: { scene: stageHtml, actor: ['piano', 680, 296, 1.05], drift: 'note' },
 };
 
 /* Every tab has its own place; the topics inside a tab change it again. */

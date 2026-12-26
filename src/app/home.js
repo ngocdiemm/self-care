@@ -56,7 +56,7 @@ const districtHtml = (district) => {
   const tabs = district.groups.map((group) => tabHtml('group', group.index, group === open, group.title));
   return `<div class="panel-head"><div><h2>${district.title}</h2><p>${district.blurb}</p></div>
       <div class="groups" role="tablist" aria-label="Topics">${tabs.join('')}</div></div>
-    ${cardsHtml(open.guides)}<p class="care-note">${district.note}</p>`;
+    ${cardsHtml(open.guides)}`;
 };
 
 const savedHtml = () => {
