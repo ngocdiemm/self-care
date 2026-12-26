@@ -23,12 +23,19 @@
   --light: var(--rose); /* colour of the open district */
   --font: 'Baloo 2', 'Segoe UI', system-ui, sans-serif;
 }
-/* Every district has its own evening. */
-.mental { --light: var(--rose); --sky-0: #1d1552; --sky-1: #5b2f9c; --sky-2: #d65fae; --sky-3: #ffb48f; }
-.skin { --light: var(--champagne); --sky-0: #431a60; --sky-1: #a83684; --sky-2: #ff7d6e; --sky-3: #ffd488; }
-.body { --light: var(--aqua); --sky-0: #0d1f55; --sky-1: #1c5ba6; --sky-2: #35aebf; --sky-3: #d6b4f5; }
-.physical { --light: var(--coral); --sky-0: #2a2f86; --sky-1: #7659c9; --sky-2: #f27fa8; --sky-3: #ffd59a; }
-.saved { --light: var(--lilac); --sky-0: #171145; --sky-1: #40319a; --sky-2: #9468e4; --sky-3: #f7a8dc; }
+/* The light of a district */
+.mental { --light: var(--rose); }
+.skin { --light: var(--champagne); }
+.body { --light: var(--aqua); }
+.physical { --light: var(--coral); }
+.saved { --light: var(--lilac); }
+
+/* The sky of a place, see art/places.js */
+.at-room { --sky-0: #1d1552; --sky-1: #5b2f9c; --sky-2: #d65fae; --sky-3: #ffb48f; }
+.at-cafe { --sky-0: #431a60; --sky-1: #a83684; --sky-2: #ff7d6e; --sky-3: #ffd488; }
+.at-sea { --sky-0: #0d1f55; --sky-1: #1c5ba6; --sky-2: #35aebf; --sky-3: #d6b4f5; }
+.at-park { --sky-0: #2f3ca0; --sky-1: #5a68cf; --sky-2: #f7a0c0; --sky-3: #ffe0a6; }
+.at-stage { --sky-0: #140c36; --sky-1: #3c2390; --sky-2: #8c4fd8; --sky-3: #f58ac6; }
 
 /* Rhinestone and bulb colours */
 .g0 { --gem: var(--rose); }

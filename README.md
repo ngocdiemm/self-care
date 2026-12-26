@@ -24,10 +24,14 @@ index.html      khung trang và danh sách script
 assets/fonts    phông Baloo 2
 styles          màu, nền chung, thành phố, các trang
 src/core        danh sách bài, dữ liệu đã đọc và đã lưu
-src/art         hình rời (cô gái, xe, cây, đèn), thành phố, góc phố, ánh sao
+src/art         hình rời, nhân vật, thành phố, năm khung cảnh, ánh sao
 src/content     nội dung, mỗi file một chủ đề
 src/app         trang chủ, trang bài đọc, điều hướng
 ```
+
+### Khung cảnh
+
+Mỗi tab mở một khung cảnh: phòng làm việc, quán cà phê, bãi biển, công viên, sân khấu piano. Bảng `PLACE_OF_TAB` trong `src/art/places.js` quyết định tab nào ở đâu, màu trời nằm ở `styles/theme.css`.
 
 ### Thêm hoặc sửa bài
 

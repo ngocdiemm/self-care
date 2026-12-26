@@ -112,15 +112,35 @@ const promenade = () => {
       [1490, 'pink'],
     ]
       .map(([x, tone]) => at(x, STREET + 4, tree(tone), 0.8))
-      .join('')}
-    <g class="friends">${at(376, STREET + 4, chillGirl, 0.62)}${at(334, STREET + 4, cat, 0.7)}</g></g>`;
+      .join('')}</g>`;
 };
 
-const cityHtml = () => `<div class="city"><div class="beam one"></div><div class="beam two"></div>
+/* What hangs in the sky of each place */
+const balloon = (x, y, scale) =>
+  at(
+    x,
+    y,
+    '<path fill="#ff7fb2" d="M0 0Q-42 -34 -42 -62A42 42 0 0 1 42 -62Q42 -34 0 0Z"/><path fill="#ffdf9e" d="M0 0Q-18 -34 -18 -62A18 42 0 0 1 18 -62Q18 -34 0 0Z"/><path fill="none" stroke="#fff6ee" stroke-width="2" d="M-8 -6L-7 14M8 -6L7 14"/><path fill="#a8643f" d="M-10 14H10L8 28H-8Z"/>',
+    scale,
+  );
+const disc = (className, y, r) =>
+  `<circle class="${className}-glow" cx="506" cy="${y}" r="${r * 2}"/><circle class="${className}" cx="506" cy="${y}" r="${r}"/>`;
+const HEAVENS = {
+  room: disc('moon', 84, 27),
+  cafe: disc('sun', 150, 40),
+  sea: '<circle class="moon-glow" cx="506" cy="84" r="52"/><path class="moon" d="M514 54A31 31 0 1 0 536 98 27 27 0 0 1 514 54Z"/>',
+  park: disc('sun', 96, 30) + balloon(590, 130, 0.55) + balloon(1150, 120, 0.7),
+  stage: disc('moon', 84, 27),
+};
+
+const cityHtml = (place) => {
+  const [who, x, scale] = PLACES[place].hero;
+  return `<div class="city"><div class="beam one"></div><div class="beam two"></div>
   <svg viewBox="0 0 1200 600" role="group" aria-label="Bling City skyline">
-  <circle class="moon-glow" cx="506" cy="84" r="58"/><circle class="moon" cx="506" cy="84" r="27"/>
+  <g class="heaven">${HEAVENS[place]}</g>
   <g class="clouds">${cloud(330, 250, 1)}${cloud(980, 150, 0.9)}${cloud(-180, 170, 1.2)}${cloud(1240, 230, 1.3)}${cloud(560, 190, 0.6)}</g>
   ${farBuildings(11, GROUND, 90, 230, 'far-2')}${farBuildings(29, GROUND, 50, 150, 'far-1')}
   <g id="towers">${DISTRICTS.map(towerHtml).join('')}</g>
   <svg ${FULL} y="${GROUND}" height="66" viewBox="${-EDGE} ${GROUND} ${1200 + 2 * EDGE} 66" aria-hidden="true">${river()}</svg>
-  ${bridge()}${road(STREET)}${promenade()}</svg>${trafficHtml()}</div>`;
+  ${bridge()}${road(STREET)}${promenade()}</svg>${actorHtml(who, x, STREET + 4, scale, 600)}${trafficHtml()}</div>`;
+};

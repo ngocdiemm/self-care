@@ -8,16 +8,18 @@ const savedButton = (guide) => toggleHtml('saved', isSaved(guide), 'Saved', 'Sav
 const showGuide = (guide) => {
   const { id, title, why, tips, say, tonight, care, district, group, index } = guide;
   const next = GUIDES[(index + 1) % GUIDES.length];
+  const place = placeOf(district.id, group.index);
   document.title = `${title} | Bling City`;
-  $('#page').className = `reading ${district.id}`;
-  $('#page').innerHTML = `${bokehHtml(18)}${skyHtml(24)}<main class="wrap guide" data-guide="${id}">
+  $('#page').className = `reading ${district.id} at-${place}`;
+  $('#page').innerHTML =
+    `${bokehHtml(18)}${skyHtml(24)}${driftHtml(place, 10)}<main class="wrap guide" data-guide="${id}">
     <a class="back" href="#${district.id}">Back to ${district.title}, ${group.title}</a>
     <h1 tabindex="-1">${title}</h1><p class="why">${why}</p>
     <div class="columns"><ul class="tips">${tips.map(([name, text]) => `<li><h2>${name}</h2><p>${text}</p></li>`).join('')}</ul>
       <aside><div class="say">${sparkle()}<small>Say it to yourself</small><q>${say}</q></div>
         <div class="tonight"><small>Try it tonight</small><p>${tonight}</p></div></aside></div>
     ${care ? `<p class="care"><b>Get help when you need it.</b> ${care}</p>` : ''}
-    <div class="actions">${litButton(guide)}${savedButton(guide)}<a class="button next" href="#${next.id}"><small>Next</small>${next.title}</a></div></main>${streetHtml()}`;
+    <div class="actions">${litButton(guide)}${savedButton(guide)}<a class="button next" href="#${next.id}"><small>Next</small>${next.title}</a></div></main>${placeHtml(place)}`;
   scrollTo(0, 0);
   $('h1').focus({ preventScroll: true });
 };

@@ -12,10 +12,10 @@ const guideOfTheDay = () => {
   return GUIDES[(day * 7) % GUIDES.length];
 };
 
-const heroHtml = () => {
+const heroHtml = (place) => {
   const lit = countLit(GUIDES);
   const today = guideOfTheDay();
-  return `<header class="hero">${skyHtml(34)}${cityHtml()}<div class="wrap hero-text">
+  return `<header class="hero">${skyHtml(34)}${cityHtml(place)}${driftHtml(place, 9)}<div class="wrap hero-text">
     <h1 class="logo">Bling City${sparkle()}${sparkle()}</h1>
     <p class="lead">Self-care for the woman you are becoming. Read a guide, light a window.</p>
     <a class="today" href="#${today.id}"><small>Today’s note</small><q>${today.say}</q></a>
@@ -68,7 +68,8 @@ const savedHtml = () => {
 const showHome = () => {
   const district = DISTRICTS.find(({ id }) => id === home.tab);
   document.title = 'Bling City: self-care for modern women';
-  $('#page').className = home.tab;
+  const place = placeOf(home.tab, home.groups[home.tab]);
+  $('#page').className = `${home.tab} at-${place}`;
   $('#page').innerHTML =
-    `${heroHtml()}${navHtml()}<div class="evening">${bokehHtml(26)}${skyHtml(22)}<main class="wrap panel">${district ? districtHtml(district) : savedHtml()}</main>${streetHtml()}</div>`;
+    `${heroHtml(place)}${navHtml()}<div class="evening">${bokehHtml(26)}${skyHtml(22)}${driftHtml(place, 12)}<main class="wrap panel">${district ? districtHtml(district) : savedHtml()}</main>${placeHtml(place)}</div>`;
 };

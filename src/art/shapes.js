@@ -1,4 +1,4 @@
-/* Things you meet in the city: lights, trees, vehicles, a cat and the girl who takes it slow.
+/* Things you meet in the city: lights, trees, vehicles and a cat.
    Every shape stands on y = 0 at its own left edge, so a place is just a translate(). */
 
 /** Same "random" city on every visit. */
@@ -54,25 +54,6 @@ const cat = `<path fill="#fff3ea" d="M4 0Q0 -20 12 -26L10 -40 18 -34H26L34 -40 3
   <path fill="none" stroke="#fff3ea" stroke-width="5" stroke-linecap="round" d="M39 -4Q58 -4 52 -22"/>
   <path fill="#ffab85" d="M10 -40L18 -34 11 -29ZM30 -12Q42 -14 40 0H28Z"/>
   <path fill="none" stroke="#3a2350" stroke-width="1.8" stroke-linecap="round" d="M14 -26Q16 -23 18 -26M25 -26Q27 -23 29 -26M20 -22L21.500 -20.500 23 -22"/>`;
-
-/** Sitting cross-legged with headphones and a warm cup. 160 wide, 200 tall. */
-const chillGirl = `
-  <path class="hair" d="M50 -150Q44 -184 80 -186 118 -186 112 -148 112 -128 124 -112 132 -92 118 -74L44 -74Q28 -90 38 -110 50 -126 50 -150Z"/>
-  <path fill="#f6c6a6" d="M71 -128H89V-104H71Z"/>
-  <path fill="#5f7fd6" d="M16 -10Q8 -36 46 -44H114Q152 -36 144 -10 112 4 80 -8 48 4 16 -10Z"/>
-  <path fill="none" stroke="#4560b4" stroke-width="3" stroke-linecap="round" d="M38 -26Q72 -18 104 -6M122 -26Q104 -18 92 -13"/>
-  <path fill="#fff" d="M22 -12Q38 -16 52 -6 50 2 26 0 18 -2 22 -12ZM138 -12Q122 -16 108 -6 110 2 134 0 142 -2 138 -12Z"/>
-  <path fill="#ff8fbd" d="M48 -38L46 -88Q48 -110 70 -112 80 -104 90 -112 112 -110 114 -88L112 -38Q80 -28 48 -38Z"/>
-  <path fill="none" stroke="#f571a8" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" d="M54 -94Q38 -58 68 -60M106 -94Q122 -58 92 -60"/>
-  <path fill="#fff6ee" d="M70 -78H90V-60Q90 -54 84 -54H76Q70 -54 70 -60Z"/><path fill="#ff8fbd" d="M80 -64Q73 -70 77 -72 79 -73 80 -71 81 -73 83 -72 87 -70 80 -64Z"/>
-  <circle cx="69" cy="-62" r="6.500" fill="#f6c6a6"/><circle cx="91" cy="-62" r="6.500" fill="#f6c6a6"/>
-  <path class="steam" d="M76 -84Q72 -90 76 -96M84 -84Q80 -90 84 -96"/>
-  <ellipse cx="80" cy="-144" rx="23" ry="26" fill="#f9cfb1"/>
-  <path class="hair" d="M55 -138Q50 -174 82 -174 110 -174 105 -138 102 -156 86 -162 70 -154 58 -150Z"/>
-  <path fill="none" stroke="#3a2350" stroke-width="2.200" stroke-linecap="round" d="M65 -142Q70 -137 75 -142M85 -142Q90 -137 95 -142M75 -129Q80 -124 85 -129"/>
-  <circle cx="65" cy="-133" r="4.500" fill="#ff9f9f" opacity=".6"/><circle cx="95" cy="-133" r="4.500" fill="#ff9f9f" opacity=".6"/>
-  <path fill="none" stroke="#fff6ee" stroke-width="6" d="M54 -146Q50 -184 80 -184 110 -184 106 -146"/>
-  <rect x="47" y="-156" width="12" height="24" rx="6" fill="#8feae2"/><rect x="101" y="-156" width="12" height="24" rx="6" fill="#8feae2"/>`;
 
 /* Vehicles face right. Each one is its own small picture, so the browser can move it cheaply. */
 const wheels = (...xs) =>
