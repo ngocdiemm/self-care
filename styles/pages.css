@@ -1,0 +1,72 @@
+/* District tabs */
+.districts { position: sticky; top: 0; z-index: 2; background: var(--water); border-bottom: 1px solid var(--line); }
+.districts .wrap { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; padding-block: 10px; }
+.districts button { display: grid; padding: 8px 14px; border: 0; border-radius: 16px; background: none; text-align: left; line-height: 1.2; }
+.districts small { color: var(--text-soft); }
+.districts button:hover { background: var(--tower); }
+.districts [aria-selected='true'], .groups [aria-selected='true'] { background: var(--light); color: var(--ink); }
+.districts [aria-selected='true'] small { color: var(--ink); }
+
+/* Guides of one group */
+.panel { padding-block: 26px 48px; }
+.panel-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 14px 32px; }
+.panel-head h2 { font-size: 36px; }
+.panel-head p { color: var(--text-soft); }
+.groups { display: flex; gap: 4px; padding: 4px; border-radius: 99px; background: var(--tower); }
+.groups button { padding: 8px 18px; border: 0; border-radius: 99px; background: none; font-weight: 700; }
+.groups [aria-selected='false']:hover { background: #203c68; }
+.cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+.card { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; height: 100%; min-height: 118px; padding: 16px 16px 14px; border-radius: 22px; background: var(--paper); color: var(--ink); font-size: 20px; line-height: 1.2; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 0 26px color-mix(in srgb, var(--light) 55%, transparent); }
+.marks { display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
+.marks .heart { fill: #d94f82; stroke: #d94f82; }
+.pane { width: 22px; height: 28px; border-radius: 5px; background: linear-gradient(90deg, transparent 45%, var(--paper) 45% 55%, transparent 55%), linear-gradient(transparent 45%, var(--paper) 45% 55%, transparent 55%), #b9c1d3; }
+.lit .pane { background: linear-gradient(90deg, transparent 45%, var(--paper) 45% 55%, transparent 55%), linear-gradient(transparent 45%, var(--paper) 45% 55%, transparent 55%), var(--light); box-shadow: 0 0 14px var(--light), 0 0 0 1.5px var(--ink); }
+.care-note, .empty { max-width: 62em; margin-top: 22px; color: var(--text-soft); font-size: 16px; }
+.empty { font-size: 18px; }
+
+/* One guide */
+.reading { position: relative; min-height: 100vh; overflow: hidden; background: linear-gradient(var(--sky-0), var(--sky-1) 45%, #6c5c88); }
+.guide { position: relative; padding-block: 22px 40px; }
+.back { display: inline-block; padding: 6px 0; font-weight: 700; color: var(--light); }
+.guide h1 { margin-top: 6px; font-size: clamp(36px, 4.6vw, 54px); }
+.why { max-width: 44em; margin-top: 8px; font-size: 20px; }
+.columns { display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr); gap: 14px; margin-top: 20px; }
+.tips { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.tips li { padding: 18px 20px; border-radius: 22px; background: var(--paper); color: var(--ink); }
+.tips h2 { margin-bottom: 6px; font-size: 22px; }
+.guide aside { display: grid; gap: 14px; }
+.say, .tonight { position: relative; padding: 18px 20px; border-radius: 22px; }
+.say { background: var(--light); color: var(--ink); }
+.say q { display: block; margin-top: 4px; font-size: 24px; font-weight: 700; line-height: 1.22; }
+.say .sparkle { width: 26px; top: 14px; right: 16px; }
+.tonight { background: var(--water); }
+.tonight small { color: var(--light); }
+.care { margin-top: 14px; padding: 12px 20px; border-radius: 18px; background: rgb(12 28 51 / .7); font-size: 17px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.button.lit { background: var(--paper); border-color: var(--paper); color: var(--ink); }
+.button[aria-pressed='true'].lit { background: var(--champagne); border-color: var(--champagne); box-shadow: 0 0 26px rgb(255 223 158 / .7); }
+.button.saved, .button.next { border-color: var(--text); background: rgb(12 28 51 / .45); }
+[aria-pressed='true'] .heart { fill: currentColor; }
+.next { margin-left: auto; }
+.next small { opacity: .8; }
+
+@media (max-width: 1020px) {
+  .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .columns { grid-template-columns: 1fr; }
+  .guide aside { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .districts .wrap { gap: 2px; width: calc(100% - 12px); }
+  .districts button { padding: 8px 4px; text-align: center; font-size: 15px; }
+  .districts small { display: none; }
+  .panel-head h2 { font-size: 30px; }
+  .groups { width: 100%; }
+  .groups button { flex: 1; padding: 8px 6px; font-size: 16px; line-height: 1.15; }
+  .cards { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .card { min-height: 116px; padding: 14px; font-size: 18px; }
+  .tips, .guide aside { grid-template-columns: 1fr; gap: 10px; }
+  .columns { gap: 10px; }
+  .why { font-size: 18px; }
+  .next { margin-left: 0; }
+}

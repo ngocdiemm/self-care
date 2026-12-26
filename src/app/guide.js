@@ -1,0 +1,33 @@
+/* One guide on one screen: four tips, a sentence to keep and one small action. */
+const toggleHtml = (field, isOn, on, off, icon = '') =>
+  `<button class="button ${field}" data-toggle="${field}" aria-pressed="${isOn}">${icon}<span>${isOn ? on : off}</span></button>`;
+
+const litButton = (guide) => toggleHtml('lit', isLit(guide), 'Window lit', 'Light this window');
+const savedButton = (guide) => toggleHtml('saved', isSaved(guide), 'Saved', 'Save', HEART);
+
+const showGuide = (guide) => {
+  const { id, title, why, tips, say, tonight, care, district, group, index } = guide;
+  const next = GUIDES[(index + 1) % GUIDES.length];
+  document.title = `${title} | Bling City`;
+  $('#page').className = `reading ${district.id}`;
+  $('#page').innerHTML = `${skyHtml(18)}<main class="wrap guide" data-guide="${id}">
+    <a class="back" href="#${district.id}">Back to ${district.title}, ${group.title}</a>
+    <h1 tabindex="-1">${title}</h1><p class="why">${why}</p>
+    <div class="columns"><ul class="tips">${tips.map(([name, text]) => `<li><h2>${name}</h2><p>${text}</p></li>`).join('')}</ul>
+      <aside><div class="say">${sparkle()}<small>Say it to yourself</small><q>${say}</q></div>
+        <div class="tonight"><small>Try it tonight</small><p>${tonight}</p></div></aside></div>
+    ${care ? `<p class="care"><b>Get help when you need it.</b> ${care}</p>` : ''}
+    <div class="actions">${litButton(guide)}${savedButton(guide)}<a class="button next" href="#${next.id}"><small>Next</small>${next.title}</a></div></main>`;
+  scrollTo(0, 0);
+  $('h1').focus({ preventScroll: true });
+};
+
+const toggleMark = (button) => {
+  const guide = GUIDES.find(({ id }) => id === button.closest('[data-guide]').dataset.guide);
+  const { toggle: field } = button.dataset;
+  const isOn = memory.toggle(field, guide.id);
+  button.outerHTML = field === 'lit' ? litButton(guide) : savedButton(guide);
+  const fresh = $(`[data-toggle="${field}"]`);
+  fresh.focus();
+  if (isOn) burst(fresh);
+};

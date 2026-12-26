@@ -1,0 +1,40 @@
+# Bling City
+
+Web self-care bằng tiếng Anh cho phụ nữ tự tin, hiện đại. Bối cảnh là một thành phố ven sông lúc chạng vạng: mỗi toà nhà là một chủ đề, mỗi bài đọc xong thắp sáng một ô cửa sổ.
+
+| Chủ đề | Nhóm bài | Số bài |
+| --- | --- | --- |
+| Mental care | How to be, How to deal with, How to build | 30 |
+| Skin care | Everyday skin, Skin worries | 10 |
+| Body care | Fresh and soft, At home in your body | 10 |
+| Physical care | Move, Eat, sleep, rest | 10 |
+
+Mỗi bài có 4 lời khuyên, một câu để tự nói với mình và một việc nhỏ để làm trong tối nay. Bài có thể lưu lại ở tab **Saved**. Dữ liệu chỉ nằm trong trình duyệt.
+
+Nội dung là lời khuyên chung, không thay cho bác sĩ hay chuyên gia tâm lý.
+
+## Mở web
+
+Mở file `index.html`. Không cần cài gì và không cần mạng.
+
+## Cấu trúc code
+
+```
+index.html      khung trang và danh sách script
+assets/fonts    phông Baloo 2
+styles          màu, nền chung, thành phố, các trang
+src/core        danh sách bài, dữ liệu đã đọc và đã lưu
+src/art         thành phố, ánh sao
+src/content     nội dung, mỗi file một chủ đề
+src/app         trang chủ, trang bài đọc, điều hướng
+```
+
+### Thêm hoặc sửa bài
+
+- Thêm một mục vào `defineGuides(...)` trong `src/content`. Các trường được mô tả ở `src/core/registry.js`.
+- Không đổi `id` của bài đã có, vì ô cửa sổ và bài đã lưu được nhớ theo `id`.
+- Mỗi lần cập nhật, tăng số `?v=` ở mọi link trong `index.html` để trình duyệt tải file mới.
+
+## Giấy phép
+
+Phông Baloo 2 có giấy phép SIL Open Font License, xem `assets/fonts/baloo-2-LICENSE.txt`.

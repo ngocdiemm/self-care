@@ -1,0 +1,30 @@
+/* A river city at dusk: teal night above, peach light at the horizon, blush paper for reading. */
+:root {
+  --sky-0: #10243f;
+  --sky-1: #2b4a72;
+  --sky-2: #9c6d96;
+  --sky-3: #f2a48f;
+  --water: #0c1c33;
+  --tower: #14294a;
+  --line: #3f5f8a;
+  --text: #fff8f3;
+  --text-soft: #c9d6ea;
+
+  --paper: #fff5f0;
+  --ink: #1c2a45;
+  --ink-soft: #55607a;
+
+  --rose: #ffa3c4;
+  --champagne: #ffdf9e;
+  --aqua: #8feae2;
+  --coral: #ffab85;
+  --lilac: #d3bcff;
+
+  --light: var(--rose); /* colour of the open district */
+  --font: 'Baloo 2', 'Segoe UI', system-ui, sans-serif;
+}
+.mental { --light: var(--rose); }
+.skin { --light: var(--champagne); }
+.body { --light: var(--aqua); }
+.physical { --light: var(--coral); }
+.saved { --light: var(--lilac); }
