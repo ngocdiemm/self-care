@@ -2,7 +2,7 @@
    scene: the drawing, actor: [who, x, ground, scale], drift: what floats. The colours are in theme.css. */
 const PLACES = {
   room: { scene: roomHtml, actor: ['study', 628, 326, 1.08], drift: 'glow' },
-  sea: { scene: seaHtml, actor: ['guitar', 676, 304, 1.05], drift: 'bubble' },
+  sea: { scene: seaHtml, actor: ['recital', 652, 312, 1], drift: 'note' },
   stage: { scene: stageHtml, actor: ['piano', 680, 296, 1.05], drift: 'note' },
   cinema: { scene: cinemaHtml, actor: ['film', 598, 246, 0.92], drift: 'glow' },
   vanity: { scene: vanityHtml, actor: ['mirror', 640, 308, 1.02], drift: 'bubble' },

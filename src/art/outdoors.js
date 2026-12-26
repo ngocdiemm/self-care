@@ -20,18 +20,34 @@ const hill = (color, y, wave) => {
   return `<path fill="${color}" d="${d}V340Z"/>`;
 };
 const picnic = `<path fill="#ff7fb2" d="M0 0L22 -20H132L154 0Z"/><path fill="#fff" opacity=".45" d="M36 0L52 -20H66L54 0ZM88 0L90 -20H104L106 0Z"/><path fill="#d98a4e" d="M50 -10V-34H92V-10Z"/><path fill="none" stroke="#d98a4e" stroke-width="4" d="M56 -34Q71 -58 86 -34"/><circle cx="112" cy="-16" r="8" fill="#ff6f6f"/>`;
+/* A small concert by the sea: candles and roses around a wooden stage */
+const beachCandle =
+  '<path fill="#fff6ee" d="M-5 0V-18H5V0Z"/><path class="fire" fill="#ffd166" d="M0 -32Q7 -23 0 -19 -7 -23 0 -32Z"/><circle cy="-24" r="15" fill="#ffd166" opacity=".18"/>';
+const roses = `<path fill="#2f8f76" d="M-44 0Q-52 -26 -28 -30 -18 -48 4 -40 28 -48 32 -28 52 -24 44 0Z"/>${many(
+  [
+    [-28, -14],
+    [-10, -28],
+    [10, -14],
+    [28, -20],
+    [-8, -8],
+    [10, -34],
+  ],
+  ([x, y], i) =>
+    `<circle cx="${x}" cy="${y}" r="8" fill="${i % 2 ? '#ff8a98' : '#d92b47'}"/><path fill="none" stroke="#fff" stroke-width="1.400" opacity=".6" d="M${x - 3} ${y}q3 -5 6 0 -2 5 -5 2"/>`,
+)}`;
 const seaHtml = () => {
   const random = seededRandom(31);
   const waves = Array.from({ length: 70 }, (_, i) => {
     const y = 168 + random() * 84;
     return `<rect class="ripple g${i % 5}" x="${(random() * 2100 - 450).toFixed()}" y="${y.toFixed()}" width="${(12 + (y - 160) * random()).toFixed()}" height="2.5" rx="1"/>`;
   });
-  return `${farBuildings(17, 166, 14, 62, 'far-1')}<rect ${FULL} y="164" height="180" fill="#2a56a8"/><path fill="#fff3da" opacity=".35" d="M690 164H730L790 262H630Z"/>${waves.join('')}
-  ${at(420, 200, boat, 0.8)}${at(960, 190, boat, 0.6)}
+  return `${farBuildings(17, 166, 14, 62, 'far-1')}<rect ${FULL} y="164" height="180" fill="#2a56a8"/><circle cx="905" cy="66" r="30" fill="#fff1b8"/><circle cx="905" cy="66" r="54" fill="#fff1b8" opacity=".18"/><path fill="#fff3da" opacity=".35" d="M885 164H925L985 262H825Z"/>${waves.join('')}
+  ${at(420, 200, boat, 0.8)}${at(170, 190, boat, 0.6)}
   <path fill="#ffc9a3" d="M${-EDGE} 340V262Q100 226 500 250T1200 246 1700 250V340Z"/><path fill="none" stroke="#fff" stroke-width="5" opacity=".7" d="M${-EDGE} 260Q100 224 500 248T1200 244 1700 248"/>
-  ${at(300, 290, palm, 1.1)}${at(1080, 288, palm, 1.15)}${at(-120, 290, palm, 1.2)}${at(1420, 290, palm)}
-  ${lightString(312, 128, 570, 160, 40)}${lightString(570, 160, 1084, 120, 60)}${at(570, 296, lamp(140))}
-  <path fill="#8feae2" d="M610 312L640 284H890L920 312Z"/><path fill="#fff" opacity=".5" d="M680 312L696 284H716L704 312ZM810 312L804 284H824L834 312Z"/>${at(850, 308, picnic, 0.8)}`;
+  ${at(300, 290, palm, 1.1)}${at(1130, 292, palm, 1.15)}${at(-120, 290, palm, 1.2)}${at(1420, 290, palm)}
+  ${lightString(312, 128, 570, 160, 40)}${lightString(570, 160, 1134, 124, 60)}${at(570, 296, lamp(140))}
+  <path fill="#d9976a" d="M606 284H1062L1096 328H572Z"/><path stroke="#c07f55" stroke-width="2" d="M599 293H1069M592 302H1076M584 312H1084"/><path fill="#a8643f" d="M572 328H1096V336H572Z"/><path class="marquee b1" d="M578 332H1092"/>
+  ${many([590, 612, 1044, 1066, 1086], (x, i) => at(x, 316 + (i % 2) * 6, beachCandle, 1 + (i % 2) * 0.3))}${at(500, 318, roses)}${at(1140, 320, roses)}${at(220, 316, roses)}`;
 };
 
 const kite = `<path fill="#ff7fb2" d="M0 -30L22 0 0 34 -22 0Z"/><path fill="#ffdf9e" d="M0 -30L22 0H0ZM0 34L-22 0H0Z"/><path fill="none" stroke="#fff" stroke-width="2" d="M0 34Q-16 70 10 100T0 160"/>`;

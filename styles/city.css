@@ -109,6 +109,10 @@
 .rising { animation: breathe 2.6s ease-in-out infinite; }
 .spine { fill: #fff6ee; font-size: 9px; font-weight: 700; text-anchor: middle; }
 .mug { fill: #7a4a3e; font-size: 8.5px; }
+.clap { animation: clap .36s ease-in-out infinite alternate; }
+.clap.other { --side: 5px; }
+@keyframes clap { to { transform: translateX(var(--side, -5px)); } }
+.lean-in { transform-origin: 121px -46px; animation: lean 1.8s ease-in-out infinite alternate; --turn: 3deg; }
 .spin { transform-box: fill-box; transform-origin: center; animation: spin 1.6s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .ride-bob { animation: breathe .8s ease-in-out infinite; }
