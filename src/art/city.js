@@ -128,6 +128,11 @@ const disc = (className, y, r) =>
 const HEAVENS = {
   room: disc('moon', 84, 27),
   cinema: disc('sun', 150, 40),
+  vanity: disc('moon', 70, 32),
+  cafe: disc('sun', 150, 40),
+  studio: disc('sun', 120, 36),
+  roof: disc('moon', 70, 36),
+  ride: disc('sun', 170, 44),
   sea: '<circle class="moon-glow" cx="506" cy="84" r="52"/><path class="moon" d="M514 54A31 31 0 1 0 536 98 27 27 0 0 1 514 54Z"/>',
   park: disc('sun', 96, 30) + balloon(590, 130, 0.55) + balloon(1150, 120, 0.7),
   stage: disc('moon', 84, 27),
