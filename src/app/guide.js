@@ -1,4 +1,5 @@
 /* One guide on one screen: four tips, a sentence to keep and one small action. */
+const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5L4 12 11 19"/></svg>';
 const toggleHtml = (field, isOn, on, off, icon = '') =>
   `<button class="button ${field}" data-toggle="${field}" aria-pressed="${isOn}">${icon}<span>${isOn ? on : off}</span></button>`;
 
@@ -13,7 +14,7 @@ const showGuide = (guide) => {
   $('#page').className = `reading ${district.id} at-${place}`;
   $('#page').innerHTML =
     `${bokehHtml(18)}${skyHtml(24)}${driftHtml(place, 10)}<main class="wrap guide" data-guide="${id}">
-    <a class="back" href="#${district.id}">Back to ${district.title}, ${group.title}</a>
+    <a class="back" href="#${district.id}" aria-label="Back to ${district.title}, ${group.title}">${ARROW}</a>
     <h1 tabindex="-1">${title}</h1><p class="why">${why}</p>
     <div class="columns"><ul class="tips">${tips.map(([name, text]) => `<li><h2>${name}</h2><p>${text}</p></li>`).join('')}</ul>
       <aside><div class="say">${sparkle()}<small>Say it to yourself</small><q>${say}</q></div>
