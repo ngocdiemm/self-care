@@ -24,7 +24,7 @@ index.html      khung trang và danh sách script
 assets/fonts    phông Baloo 2
 styles          màu, nền chung, thành phố, các trang
 src/core        danh sách bài, dữ liệu đã đọc và đã lưu
-src/art         thành phố, ánh sao
+src/art         hình rời (cô gái, xe, cây, đèn), thành phố, góc phố, ánh sao
 src/content     nội dung, mỗi file một chủ đề
 src/app         trang chủ, trang bài đọc, điều hướng
 ```

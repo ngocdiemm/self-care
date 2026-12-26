@@ -24,7 +24,7 @@ const burst = (element) => {
       `left:${left + width / 2}px;top:${top + height / 2}px;width:${8 + (i % 4) * 5}px`,
     );
     const star = holder.firstChild;
-    star.classList.add('flying', `g${i % 4}`);
+    star.classList.add('flying', `g${i % 5}`);
     document.body.append(star);
     const angle = (i / 18) * Math.PI * 2;
     const distance = 70 + (i % 3) * 45;

@@ -1,6 +1,7 @@
 /* Hero and skyline */
-.hero { position: relative; overflow: hidden; height: clamp(440px, 46.67vw, 640px); background: linear-gradient(var(--sky-0), var(--sky-1) 34%, var(--sky-2) 62%, var(--sky-3) 78%); }
-.city { position: absolute; bottom: 0; right: 50%; width: min(100%, 1400px); transform: translateX(50%); overflow: visible; }
+.hero { position: relative; overflow: hidden; height: clamp(460px, 50vw, 660px); background: linear-gradient(var(--sky-0), var(--sky-1) 34%, var(--sky-2) 62%, var(--sky-3) 78%); }
+.city { position: absolute; bottom: 0; left: 50%; width: min(100%, 1320px); aspect-ratio: 2; transform: translateX(-50%); }
+.city > svg, .street > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .hero-text { position: relative; pointer-events: none; padding-top: clamp(40px, 6vw, 84px); }
 .hero-text a { pointer-events: auto; }
 .logo { position: relative; width: max-content; font-size: clamp(58px, 7vw, 88px); line-height: 1; letter-spacing: -.02em; background: linear-gradient(100deg, var(--champagne) 10%, #fff 30%, var(--rose) 48%, #fff 62%, var(--champagne) 85%) 0 / 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 0 18px rgb(255 190 200 / .45)); animation: shine 9s linear infinite; }
@@ -8,44 +9,91 @@
 .logo .sparkle + .sparkle { width: 18px; top: 26px; right: -38px; animation-delay: -1.4s; }
 @keyframes shine { to { background-position: -200% 0; } }
 .lead { max-width: 21em; margin-top: 10px; font-size: 20px; }
-.today { display: block; width: min(370px, 100%); margin-top: 18px; padding: 14px 20px; border-radius: 22px; background: var(--paper); color: var(--ink); text-decoration: none; line-height: 1.3; box-shadow: 0 10px 30px rgb(12 28 51 / .35); transition: transform .2s; }
+.today { display: block; width: min(370px, 100%); margin-top: 18px; padding: 14px 20px; border-radius: 22px; background: var(--paper); color: var(--ink); text-decoration: none; line-height: 1.3; box-shadow: 0 10px 30px rgb(29 21 82 / .4); transition: transform .2s; }
 .today:hover { transform: translateY(-3px); }
 .today small { display: block; color: var(--ink-soft); }
 .today q { font-size: 20px; font-weight: 700; }
-.count { width: max-content; margin-top: 12px; padding: 2px 14px; border-radius: 99px; background: rgb(12 28 51 / .72); font-size: 16px; }
+.count { width: max-content; margin-top: 12px; padding: 2px 14px; border-radius: 99px; background: rgb(29 21 82 / .75); font-size: 16px; }
+
 
 .moon { fill: #fff3da; }
-.moon-glow { fill: #ffe9c9; opacity: .16; }
-.far-2 { fill: #7c6592; } .far-1 { fill: #44527f; }
-.far-2 .dot { fill: #ffd9b8; opacity: .55; } .far-1 .dot { fill: #ffdca8; opacity: .8; }
-.wall { fill: var(--tower); stroke: var(--light); stroke-width: 2; }
-.building { cursor: pointer; }
-.building .wall { transition: fill .2s; }
-.building:hover .wall { fill: #203c68; }
-.building:focus-visible { outline: none; }
-.building:focus-visible .wall { stroke: #fff; stroke-width: 5; }
-.window { fill: #35507c; }
-.window.lit { fill: var(--light); filter: drop-shadow(0 0 5px var(--light)); }
+.moon-glow { fill: #ffe9c9; opacity: .2; }
+.clouds { fill: #fff; opacity: .2; }
+.beam { position: absolute; left: 63%; bottom: 40%; width: 11%; height: 75%; transform-origin: 50% 100%; background: linear-gradient(transparent, rgb(255 240 200 / .32)); clip-path: polygon(0 0, 100% 0, 54% 100%, 46% 100%); animation: sweep 13s ease-in-out infinite alternate; }
+.beam.two { left: 78%; background: linear-gradient(transparent, rgb(143 234 226 / .34)); animation-duration: 17s; animation-direction: alternate-reverse; }
+@keyframes sweep { from { transform: rotate(-34deg); } to { transform: rotate(28deg); } }
+
+/* Buildings */
+.far-2 { opacity: .72; }
+.far-2 .tone0 { fill: #a565c4; } .far-2 .tone1 { fill: #c46bb0; } .far-2 .tone2 { fill: #7d6bd1; } .far-2 .tone3 { fill: #5f86cf; }
+.far-1 .tone0 { fill: #5a3a9e; } .far-1 .tone1 { fill: #7a3f98; } .far-1 .tone2 { fill: #3f4aa3; } .far-1 .tone3 { fill: #346a9f; }
+.antenna { stroke: #ffd9f0; stroke-width: 2; }
+.dot { opacity: .9; }
+.wall { stroke: var(--light); stroke-width: 2; }
+.tower { cursor: pointer; }
+.tower .wall { transition: filter .2s; }
+.tower:hover .wall { filter: brightness(1.2); }
+.tower:focus-visible { outline: none; }
+.tower:focus-visible .wall { stroke: #fff; stroke-width: 5; }
+.window { fill: #fff; opacity: .26; }
+.window.lit { fill: #fffbe6; opacity: 1; stroke: var(--light); stroke-opacity: .6; stroke-width: 6; paint-order: stroke; }
 .sign { fill: #fff; stroke: var(--light); stroke-width: 5; paint-order: stroke; font: 800 27px var(--font); text-anchor: middle; letter-spacing: .06em; filter: drop-shadow(0 0 9px var(--light)); }
-.water { fill: var(--water); }
-.quay { fill: #0a1629; }
-.reflection { opacity: .32; }
-.ripple { fill: #ffc9ad; opacity: .4; animation: drift 6s ease-in-out infinite alternate; }
-.r1 { fill: var(--rose); animation-delay: -2s; } .r2 { fill: var(--aqua); animation-delay: -4s; } .r3 { fill: var(--champagne); animation-delay: -5s; }
-@keyframes drift { to { transform: translateX(26px); opacity: .12; } }
-.tram { fill: #fff0e6; animation: ride 34s linear infinite; }
-.tram-window { fill: #e79a72; }
-@keyframes ride { from { transform: translateX(-600px); } to { transform: translateX(1750px); } }
+
+/* Lights: bulbs blink in three groups. Steps keep the drawing cheap. */
+.marquee { fill: none; stroke: #fff7d6; stroke-width: 4.5; stroke-linecap: round; stroke-dasharray: 0 12; }
+.cable { fill: none; stroke: #2a1f5c; stroke-width: 1.6; }
+.b0, .b1, .b2 { animation: blink 2.4s steps(1) infinite; }
+.b1 { animation-delay: -.8s; } .b2 { animation-delay: -1.6s; }
+@keyframes blink { 50% { opacity: .3; } }
+.halo { fill: #fff1b8; opacity: .24; }
+.globe { fill: #fffbe0; }
+.pole { fill: none; stroke: #2a1f5c; stroke-width: 4; stroke-linecap: round; }
+
+/* River, bridge, street */
+.water { fill: #3a2a8c; }
+.reflection { opacity: .5; }
+.ripple { opacity: .6; }
+.bridge path:not(.cable), .bridge rect { fill: #ff9fc6; }
+.pavement { fill: #f3b6d3; }
+.road { fill: #33286f; }
+.lane-marks { stroke: #ffe3a3; stroke-width: 3; stroke-dasharray: 34 26; }
+.trunk { fill: #6b3f6e; }
+.pink { fill: #ff9ccb; } .gold { fill: #ffc36e; } .violet { fill: #b79bff; }
+.hair { fill: #4a2a5e; }
+.steam { fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; opacity: .8; }
+.front { pointer-events: none; }
+
+/* Traffic: each vehicle is moved by the compositor, as wide as the scene */
+.traffic, .lane, .ride { position: absolute; inset: 0; pointer-events: none; }
+.ride { animation: drive 22s linear infinite; }
+.ride svg { position: absolute; bottom: 1%; left: 0; overflow: visible; }
+.left .ride { animation-name: drive-left; }
+.left .ride svg { bottom: 8%; transform: scaleX(-1); }
+@keyframes drive { from { transform: translateX(-60%); } to { transform: translateX(150%); } }
+@keyframes drive-left { from { transform: translateX(150%); } to { transform: translateX(-60%); } }
+
+/* The evening behind the guides */
+.evening { position: relative; overflow: hidden; background: linear-gradient(var(--sky-0), var(--sky-1) 38%, var(--sky-2) 72%, var(--sky-3) 88%); }
+.street { position: relative; width: min(100%, 1320px); margin-inline: auto; aspect-ratio: 1200 / 340; }
+.street .ride svg { bottom: 2%; }
+.street .left .ride svg { bottom: 15%; }
+.bokeh { position: absolute; inset: 0; pointer-events: none; }
+.bokeh i { position: absolute; aspect-ratio: 1; border-radius: 50%; background: var(--gem); opacity: .17; }
 
 /* Small screens: the text sits in the sky and the four towers fill the width below it. */
 @media (max-width: 860px) {
-  .hero { height: calc(312px + 55vw); }
-  .city { right: auto; left: -30vw; width: 130vw; transform: none; }
+  .hero { height: calc(312px + 62vw); }
+  .city { left: -30vw; width: 130vw; transform: none; }
   .hero-text { padding-top: 26px; }
   .lead { font-size: 18px; }
   .count, .moon, .moon-glow { display: none; }
 }
 @media (max-width: 560px) {
-  .hero { height: calc(300px + 85vw); }
-  .city { bottom: -7vw; left: -91vw; width: 203vw; }
+  .hero { height: calc(296px + 96vw); }
+  .city { left: -91vw; width: 203vw; }
+  .friends { transform: translateX(470px); }
+  .street { width: 203vw; margin-left: -91vw; }
+}
+@media (max-width: 360px) {
+  .hero { height: calc(324px + 96vw); }
 }

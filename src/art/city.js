@@ -1,29 +1,31 @@
-/* The skyline: four buildings by a river at dusk. Every guide is a window, lit when it has been read. */
+/* The skyline: four towers by a river, a bridge of lights and a busy street.
+   Every guide is a window of its tower, lit when it has been read. */
 const GROUND = 432;
+const STREET = 494;
 const EDGE = 500; /* the city goes on beyond the picture, for wide screens */
+const FULL = `x="${-EDGE}" width="${1200 + 2 * EDGE}"`;
 
-/** Same "random" city on every visit. */
-const seededRandom = (seed) => () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-
-const farBuildings = (seed, minHeight, maxHeight, className) => {
+const farBuildings = (seed, ground, minHeight, maxHeight, className) => {
   const random = seededRandom(seed);
   let html = '';
   for (let x = -EDGE; x < 1200 + EDGE;) {
     const width = 38 + random() * 52;
     const height = minHeight + random() * (maxHeight - minHeight);
-    const top = GROUND - height;
-    html += `<rect x="${x.toFixed()}" y="${top.toFixed()}" width="${width.toFixed()}" height="${height.toFixed()}"/>`;
+    const top = ground - height;
+    html += `<rect class="tone${Math.floor(random() * 4)}" x="${x.toFixed()}" y="${top.toFixed()}" width="${width.toFixed()}" height="${height.toFixed()}" rx="3"/>`;
+    if (random() > 0.7)
+      html += `<path class="antenna" d="M${(x + width / 2).toFixed()} ${top.toFixed()}v-22"/>`;
     for (let wx = x + 8; wx < x + width - 9; wx += 11)
-      for (let wy = top + 10; wy < GROUND - 14; wy += 15)
-        if (random() > 0.72)
-          html += `<rect class="dot" x="${wx.toFixed()}" y="${wy.toFixed()}" width="4" height="6"/>`;
+      for (let wy = top + 10; wy < ground - 14; wy += 15)
+        if (random() > 0.55)
+          html += `<rect class="dot g${Math.floor(random() * 5)}" x="${wx.toFixed()}" y="${wy.toFixed()}" width="5" height="7"/>`;
     x += width + random() * 8;
   }
   return `<g class="${className}">${html}</g>`;
 };
 
-/* x, width and height of each building, columns of windows, and its roof (drawn from the top left corner) */
-const BUILDINGS = {
+/* x, width and height of each tower, columns of windows, and its roof (drawn from the top left corner) */
+const TOWERS = {
   skin: { x: 556, width: 112, height: 196, columns: 2, roof: 'M0 0a56 46 0 0 1 112 0Z', signY: -58 },
   mental: {
     x: 688,
@@ -47,46 +49,78 @@ const BUILDINGS = {
 const windowsOf = (district, { width, height, columns }) => {
   const guides = guidesOf(district);
   const rows = guides.length / columns;
-  const stepX = (width - 16) / columns;
+  const stepX = (width - 20) / columns;
   const stepY = (height - 40) / rows;
   return guides
     .map((guide, i) => {
-      const x = 8 + (i % columns) * stepX + stepX * 0.16;
+      const x = 10 + (i % columns) * stepX + stepX * 0.16;
       const y = 14 + Math.floor(i / columns) * stepY;
       return `<rect class="window${isLit(guide) ? ' lit' : ''}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(stepX * 0.68).toFixed(1)}" height="${(stepY * 0.62).toFixed(1)}" rx="3"/>`;
     })
     .join('');
 };
 
-const buildingHtml = (district) => {
+const towerHtml = (district) => {
   const { id, title, sign } = district;
-  const shape = BUILDINGS[id];
+  const shape = TOWERS[id];
+  const { x, width, height, roof, signY } = shape;
   const guides = guidesOf(district);
-  return `<a class="building ${id}" href="#${id}" aria-label="${title}: ${countLit(guides)} of ${guides.length} windows lit">
-    <g transform="translate(${shape.x} ${GROUND - shape.height})">
-      <path class="wall" d="${shape.roof}"/><rect class="wall" width="${shape.width}" height="${shape.height}"/>
+  return `<a class="tower ${id}" href="#${id}" aria-label="${title}: ${countLit(guides)} of ${guides.length} windows lit">
+    <g transform="translate(${x} ${GROUND - height})">
+      <path class="wall" fill="url(#wall-${id})" d="${roof}"/><rect class="wall" fill="url(#wall-${id})" width="${width}" height="${height}"/>
+      <path class="marquee b0" d="M0 ${height}V0H${width}V${height}"/><path class="marquee b1" stroke-dashoffset="6" d="M0 ${height}V0H${width}V${height}"/>
       ${windowsOf(district, shape)}
-      <text class="sign" x="${shape.width / 2}" y="${shape.signY}">${sign}</text>
+      <text class="sign" x="${width / 2}" y="${signY}">${sign}</text>
     </g></a>`;
 };
 
-const tram = `<g class="tram"><rect width="150" height="24" rx="9"/>${[10, 32, 54, 76, 98, 120]
-  .map((x) => `<rect class="tram-window" x="${x}" y="6" width="17" height="10" rx="3"/>`)
-  .join('')}</g>`;
-
-const ripples = () => {
-  const random = seededRandom(77);
-  return Array.from({ length: 34 }, (_, i) => {
-    const width = 20 + random() * 80;
-    return `<rect class="ripple r${i % 4}" x="${(random() * 1180).toFixed()}" y="${(452 + random() * 100).toFixed()}" width="${width.toFixed()}" height="2.5" rx="1"/>`;
-  }).join('');
+const bridge = () => {
+  const pillars = [-330, 20, 370];
+  const spans = pillars.slice(1).map((x, i) => lightString(pillars[i], 318, x, 318, 150));
+  return `<g class="bridge">${spans.join('')}${lightString(370, 318, 556, 424, 30)}
+    ${pillars.map((x) => `<path d="M${x - 9} 446V312H${x + 9}V446Z"/>`).join('')}<rect x="${-EDGE}" y="420" width="1060" height="9"/></g>`;
 };
 
-const cityHtml = () => `<svg class="city" viewBox="0 0 1200 560" role="group" aria-label="Bling City skyline">
+const cloud = (x, y, scale) =>
+  at(x, y, '<path d="M0 0Q2 -20 24 -18 32 -40 58 -34 78 -44 90 -22 116 -24 118 0Z"/>', scale);
+
+const river = () => {
+  const random = seededRandom(77);
+  const ripples = Array.from({ length: 60 }, (_, i) => {
+    const width = 16 + random() * 70;
+    return `<rect class="ripple g${i % 5}" x="${(random() * 1900 - 350).toFixed()}" y="${(GROUND + 8 + random() * 50).toFixed()}" width="${width.toFixed()}" height="2.4" rx="1"/>`;
+  });
+  return `<rect class="water" ${FULL} y="${GROUND}" height="66"/><use class="reflection" href="#towers" transform="translate(0 ${GROUND * 2}) scale(1 -1)"/>${ripples.join('')}`;
+};
+
+/** Pavement and road; lane marks sit between the two lanes of traffic. */
+const road = (top) =>
+  `<rect class="pavement" ${FULL} y="${top}" height="14"/><rect class="road" ${FULL} y="${top + 14}" height="140"/><path class="lane-marks" d="M${-EDGE} ${top + 60}H${1200 + EDGE}"/>`;
+
+const promenade = () => {
+  const lamps = [-380, -160, 60, 280, 500, 720, 940, 1160, 1380, 1600];
+  return `<g class="front">${lamps
+    .slice(1)
+    .map((x, i) => lightString(lamps[i], STREET - 78, x, STREET - 78, 20))
+    .join('')}
+    ${lamps.map((x) => at(x, STREET + 4, lamp(84))).join('')}
+    ${[
+      [-270, 'pink'],
+      [-50, 'gold'],
+      [170, 'pink'],
+      [1270, 'violet'],
+      [1490, 'pink'],
+    ]
+      .map(([x, tone]) => at(x, STREET + 4, tree(tone), 0.8))
+      .join('')}
+    <g class="friends">${at(376, STREET + 4, chillGirl, 0.62)}${at(334, STREET + 4, cat, 0.7)}</g></g>`;
+};
+
+const cityHtml = () => `<div class="city"><div class="beam one"></div><div class="beam two"></div>
+  <svg viewBox="0 0 1200 600" role="group" aria-label="Bling City skyline">
   <circle class="moon-glow" cx="506" cy="84" r="58"/><circle class="moon" cx="506" cy="84" r="27"/>
-  ${farBuildings(11, 90, 230, 'far-2')}${farBuildings(29, 50, 150, 'far-1')}
-  <g id="towers">${DISTRICTS.map(buildingHtml).join('')}</g>
-  <rect class="water" x="${-EDGE}" y="${GROUND}" width="${1200 + 2 * EDGE}" height="${560 - GROUND}"/>
-  <svg y="${GROUND}" width="1200" height="${560 - GROUND}" viewBox="0 ${GROUND} 1200 ${560 - GROUND}" aria-hidden="true"><use class="reflection" href="#towers" transform="translate(0 ${GROUND * 2}) scale(1 -1)"/>${ripples()}</svg>
-  <rect class="quay" x="${-EDGE}" y="${GROUND - 4}" width="${1200 + 2 * EDGE}" height="12"/>
-  <g transform="translate(0 ${GROUND - 28})" aria-hidden="true">${tram}</g></svg>`;
+  <g class="clouds">${cloud(330, 250, 1)}${cloud(980, 150, 0.9)}${cloud(-180, 170, 1.2)}${cloud(1240, 230, 1.3)}${cloud(560, 190, 0.6)}</g>
+  ${farBuildings(11, GROUND, 90, 230, 'far-2')}${farBuildings(29, GROUND, 50, 150, 'far-1')}
+  <g id="towers">${DISTRICTS.map(towerHtml).join('')}</g>
+  <svg ${FULL} y="${GROUND}" height="66" viewBox="${-EDGE} ${GROUND} ${1200 + 2 * EDGE} 66" aria-hidden="true">${river()}</svg>
+  ${bridge()}${road(STREET)}${promenade()}</svg>${trafficHtml()}</div>`;

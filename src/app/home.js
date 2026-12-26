@@ -45,8 +45,8 @@ const navHtml = () => {
   return `<nav class="districts"><div class="wrap" role="tablist" aria-label="Districts">${tabs.join('')}${saved}</div></nav>`;
 };
 
-const cardHtml = (guide) =>
-  `<li><a class="card ${guide.district.id}${isLit(guide) ? ' lit' : ''}" href="#${guide.id}"><b>${guide.title}</b>
+const cardHtml = (guide, i) =>
+  `<li><a class="card g${i % 5}${isLit(guide) ? ' lit' : ''}" href="#${guide.id}"><b>${guide.title}</b>
     <span class="marks">${isSaved(guide) ? HEART : ''}<span class="pane" role="img" aria-label="${isLit(guide) ? 'Window lit' : 'Window dark'}"></span></span></a></li>`;
 
 const cardsHtml = (guides) => `<ul class="cards">${guides.map(cardHtml).join('')}</ul>`;
@@ -70,5 +70,5 @@ const showHome = () => {
   document.title = 'Bling City: self-care for modern women';
   $('#page').className = home.tab;
   $('#page').innerHTML =
-    `${heroHtml()}${navHtml()}<main class="wrap panel">${district ? districtHtml(district) : savedHtml()}</main>`;
+    `${heroHtml()}${navHtml()}<div class="evening">${bokehHtml(26)}${skyHtml(22)}<main class="wrap panel">${district ? districtHtml(district) : savedHtml()}</main>${streetHtml()}</div>`;
 };

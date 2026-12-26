@@ -18,7 +18,7 @@ h1:focus { outline: none; }
 
 .sparkle { position: absolute; aspect-ratio: 1; fill: #fff; animation: twinkle 5s ease-in-out infinite; pointer-events: none; }
 .flying { position: fixed; z-index: 9; animation: none; }
-.g0 { fill: var(--rose); } .g1 { fill: var(--champagne); } .g2 { fill: var(--aqua); } .g3 { fill: var(--lilac); }
+.flying, svg .g0, svg .g1, svg .g2, svg .g3, svg .g4 { fill: var(--gem); }
 @keyframes twinkle { 50% { opacity: .15; transform: scale(.6); } }
 
 @media (max-width: 640px) {
@@ -28,3 +28,4 @@ h1:focus { outline: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+.paints { position: absolute; }
