@@ -14,4 +14,4 @@ const doctor = {
   bottom: ['trousers', '#7fc7bd'],
 };
 
-const SPORTY = { hair: 'pony', extra: sweatband, isShort: true };
+const SPORTY = { hair: 'pony', extra: sweatband('#8feae2'), isShort: true };

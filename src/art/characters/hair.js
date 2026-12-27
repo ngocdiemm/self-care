@@ -12,6 +12,14 @@ const bun =
 const bobHair =
   '<path class="hair" d="M-28 -6Q-32 -39 0 -40 32 -39 28 -6L32 28Q24 36 12 32L-12 32Q-24 36 -32 28Z"/>';
 
+/* Cheryl: long, dark and perfectly straight */
+const straightHair =
+  '<path class="hair" d="M-28 -8Q-32 -39 0 -40 32 -39 28 -8L35 96Q24 101 13 99L10 40H-10L-13 99Q-24 101 -35 96Z"/><path fill="none" stroke="#5c4350" stroke-width="1.600" stroke-linecap="round" d="M-27 30L-29 88M-20 40L-21 90M27 30L29 88M20 40L21 90"/>';
+
+/* the part that falls over her shoulders, drawn in front of the body */
+const straightLocks =
+  '<path class="hair" d="M-28 -8L-25 -6Q-24 8 -22 18L-17 84Q-26 88 -34 85ZM28 -8L25 -6Q24 8 22 18L17 84Q26 88 34 85Z"/><path fill="none" stroke="#5c4350" stroke-width="1.500" stroke-linecap="round" d="M-27 24L-28 74M27 24L28 74"/>';
+
 const curls = `<g class="hair"><circle cy="-5" r="29"/>${[
   [-24, -14, 15],
   [-14, -32, 16],

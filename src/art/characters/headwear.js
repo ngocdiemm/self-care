@@ -35,6 +35,10 @@ const crown =
 const roundGlasses =
   '<g fill="#fff" fill-opacity=".2" stroke="#5b4a72" stroke-width="2.200"><circle cx="-11" cy="3" r="9"/><circle cx="11" cy="3" r="9"/></g><path stroke="#5b4a72" stroke-width="2.200" d="M-2 2H2"/>';
 
+/* Natalie's glasses: big, round and thin */
+const girlGlasses =
+  '<g fill="#fff" fill-opacity=".16" stroke="#4a2c3c" stroke-width="2"><circle cx="-11.500" cy="3.500" r="10"/><circle cx="11.500" cy="3.500" r="10"/></g><path fill="none" stroke="#4a2c3c" stroke-width="2" stroke-linecap="round" d="M-1.800 2Q0 .5 1.800 2M-21.500 2L-25 0M21.500 2L25 0"/>';
+
 const moustache = '<path fill="#8a8592" d="M0 10Q-8 6 -14 14 -6 17 0 13 6 17 14 14 8 6 0 10Z"/>';
 
 const sheetMask =

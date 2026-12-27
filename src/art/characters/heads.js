@@ -1,8 +1,14 @@
 /* Whole heads: Natalie, Sherry, Vilect and everybody else. */
 /* parted in the middle, with a smooth curtain fringe that leaves the forehead free */
-const girlHead = (face, extra = earrings) => `${oval(SKIN)}${face}${blush}
+const partedHead = (face, extra = earrings) => `${oval(SKIN)}${face}${blush}
   <path class="hair" d="M1 -31Q-5 -16 -21 -9 -26 4 -26 22 -34 4 -29 -16 -22 -39 1 -39 24 -39 29 -16 34 4 26 22 26 4 21 -9 7 -16 1 -31Z"/>
   <path fill="none" stroke="#8a5a66" stroke-width="1.500" stroke-linecap="round" d="M-5 -33Q-19 -28 -25 -12M7 -33Q21 -28 25 -12"/>${extra}`;
+
+/** Natalie. She takes her glasses off to sleep, to shower and at the bathroom mirror. */
+const girlHead = (face, extra = earrings) => {
+  const isBare = !extra || [spaBand, sheetMask, foam].some((thing) => extra.includes(thing));
+  return partedHead(face, extra) + (isBare ? '' : girlGlasses);
+};
 
 const friendFace = (face, extra = earrings) => `${oval(FRIEND_SKIN)}${face}${blush}
   <path fill="#a5633f" d="M-11 -32Q-12 -17 -21 -8 -26 4 -26 21 -34 4 -29 -16 -22 -40 1 -40 24 -40 29 -16 34 4 26 21 26 5 21 -7 0 -12 -11 -32Z"/>
@@ -26,7 +32,7 @@ const recolour = (html, skin, hair) =>
 
 /** A woman of any age. */
 const womanHead = ({ skin = SKIN, hair = HAIR, face, extra = earrings }) =>
-  recolour(girlHead(face, extra), skin, hair);
+  recolour(partedHead(face, extra), skin, hair);
 
 /** A man. mood: happy, soft or cross. */
 const manHead = ({ skin = '#f5c49f', hair = '#3a2a30', mood = 'happy', extra = '' }) => {
@@ -45,8 +51,12 @@ const WHO = {
   ],
   sherry: ({ face, extra = '' }) => [FRIEND_SKIN, friendHair, friendFace(FACES[face]) + extra],
   cheryl: ({ face, extra }) => {
-    const [skin, hair] = ['#dba47c', '#74402f'];
-    return [skin, recolour(curls, skin, hair), womanHead({ skin, hair, face: FACES[face], extra })];
+    const [skin, hair] = ['#f3c5a2', '#2f2129'];
+    return [
+      skin,
+      recolour(straightHair, skin, hair),
+      recolour(straightLocks, skin, hair) + womanHead({ skin, hair, face: FACES[face], extra }),
+    ];
   },
   vilect: ({ face, extra = '' }) => ['#f5c49f', '', boyFace(face === 'happy' ? grin : softSmile) + extra],
   woman: ({ face, skin = '#e9b08a', tone = '#3b2630', hair = 'bob', extra }) => [
