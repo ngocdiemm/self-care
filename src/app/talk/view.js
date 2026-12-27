@@ -29,7 +29,6 @@ const renderTalk = () => {
         `<button data-friend="${who}" aria-pressed="${who === talk.who}">${portraitHtml(who)}<span>${FRIENDS[who].name}</span></button>`,
     )
     .join('')}</div>
-      <div class="talk-flags">${languageButtonsHtml(false)}</div>
       <button class="close" data-close aria-label="${say(TALK.close)}">${CROSS}</button></div>
     <div class="talk-body">${you ? `<p class="you"><span class="unseen">${say(TALK.you)}: </span>${say(you)}</p>` : ''}
       <div class="friend">${portraitHtml(talk.who, face)}<div class="line" tabindex="-1"><small><b>${friend.name}</b>, ${say(friend.role)}</small><p>${say(text)}</p></div></div>
@@ -39,12 +38,6 @@ const renderTalk = () => {
   $('.line', box).focus({ preventScroll: true });
   box.scrollTop = 0;
   if (run) run();
-};
-
-/** The same step again, in the language that was just chosen. */
-const redrawTalk = () => {
-  if (talk.step[0] === 'pet') talk.pets--; // the same purr, not the next one
-  renderTalk();
 };
 
 const showStep = (...step) => {

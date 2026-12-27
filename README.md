@@ -16,7 +16,7 @@ Bấm vào bong bóng trên đầu nhân vật để trò chuyện với Natalie
 
 ## Ba ngôn ngữ
 
-- Nút lá cờ ở góc dưới bên phải đổi ngôn ngữ cho toàn bộ web, kể cả chữ trong hình và lời thoại.
+- Nút lá cờ ở góc trên bên phải đổi ngôn ngữ cho toàn bộ web, kể cả chữ trong hình và lời thoại.
 - Bôi đen một từ bất kỳ thì hiện bảng dịch sang hai ngôn ngữ còn lại, kèm cả câu chứa từ đó. Từ điển nằm sẵn trong web, không gọi dịch vụ bên ngoài.
 
 Nội dung là lời khuyên chung, không thay cho bác sĩ hay chuyên gia tâm lý.
