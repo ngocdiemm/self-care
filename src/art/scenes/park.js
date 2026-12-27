@@ -17,9 +17,39 @@ const drinker = `<ellipse cx="50" cy="2" rx="42" ry="6" fill="${DARK}" opacity="
 /** Jogging in the park: one runs, one has a water break. 270 wide, 250 tall. */
 const runners = jogger + at(150, 0, drinker);
 
-/* The people around them are in park-life.js. */
+/* A wide lawn in perspective. Everything gets smaller towards the horizon, where all lines meet. */
+const HORIZON = 160;
+/** How large a person is whose feet are at y: 1 next to the runners, almost nothing at the horizon. */
+const depth = (y) => (y - HORIZON) / 162;
+/** Things of the park as [x, y, drawing, its size when a person is drawn at 1]: the far ones are drawn first. */
+const byDepth = (things) =>
+  many(
+    [...things].sort((a, b) => a[1] - b[1]),
+    ([x, y, thing, size = 1]) => at(x, y, thing, +(depth(y) * size).toFixed(3)),
+  );
+const parkTree = (tone) =>
+  `<ellipse cx="6" cy="1" rx="44" ry="7" fill="#1f5f5a" opacity=".22"/>${tree(tone)}`;
+
+/* stripes of cut grass that run to one point far away */
+const lawn = () =>
+  `<rect ${FULL} y="${HORIZON + 6}" height="190" fill="#57c9a0"/><g fill="#7be0b4" opacity=".42">${many(
+    [-1900, -1420, -980, -600, -280, 20, 320, 620, 920, 1220, 1540, 1920, 2360, 2840],
+    (x) => `<path d="M770 ${HORIZON + 6}L${x} 346H${x + 150}Z"/>`,
+  )}</g><path fill="#a8d8e8" opacity=".34" d="M${-EDGE} 166H1700V178H${-EDGE}Z"/><path fill="#a8d8e8" opacity=".2" d="M${-EDGE} 178H1700V194H${-EDGE}Z"/>`;
+
+/* the path starts wide at our feet and winds away */
+const windingPath =
+  '<path fill="#e3b08c" d="M330 346C470 300 620 292 640 262 654 236 500 226 520 206 540 190 700 190 752 167L764 167C740 194 604 196 606 210 612 228 850 232 880 262 912 296 960 310 1090 346Z"/><path fill="#f9d8b8" d="M352 346C500 300 634 290 654 262 666 236 514 224 530 206 548 191 700 190 754 167L762 167C738 192 594 196 596 210 602 230 834 234 862 262 892 296 940 312 1062 346Z"/>';
+
+const pond =
+  '<ellipse cx="250" cy="196" rx="112" ry="11" fill="#fff6ee" opacity=".7"/><ellipse cx="250" cy="196" rx="107" ry="9" fill="#5fb8e8"/><path stroke="#dff4ff" stroke-width="1.500" stroke-linecap="round" d="M180 194H214M236 200H284M300 193H330"/><g fill="#fff"><path d="M206 197q9 5 18 0l3 -5 -6 2q-6 -3 -8 0l-2 -7 -5 2 3 1Z"/><path d="M276 195q8 4 15 0l3 -4 -5 1q-6 -2 -7 0l-2 -6 -4 2 2 1Z"/></g>';
+
+const court =
+  '<path fill="#ff9a8a" stroke="#fff" stroke-width="2.500" stroke-linejoin="round" d="M276 232H508L544 274H238Z"/><path fill="none" stroke="#fff" stroke-width="1.800" d="M263 246H520M250 260H532M330 232L306 274M452 232L474 274"/>';
+
 const parkHtml =
-  () => `${farBuildings(23, 200, 30, 120, 'far-2')}${at(1020, 128, ferrisWheel, 0.98)}${at(400, 110, hotAirBalloon)}${many(
+  () => `${farBuildings(23, 172, 24, 96, 'far-2')}${at(1012, 84, ferrisWheel, 0.74)}${at(410, 92, hotAirBalloon, 0.8)}
+  ${many(
     [
       [250, 60],
       [286, 76],
@@ -27,22 +57,37 @@ const parkHtml =
       [930, 30],
     ],
     ([x, y]) => at(x, y, flyingBird, 0.6),
-  )}${hill('#6b6fd6', 210, 70)}${hill('#3fa8a6', 244, 46)}${hill('#57c9a0', 276, 26)}
-  ${many(
-    [
-      [90, 'pink'],
-      [300, 'gold'],
-      [560, 'violet'],
-      [1130, 'pink'],
-      [1330, 'gold'],
-      [-130, 'violet'],
-      [1530, 'pink'],
-      [-330, 'gold'],
-    ],
-    ([x, tone]) => at(x, 268, tree(tone), 1.3),
   )}
-  <path fill="#f4cba8" d="M${-EDGE} 304Q300 292 760 304T1650 300V332Q1200 340 760 334T${-EDGE} 334Z"/><path fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="26 22" opacity=".8" d="M${-EDGE} 319Q300 308 760 319T1650 316"/>
-  ${lightString(560, 170, 1130, 166, 60)}${lightString(90, 166, 560, 170, 60)}
-  ${at(470, 296, kiteBoy())}${at(30, 288, juiceCart(), 0.8)}${at(182, 298, badminton())}${at(-190, 296, yogaClass())}${at(-420, 296, taiChi())}
-  ${at(588, 300, picnicPair())}${at(946, 296, swingFamily(), 0.86)}${at(1180, 298, taiChi())}${at(0, 312, dogRunner(), 0.6)}${at(0, 318, skater(), 0.56)}
-  ${many([440, 900, 1140, -60, 1300], (x, i) => at(x, 300 + (i % 2) * 6, flowers, 0.7))}`;
+  ${hill('#6b6fd6', 156, 26)}${hill('#3fa8a6', 168, 12)}${lawn()}${pond}${windingPath}${sandPit}${court}
+  ${byDepth([
+    ...[-380, -250, -90, 30, 110, 380, 440, 620, 690, 850, 900, 1130, 1190, 1330, 1450].map((x, i) => [
+      x,
+      178 + (i % 3) * 4,
+      parkTree(['pink', 'violet', 'gold'][i % 3]),
+      2.6,
+    ]),
+    ...[
+      [-160, 'pink'],
+      [20, 'gold'],
+      [1190, 'violet'],
+      [1360, 'pink'],
+    ].map(([x, tone]) => [x, 212, parkTree(tone), 2.6]),
+    ...strollers.map(([x, y, look]) => [x, y, stroller(look)]),
+    ...[
+      [506, 212],
+      [628, 206],
+      [662, 238],
+    ].map(([x, y]) => [x, y, lamp(170), 2]),
+    [404, 215, yogaClass(), 2.2],
+    [172, 230, juiceCart(), 1.65],
+    [266, 252, badminton(), 1.92],
+    [586, 258, kiteBoy(), 1.7],
+    [936, 228, slide],
+    [980, 238, swingFamily(), 1.8],
+    [0, 236, skater()],
+    [1168, 276, taiChi(), 2],
+    [0, 266, dogRunner()],
+    [84, 318, picnicPair(), 1.75],
+  ])}
+  ${at(-150, 372, parkTree('violet'), 3)}${at(1440, 376, parkTree('pink'), 3.1)}
+  ${many([-60, 250, 420, 960, 1130, 1260], (x, i) => at(x, 332 + (i % 2) * 5, flowers, 1.35))}`;

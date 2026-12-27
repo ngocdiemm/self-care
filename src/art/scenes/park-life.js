@@ -110,3 +110,29 @@ const dogRunner = () => {
 /** Rolls the other way on skates, arms wide open. */
 const skater = () =>
   `<g class="passing back">${stand(0, { who: 'woman', skin: '#e9b08a', tone: '#c9407f', hair: 'bob', face: 'happy', tilt: -5, isShort: true, top: ['tee', '#c9a7ff'], bottom: ['shorts', '#4a4560'], l: ['out'], r: ['out'] }, 1, -7).html}<g fill="#ffd166">${many([-33, -22, -11, 11, 22, 33], (x) => `<circle cx="${x}" cy="-3" r="4.500"/>`)}</g></g>`;
+
+/** Somebody far away: a few simple shapes. */
+const stroller = ({ hair, skin = '#f0c09a', top, bottom, isSkirt, extra = '' }) =>
+  `<g class="hop"><path fill="${bottom}" d="${isSkirt ? 'M-18 -124H18L34 -50H-34Z' : 'M-18 -120H18L16 -4H4L0 -84 -4 -4H-16Z'}"/>${isSkirt ? `<path stroke="${skin}" stroke-width="9" d="M-9 -52V-4M9 -52V-4"/>` : ''}<path stroke="${top}" stroke-width="13" stroke-linecap="round" d="M-20 -158L-28 -112M20 -158L28 -112"/><rect x="-22" y="-172" width="44" height="60" rx="14" fill="${top}"/><circle cy="-202" r="27" fill="${hair}"/><ellipse cy="-196" rx="20" ry="21" fill="${skin}"/><path fill="${hair}" d="M-22 -198Q-16 -226 0 -226 16 -226 22 -198 8 -212 -22 -198Z"/>${extra}</g>`;
+
+/* [x, y of the feet, look] */
+const strollers = [
+  [560, 193, { hair: '#5a3540', top: '#ff8fb0', bottom: '#fff0e4', isSkirt: true }],
+  [570, 193, { hair: '#2a1c22', top: '#5fb8f0', bottom: '#4a4560', skin: '#c98d62' }],
+  [664, 186, { hair: '#a5633f', top: '#ffd166', bottom: '#5b6fc0' }],
+  [716, 179, { hair: '#2a1c22', top: '#fff', bottom: '#e8566f', isSkirt: true }],
+  [722, 179, { hair: '#5a3540', top: '#8fe0c8', bottom: '#4a4560' }],
+  [150, 206, { hair: '#d5cfe0', top: '#c9a7ff', bottom: '#4a6f8f' }],
+  [350, 201, { hair: '#5a3540', top: '#ff9a4d', bottom: '#fff', isSkirt: true }],
+  [860, 200, { hair: '#1f1518', top: '#ff8fb0', bottom: '#5b4a8f', skin: '#8a5a3c' }],
+  [1102, 202, { hair: '#a5633f', top: '#ffd166', bottom: '#c9407f', isSkirt: true }],
+  [1118, 202, { hair: '#2a1c22', top: '#8fa8ff', bottom: '#4a4560' }],
+  [780, 214, { hair: '#5a3540', top: '#8fd0f0', bottom: '#fff0e4', isSkirt: true }],
+  [800, 214, { hair: '#2a1c22', top: '#ffb84d', bottom: '#4a5a9f' }],
+];
+
+/* the playground: sand, a slide and the swing */
+const sandPit =
+  '<ellipse cx="1010" cy="232" rx="118" ry="17" fill="#e0a878"/><ellipse cx="1010" cy="231" rx="114" ry="14" fill="#ffdcae"/>';
+const slide =
+  '<path stroke="#fff6ee" stroke-width="10" stroke-linecap="round" d="M-8 0V-190M34 0V-190"/><path stroke="#fff6ee" stroke-width="6" d="M-8 -40H34M-8 -80H34M-8 -120H34"/><path fill="#ff7fa8" d="M-20 -190L13 -236 46 -190Z"/><path fill="none" stroke="#ffd166" stroke-width="26" stroke-linecap="round" d="M28 -146Q-60 -120 -84 -20"/><path fill="none" stroke="#ff9a4d" stroke-width="5" stroke-linecap="round" d="M20 -160Q-72 -132 -99 -24"/>';
