@@ -2,6 +2,15 @@
    The pictures themselves are drawn with the English words, see word() in art/shapes/lettering.js. */
 const SCENE_WORDS = {
   /* speech bubbles */
+  'I think...|because...': ['Em nghĩ là...|vì...', '我认为……|因为……'],
+  'Interesting!|Go on.': ['Hay đấy!|Em nói tiếp đi.', '有意思！|继续说。'],
+  'Good question.|Let me check.': ['Câu hỏi hay.|Để em xem lại.', '好问题。|我查一下。'],
+  'Only luck?': ['Chỉ là may mắn?', '只是运气？'],
+  'I DID THIS': ['MÌNH ĐÃ LÀM ĐƯỢC', '我做到了'],
+  'hard exam': ['bài thi khó', '很难的考试'],
+  'first report': ['báo cáo đầu tiên', '第一份报告'],
+  'helped a friend': ['giúp một người bạn', '帮助了朋友'],
+  'I do not know... yet': ['mình chưa biết... thôi', '我还不知道……而已'],
   'All good!': ['Ổn cả!', '都很好！'],
   'Blah|blah!': ['Bla|bla!', '叽里|呱啦！'],
   'Bye, day!': ['Tạm biệt ngày!', '今天再见！'],

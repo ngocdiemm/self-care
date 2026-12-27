@@ -31,10 +31,33 @@ const seaHtml = () => {
     return `<rect class="ripple g${i % 5}" x="${(random() * 2100 - 450).toFixed()}" y="${y.toFixed()}" width="${(12 + (y - 160) * random()).toFixed()}" height="2.5" rx="1"/>`;
   });
   return `${farBuildings(17, 166, 14, 62, 'far-1')}<rect ${FULL} y="164" height="180" fill="#2a56a8"/><circle cx="905" cy="66" r="30" fill="#fff1b8"/><circle cx="905" cy="66" r="54" fill="#fff1b8" opacity=".18"/><path fill="#fff3da" opacity=".35" d="M885 164H925L985 262H825Z"/>${waves.join('')}
-  ${at(420, 200, boat, 0.8)}${at(170, 190, boat, 0.6)}
-  <path fill="#ffc9a3" d="M${-EDGE} 340V262Q100 226 500 250T1200 246 1700 250V340Z"/><path fill="none" stroke="#fff" stroke-width="5" opacity=".7" d="M${-EDGE} 260Q100 224 500 248T1200 244 1700 248"/>
-  ${at(300, 290, palm, 1.1)}${at(1130, 292, palm, 1.15)}${at(-120, 290, palm, 1.2)}${at(1420, 290, palm)}
-  ${lightString(312, 128, 570, 160, 40)}${lightString(570, 160, 1134, 124, 60)}${at(570, 296, lamp(140))}
-  <path fill="#d9976a" d="M606 284H1062L1096 328H572Z"/><path stroke="#c07f55" stroke-width="2" d="M599 293H1069M592 302H1076M584 312H1084"/><path fill="#a8643f" d="M572 328H1096V336H572Z"/><path class="marquee b1" d="M578 332H1092"/>
-  ${many([590, 612, 1044, 1066, 1086], (x, i) => at(x, 316 + (i % 2) * 6, beachCandle, 1 + (i % 2) * 0.3))}${at(500, 318, roses)}${at(1140, 320, roses)}${at(220, 316, roses)}`;
+  ${at(420, 196, boat, 0.7)}${at(170, 184, boat, 0.46)}${at(520, 172, boat, 0.24)}${at(1080, 174, boat, 0.28)}${at(60, 171, boat, 0.2)}
+  <path fill="#e8a888" d="M${-EDGE} 346V230Q100 204 500 222T1200 214 1700 220V346Z"/><path fill="#ffc9a3" d="M${-EDGE} 346V238Q100 211 500 230T1200 222 1700 228V346Z"/><path fill="none" stroke="#fff" stroke-width="4" opacity=".7" d="M${-EDGE} 229Q100 203 500 221T1200 213 1700 219"/>
+  <path fill="none" stroke="#e8a27c" stroke-width="3" stroke-linecap="round" opacity=".7" d="M60 262Q180 252 300 264M-240 280Q-100 268 40 284M180 306Q330 294 470 308M1130 268Q1240 258 1360 270M1180 306Q1320 294 1460 308"/>
+  ${lightString(20, 142, 250, 168, 36)}${lightString(250, 168, 412, 184, 20)}${lightString(412, 184, 640, 150, 26)}${lightString(640, 150, 1100, 150, 44)}${lightString(1100, 150, 1290, 120, 30)}
+  ${byDepth([
+    [250, 252, lamp(170), 0.95],
+    [412, 238, lamp(170), 0.7],
+    [1100, 246, lamp(170), 0.95],
+    [330, 240, palm, 1.7],
+    [1010, 236, palm, 1.6],
+    [500, 246, chatting(0, 1)],
+    [170, 262, chatting(4, 3)],
+    [366, 260, stand(0, someone(5, { l: ['heart'], r: ['heart'] }), 1, 0).html],
+    [420, 256, stand(0, someone(2, { l: ['up'], r: ['up'] }), 1, 0).html],
+    [560, 238, stand(0, someone(3), 1, 0).html],
+    [1150, 254, chatting(5, 1)],
+  ])}${at(20, 316, lamp(170), 1)}${at(-20, 344, palm, 1.7)}${at(1290, 340, palm, 1.75)}
+  <path fill="#d9976a" d="M640 276H1030L1112 328H556Z"/><path stroke="#c07f55" stroke-width="2" d="${many([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], (i) => `M${640 + i * 30} 276L${(556 + i * 42.8).toFixed()} 328`)}"/><path fill="#a8643f" d="M556 328H1112V338H556Z"/><path class="marquee b1" d="M562 333H1108"/>
+  ${many(
+    [
+      [652, 280, 0.6],
+      [1020, 280, 0.6],
+      [576, 322, 1.1],
+      [600, 326, 1.3],
+      [1072, 322, 1.1],
+      [1096, 326, 1.3],
+    ],
+    ([x, y, size]) => at(x, y, beachCandle, size),
+  )}${at(490, 326, roses, 1.1)}${at(1172, 328, roses, 1.15)}${at(230, 330, roses, 1.2)}`;
 };

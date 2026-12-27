@@ -23,43 +23,61 @@ const cafe = `<path fill="url(#wall-skin)" d="M0 0V-150H230V0Z"/><path class="ma
 const snowyCafe = `<path class="steam" stroke-width="6" d="M196 -186q-12 -14 0 -28t0 -28"/><path fill="#8a3f6d" d="M184 -148V-182H208V-148Z"/><path fill="#fff" d="M180 -178Q196 -192 212 -178V-174H180Z"/>${cafe}
   <path fill="#fff" d="M-12 -146Q-8 -164 20 -160 60 -172 110 -162 170 -172 208 -160 240 -164 242 -146 234 -134 222 -146 208 -132 194 -146 150 -140 110 -146 60 -138 34 -146 20 -132 8 -146 -4 -136 -12 -146Z"/><path fill="#fff" d="M-10 0Q40 -14 100 -3 180 -14 240 0V6H-10Z"/>`;
 
-const winterHtml =
-  () => `${farBuildings(53, 200, 24, 90, 'far-2')}${hill('#a9b8ee', 206, 60)}${hill('#cbd6fa', 232, 44)}${many([-380, -210, -60, 170, 330, 500, 700, 850, 1190, 1340, 1500], (x, i) => at(x, 236, i % 2 ? pine : snowTree, 0.72))}
-  ${hill('#eaf0ff', 262, 26)}<path fill="#fff" d="M${-EDGE} 340V292Q0 272 420 288T1200 284 1700 288V340Z"/>
-  ${at(884, 274, snowyCafe)}${many(
+/* A frozen pond, and everybody who dares to skate on it */
+const icePond =
+  '<ellipse cx="300" cy="236" rx="196" ry="25" fill="#fff"/><ellipse cx="300" cy="236" rx="186" ry="21" fill="#a9d4f7"/><path fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".9" d="M170 232Q220 224 268 234M300 246Q360 236 420 242M330 224Q370 220 402 226"/>';
+const iceSkater = (i, side = 'l') =>
+  `<g class="slow-sway">${stand(0, someone(i, { tilt: side === 'l' ? 6 : -6, l: ['out'], r: ['out'], top: ['knit', ['#ff7f9d', '#ffd166', '#8fe0c8', '#c9a7ff'][i % 4]], over: at(50, -166, scarf, 1) }), 1, 0).html}</g>`;
+const childInSnow = (i, more) => stand(0, someone(i, { top: ['hoodie', '#ff9a4d'], ...more }), 0.6, 0).html;
+
+const winterHtml = () =>
+  `${farBuildings(53, 172, 24, 90, 'far-2')}${hill('#a9b8ee', 158, 34)}${hill('#cbd6fa', 170, 14)}${lawn('#dfe8ff')}${windingPath('#c3b4ee')}${icePond}
+  ${byDepth([
+    ...[-380, -240, -110, 20, 130, 470, 690, 850, 1150, 1250, 1370, 1490].map((x, i) => [
+      x,
+      180 + (i % 3) * 5,
+      i % 2 ? pine : snowTree,
+      2.7,
+    ]),
+    ...[-160, 60, 540, 1180, 1390].map((x, i) => [x, 222 + (i % 2) * 6, i % 2 ? snowTree : pine, 2.4]),
+    ...[
+      [664, 188, 3],
+      [676, 188, 0],
+      [724, 180, 6],
+      [600, 206, 4],
+      [812, 216, 10],
+      [828, 216, 11],
+    ].map(([x, y, i]) => [x, y, stroller(strollers[i][2])]),
+    [212, 234, iceSkater(0)],
+    [300, 228, iceSkater(1, 'r')],
+    [388, 240, iceSkater(5)],
+    [320, 250, iceSkater(4, 'r')],
+    [896, 256, snowyCafe, 1.4],
+    [1150, 266, tableForTwo(1, 2, '#d98f5c'), 0.92],
+    [470, 272, snowman, 1.7],
+    [420, 276, childInSnow(5, { r: ['out'] })],
+    [526, 274, childInSnow(3, { l: ['up'] })],
+  ])}
+  ${lightString(-160, 60, 60, 76, 40)}${lightString(60, 76, 540, 92, 70)}${lightString(540, 92, 896, 146, 30)}${lightString(1110, 146, 1390, 80, 44)}
+  ${at(0, 352, snowTree, 2.1)}${at(1300, 366, pine, 2.3)}
+  ${rugAt(736, 320, 160, '#d6c2f7')}${many([250, 540, 940, 1150, 1330, -260], (x, i) => at(x, 334 + (i % 2) * 5, camellias, 0.95))}
+  ${many(
     [
-      [100, pine, 1.15],
-      [290, snowTree, 1.2],
-      [560, pine, 1.1],
-      [1190, snowTree, 1.25],
-      [-120, snowTree, 1.2],
-      [-310, pine, 1.2],
-      [1400, pine, 1.2],
-      [1580, snowTree, 1.1],
+      [330, 318, 1.2],
+      [452, 326, 1.2],
+      [980, 316, 1],
+      [420, 296, 0.8],
     ],
-    ([x, tree, size]) => at(x, 284, tree, size),
+    ([x, y, size], i) => at(x, y, `<g class="hop" style="animation-delay:-${i * 0.7}s">${robin}</g>`, size),
   )}
-  ${lightString(100, 128, 560, 134, 70)}${lightString(560, 134, 886, 130, 46)}${lightString(-310, 124, 100, 128, 60)}${lightString(1112, 130, 1400, 124, 44)}${lightString(1400, 124, 1700, 130, 50)}
-  <ellipse cx="736" cy="320" rx="150" ry="13" fill="#b79be8"/><ellipse cx="736" cy="320" rx="126" ry="9" fill="#d6c2f7"/>
-  ${at(420, 310, snowman)}${many([210, 530, 880, 1150, -40, 1330, 1500, -260], (x, i) => at(x, 312 + (i % 2) * 8, camellias, 0.85))}
   ${many(
     [
-      [330, 322],
-      [452, 330],
-      [950, 322],
-      [1010, 330],
+      [640, 56, 0.9],
+      [690, 36, 0.7],
+      [736, 62, 0.5],
+      [300, 60, 0.8],
+      [350, 42, 0.6],
+      [1230, 50, 0.7],
     ],
-    ([x, y], i) =>
-      at(x, y, `<g class="hop" style="animation-delay:-${i * 0.7}s">${robin}</g>`, i % 2 ? 1 : 1.2),
-  )}${at(960, 112, robin)}
-  ${many(
-    [
-      [640, 56],
-      [690, 36],
-      [736, 62],
-      [300, 60],
-      [350, 42],
-      [1230, 50],
-    ],
-    ([x, y]) => at(x, y, flyingBird),
+    ([x, y, size]) => at(x, y, flyingBird, size),
   )}`;

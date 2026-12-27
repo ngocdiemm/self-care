@@ -6,11 +6,17 @@ const starryDate = `${at(118, 0, sitting({ head: boyHead, size: 0.9, skin: '#f5c
 
 const roofHtml =
   () => `${skyStars()}<path fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" d="M930 30L1000 8"/><circle cx="930" cy="30" r="4" fill="#fff"/><circle cx="600" cy="54" r="26" fill="#fff1b8"/><circle cx="600" cy="54" r="46" fill="#fff1b8" opacity=".18"/>
-  ${farBuildings(61, FLOOR, 30, 110, 'far-2')}${farBuildings(13, FLOOR, 14, 66, 'far-1')}
-  <path class="rail" d="M${-EDGE} 212H${1200 + EDGE}M${-EDGE} 236H${1200 + EDGE}${many(
-    Array.from({ length: 36 }, (_, i) => i * 60 - 450),
-    (x) => `M${x} 212V${FLOOR}`,
-  )}"/>
-  <rect ${FULL} y="${FLOOR}" height="90" fill="#4a3a8c"/><path stroke="#5d4ca6" stroke-width="3" d="M${-EDGE} 286H${1200 + EDGE}M${-EDGE} 314H${1200 + EDGE}"/>
-  ${lampRow([-260, 40, 540, 1060, 1420], FLOOR + 6, 170)}<ellipse cx="790" cy="312" rx="230" ry="20" fill="#ffb8a0"/><ellipse cx="790" cy="312" rx="196" ry="14" fill="#ffd9c6"/>
-  ${at(1000, 306, telescope)}${at(320, 300, telescope)}${many([590, 180, 1180], (x) => at(x, 318, flowers))}${at(100, 304, cat)}`;
+  ${farBuildings(61, 236, 30, 110, 'far-2')}${farBuildings(13, 240, 14, 62, 'far-1')}
+  ${floorBoards('#4a3a8c', { top: 240, x: 780, gap: 40 })}<path class="rail" d="M${-EDGE} 200H${1200 + EDGE}M${-EDGE} 220H${1200 + EDGE}${many(everyFrom(-480, 1680, 48), (x) => `M${x} 200V242`)}"/>
+  ${lightString(-200, 60, 100, 78, 34)}${lightString(100, 78, 470, 130, 36)}${lightString(470, 130, 1070, 130, 60)}${lightString(1070, 130, 1290, 64, 34)}
+  ${byRoomDepth([
+    [470, 248, lamp(170), 1.05],
+    [1070, 248, lamp(170), 1.05],
+    [390, 250, chatting(4, 3), 0.92],
+    [560, 252, pottedPlant, 1.05],
+    [1130, 254, stand(0, someone(5, { l: ['out'], r: ['up'] }), 1, 0).html, 0.92],
+    [1184, 252, telescope, 1.2],
+    [190, 272, tableForTwo(0, 1, '#8f7fe0'), 0.92],
+    [20, 262, pottedPlant, 1.3],
+  ])}
+  ${rugAt(790, 314, 260, '#ffd9c6')}${at(1010, 312, telescope, 1.1)}${at(390, 322, cat, 1.1)}${many([580, 500, 1130], (x) => at(x, 330, flowers, 1.2))}${at(-40, 386, pottedPlant, 2.2)}${at(1290, 380, pottedPlant, 2.3)}`;

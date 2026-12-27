@@ -33,7 +33,7 @@ story(
 story(
   'build-boundaries',
   'park',
-  () => park({ path: '#f4cba8' }),
+  () => park({ path: '#f4cba8', life: ['taiChi'] }),
   () => [
     stand(690, {
       who: 'man',
@@ -87,7 +87,7 @@ story(
 story(
   'family-ageing',
   'picnic',
-  () => park({ path: '#f4cba8' }),
+  () => park({ path: '#f4cba8', life: ['badminton'] }),
   () => [
     stand(740, {
       ...dad,

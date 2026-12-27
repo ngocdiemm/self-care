@@ -51,7 +51,17 @@ story(
 story(
   'work-colleagues',
   'office',
-  () => indoors({ window: cityWindow, at: [170], floor: '#8f8ab8', rug: '#dfe6ff', garland: false }),
+  () =>
+    indoors({
+      window: cityWindow,
+      at: [170],
+      floor: '#8f8ab8',
+      rug: '#dfe6ff',
+      garland: false,
+      behind: officeLife(),
+      visitor: officeVisitor(),
+      sides: [[1176, 250, pottedPlant, 1.25]],
+    }),
   () => [
     at(560, BASE, table(110, '#8fa8e0')),
     at(
@@ -93,7 +103,15 @@ story(
 story(
   'be-assertive',
   'room',
-  () => indoors({ window: dayWindow, floor: '#a97a9c' }),
+  () =>
+    indoors({
+      window: dayWindow,
+      floor: '#a97a9c',
+      garland: false,
+      behind: officeLife(),
+      visitor: officeVisitor(),
+      sides: [[1176, 250, pottedPlant, 1.25]],
+    }),
   () => [
     stand(720, { top: ['blazer', '#7f8cff'], bottom: ['trousers', '#3f3f7a'], face: 'soft', r: ['up'] }),
     stand(960, {
@@ -112,7 +130,17 @@ story(
 story(
   'build-career-voice',
   'room',
-  () => indoors({ window: null, floor: '#7a6a9c', rug: '' }),
+  () =>
+    indoors({
+      window: null,
+      floor: '#7a6a9c',
+      rug: '',
+      behind: [
+        [300, 262, chatting(4, 1), 1],
+        [470, 256, stand(0, someone(3, { r: ['hold', mug] }), 1, 0).html, 1],
+      ],
+      sides: [[1176, 250, pottedPlant, 1.25]],
+    }),
   () => [
     at(
       850,
@@ -161,7 +189,15 @@ story(
 story(
   'deal-criticism',
   'room',
-  () => indoors({ window: dayWindow, floor: '#a98a9c' }),
+  () =>
+    indoors({
+      window: dayWindow,
+      floor: '#a98a9c',
+      garland: false,
+      behind: officeLife(),
+      visitor: officeVisitor(),
+      sides: [[1176, 250, pottedPlant, 1.25]],
+    }),
   () => [
     stand(700, {
       who: 'man',
@@ -193,7 +229,17 @@ story(
 story(
   'work-gossip',
   'office',
-  () => indoors({ window: cityWindow, at: [170], floor: '#7f7aa8', rug: '#dfe6ff', garland: false }),
+  () =>
+    indoors({
+      window: cityWindow,
+      at: [170],
+      floor: '#7f7aa8',
+      rug: '#dfe6ff',
+      garland: false,
+      behind: officeLife(),
+      visitor: officeVisitor(),
+      sides: [[1176, 250, pottedPlant, 1.25]],
+    }),
   () => [
     stand(626, {
       who: 'man',

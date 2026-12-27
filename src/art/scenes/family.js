@@ -1,5 +1,10 @@
 /* The whole family on the sofa. */
-const familyHtml = () => indoors({ floor: '#b0705f', rug: '#ffe3c4' });
+const familyHtml = () =>
+  indoors({
+    floor: '#b0705f',
+    rug: '#ffe3c4',
+    visitor: stand(0, someone(3, { r: ['hold', mug] }), 1, 0).html,
+  });
 
 const familyCast = () => [
   many(

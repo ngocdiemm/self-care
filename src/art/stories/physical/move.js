@@ -2,7 +2,7 @@
 story(
   'move-start',
   'park',
-  () => park(),
+  () => park({ life: ['kite'] }),
   () => [
     at(660, BASE + 6, '<path fill="#c9a7ff" d="M0 0L20 -14H200L180 0Z"/>'),
     stand(770, {
@@ -34,7 +34,7 @@ story(
 story(
   'move-walk',
   'ride',
-  () => park({ path: '#ffdcae' }),
+  () => park({ path: '#ffdcae', life: ['yoga', 'skates'] }),
   () => [
     stand(740, {
       face: 'happy',
@@ -64,7 +64,19 @@ story(
 story(
   'move-strength',
   'studio',
-  () => indoors({ window: dayWindow, floor: '#7f86b0', rug: '#c9e8e0', garland: false }),
+  () =>
+    indoors({
+      window: dayWindow,
+      floor: '#7f86b0',
+      rug: '#c9e8e0',
+      garland: false,
+      behind: [
+        [230, 264, yogaFriend(1, '#8fd0f0'), 0.92],
+        [400, 258, yogaFriend(5, '#ffc3da'), 0.92],
+      ],
+      visitor: stand(0, someone(3), 1, 0).html,
+      sides: [[1176, 250, pottedPlant, 1.25]],
+    }),
   () => [
     at(
       900,

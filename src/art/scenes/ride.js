@@ -11,6 +11,12 @@ const bikeGirl = `<ellipse cx="96" cy="2" rx="100" ry="6" fill="${DARK}" opacity
   <path fill="#fff" d="M46 -112Q44 -88 62 -88 78 -90 74 -112Z"/><path fill="none" stroke="#fff" stroke-width="2.500" d="M48 -112L98 -148"/><path fill="${LIPS}" d="M60 -96Q54 -101 57 -104 59 -105 60 -103 61 -105 63 -104 66 -101 60 -96Z"/>
   ${at(100, -184, `<g transform="rotate(4)">${girlHead(happyFace, hairClips)}</g>`, HEAD)}</g>`;
 
+/** Somebody on a bicycle on the other path, far away. */
+const farCyclist = (i, colour, way) => {
+  const { skin, tone, top, bottom } = someone(i);
+  return `<g class="${way}"><g fill="none" stroke="${DARK}" stroke-width="6"><circle cx="-56" cy="-34" r="32"/><circle cx="62" cy="-34" r="32"/></g><path fill="none" stroke="${colour}" stroke-width="8" stroke-linejoin="round" d="M-56 -34L-22 -92 8 -34H-56M-22 -92H46L8 -34M42 -112L62 -34"/><path fill="none" stroke="${bottom[1]}" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="M-24 -104L18 -86 8 -36"/><path fill="${top[1]}" d="M-42 -102L-22 -168Q-4 -180 12 -164L0 -100Z"/><path fill="none" stroke="${top[1]}" stroke-width="14" stroke-linecap="round" d="M0 -158L44 -118"/><circle cx="6" cy="-204" r="25" fill="${skin}"/><path fill="${tone}" d="M-22 -200Q-24 -234 8 -232 32 -230 31 -212 10 -214 -2 -198 -8 -184 -22 -200Z"/></g>`;
+};
+
 /* The river road at sunset, under the blossom trees */
 const rideHtml = () => {
   const random = seededRandom(37);
@@ -21,6 +27,22 @@ const rideHtml = () => {
   );
   return `${farBuildings(71, 180, 24, 110, 'far-2')}${farBuildings(5, 180, 12, 60, 'far-1')}<rect ${FULL} y="178" height="70" fill="#5a63c8"/>${glints.join('')}
   <path fill="none" stroke="#fff0f6" stroke-width="6" d="M${-EDGE} 178H${1200 + EDGE}M160 178Q340 40 520 178M520 178Q700 40 880 178M880 178Q1060 40 1240 178"/>
-  <rect ${FULL} y="240" height="110" fill="#57c9a0"/>${many([-330, -90, 150, 390, 610, 1030, 1270, 1510], (x, i) => at(x, 262, tree(i % 3 ? 'pink' : 'violet'), 1.35))}
-  <rect class="pavement" ${FULL} y="272" height="70"/><path class="lane-marks moving" d="M${-EDGE} 322H${1200 + EDGE}"/>${many([40, 260, 500, 1080, 1290], (x) => at(x, 270, flowers))}`;
+  ${at(60, 192, boat, 0.42)}${at(500, 188, boat, 0.34)}${at(1000, 200, boat, 0.6)}
+  <path fill="#7be0b4" d="M${-EDGE} 346V216Q100 206 600 214T1700 210V346Z"/><path fill="#57c9a0" d="M${-EDGE} 346V236Q300 226 760 236T1700 232V346Z"/><path fill="#f9d8b8" d="M${-EDGE} 238Q300 228 760 238T1700 234V244Q1200 246 760 249T${-EDGE} 249Z"/>
+  ${byDepth([
+    ...[-430, -290, -160, -30, 90, 200, 330, 450, 570, 700, 820, 950, 1080, 1210, 1340, 1470, 1600].map(
+      (x, i) => [x, 220 + (i % 2) * 4, parkTree(i % 3 ? 'pink' : 'violet'), 1.6],
+    ),
+    [0, 243, farCyclist(3, '#ffd166', 'passing')],
+    [0, 246, farCyclist(0, '#ff7fa8', 'passing back')],
+    [420, 246, chatting(4, 1), 0.95],
+    [610, 243, stand(0, someone(2, { l: ['up'] }), 1, 0).html],
+    [980, 246, chatting(5, 3), 0.95],
+    [230, 262, picnicPair(), 1.6],
+    [1160, 258, parkTree('pink'), 2.1],
+    [330, 258, parkTree('violet'), 2.1],
+    [-90, 260, parkTree('pink'), 2.1],
+    [1390, 260, parkTree('violet'), 2.1],
+  ])}
+  <path class="pavement" d="M${-EDGE} 282H${1200 + EDGE}V350H${-EDGE}Z"/><path fill="#fff" opacity=".35" d="M${-EDGE} 282H${1200 + EDGE}V286H${-EDGE}Z"/><path class="lane-marks moving" d="M${-EDGE} 330H${1200 + EDGE}"/>${many([40, 260, 500, 1080, 1290], (x) => at(x, 283, flowers))}${at(30, 392, parkTree('pink'), 3)}${at(1330, 392, parkTree('violet'), 3.1)}`;
 };

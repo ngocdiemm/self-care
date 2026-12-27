@@ -99,7 +99,7 @@ const kitchenShelf = (things) =>
 const fridge = `<rect x="0" y="-216" width="104" height="216" rx="14" fill="#a8ecd8"/><path stroke="#7fd0ba" stroke-width="4" d="M0 -140H104"/><path stroke="#fff" stroke-width="6" stroke-linecap="round" d="M14 -186V-158M14 -124V-86"/><path fill="#fff" d="M46 -122H80V-88H46Z"/>${at(63, -104, `<path fill="#ff7fa8" d="${HEART_PATH}"/>`, 1.3)}<circle cx="63" cy="-122" r="3.500" fill="#e8566f"/><path fill="#ffe08a" d="M40 -196H62V-174H40Z"/>`;
 
 const tilesHtml = (colour) =>
-  `<rect ${FULL} y="60" height="202" fill="${colour}"/><path stroke="#fff" stroke-width="2" opacity=".55" d="${many([60, 100, 140, 180, 220], (y) => `M${-EDGE} ${y}H${1200 + EDGE}`)}${many(
+  `<rect ${FULL} y="60" height="180" fill="${colour}"/><path stroke="#fff" stroke-width="2" opacity=".55" d="${many([60, 96, 132, 168, 204], (y) => `M${-EDGE} ${y}H${1200 + EDGE}`)}${many(
     Array.from({ length: 53 }, (_, i) => i * 40 - 450),
-    (x) => `M${x} 60V262`,
+    (x) => `M${x} 60V240`,
   )}"/>`;

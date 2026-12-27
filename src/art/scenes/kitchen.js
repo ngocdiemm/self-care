@@ -43,17 +43,18 @@ const kitchenHtml =
     (x) =>
       `<rect x="${x + 5}" y="205" width="78" height="52" rx="4" fill="#94d8ca"/><path stroke="#fff6ee" stroke-width="4" stroke-linecap="round" d="M${x + 36} 214H${x + 52}"/>`,
   )}<rect ${FULL} y="190" height="10" fill="#c98d5e"/>
-  <rect ${FULL} y="${FLOOR}" height="90" fill="#d98f7a"/><path stroke="#c67a66" stroke-width="3" d="M${-EDGE} 286H${1200 + EDGE}M${-EDGE} 314H${1200 + EDGE}"/>
-  ${at(742, 8, nightWindow, 0.86)}${at(-220, 8, nightWindow, 0.86)}${many(
+  ${floorBoards('#d98f7a', { top: 260, x: 780, gap: 52, isTiled: true })}
+  ${at(742, 8, nightWindow, 0.86)}${many(
     [
       [548, jars],
-      [352, plates],
-      [80, jars],
+      [380, plates],
       [1300, plates],
       [-420, plates],
     ],
     ([x, things]) => at(x, 88, kitchenShelf(things)),
   )}
-  ${at(200, 190, soupPot, 0.9)}${at(580, 190, soupPot, 0.9)}${at(420, 190, smallPlant, 1.2)}${at(1010, 190, smallPlant, 1.2)}${at(1250, 190, soupPot, 0.9)}${at(1062, FLOOR + 14, fridge)}${at(-20, FLOOR + 14, fridge)}
-  <ellipse cx="826" cy="322" rx="262" ry="15" fill="#fff0e4"/><ellipse cx="826" cy="322" rx="232" ry="10" fill="#ffd3c0"/>
-  ${lightString(-420, 14, 160, 14, 26)}${lightString(160, 14, 700, 14, 26)}${lightString(980, 14, 1560, 14, 26)}${many([300, 668, 1006, 1400, -120], (x) => at(x, 0, pendantLamp(30)))}`;
+  ${nextRoom(96, 240, { base: 262, things: [[124, 250, tableForTwo(5, 1, '#ffd3c0'), 1.05]] })}
+  ${at(590, 190, soupPot, 0.8)}${at(430, 190, smallPlant, 1.1)}${at(1010, 190, smallPlant, 1.1)}${at(1250, 190, soupPot, 0.9)}${at(1072, 268, fridge, 0.94)}${at(-30, 272, fridge)}
+  ${rugAt(790, 322, 300, '#fff0e4')}
+  ${lightString(-420, 14, 96, 14, 26)}${lightString(336, 14, 700, 14, 26)}${lightString(980, 14, 1560, 14, 26)}${many([430, 1010, 1400], (x) => at(x, 0, pendantLamp(24), 0.7))}${many([520, 940, 1300, -120], (x) => at(x, -6, pendantLamp(30), 1.35))}
+  ${at(-90, 380, pottedPlant, 2.2)}`;

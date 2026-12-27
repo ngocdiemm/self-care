@@ -131,7 +131,7 @@ story(
 story(
   'day-valentine',
   'cinema',
-  () => indoors({ floor: '#a84a68', rug: '' }),
+  () => indoors({ floor: '#a84a68', rug: '', behind: cafeGuests(), sides: [[1176, 250, pottedPlant, 1.25]] }),
   () => [
     heart(838, 118, 7, '#ff5f8a'),
     heart(838, 116, 5, '#ff8fb0'),
@@ -168,7 +168,8 @@ story(
 story(
   'day-mid-autumn',
   'roof',
-  () => `${skyStars()}${park({ ground: '#3f8f8a', path: '#c9a8c8', trees: ['violet', 'pink'] })}`,
+  () =>
+    `${skyStars()}${park({ ground: '#3f8f8a', path: '#c9a8c8', trees: ['violet', 'pink'], life: ['juice', 'skates'] })}`,
   () => [
     moon(860, 74, 50),
     many([600, 1060], (x, i) => at(x, 70, lantern(i ? '#ffb84d' : '#e8485f'))),

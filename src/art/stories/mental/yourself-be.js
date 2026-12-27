@@ -23,6 +23,115 @@ story(
   ],
 );
 
+/* a teacher who has read every book on the shelf, and listens */
+const professor = {
+  who: 'woman',
+  skin: '#f0c9a8',
+  tone: '#b9b3c9',
+  hair: 'bun',
+  face: 'happy',
+  extra: roundGlasses,
+  top: ['blazer', '#5b6fc0'],
+};
+
+story(
+  'be-heard-by-experts',
+  'office',
+  () =>
+    indoors({
+      window: dayWindow,
+      floor: '#a8708c',
+      rug: '#ffe9d6',
+      garland: false,
+      behind: [
+        [470, 250, bookcase, 0.86],
+        [1010, 250, bookcase, 0.86],
+        [290, 262, chatting(1, 5), 0.9],
+      ],
+      visitor: stand(0, someone(3, { r: ['hold', openBook] }), 1, 0).html,
+      sides: [],
+    }),
+  () => [
+    stand(700, {
+      face: 'happy',
+      hair: 'pony',
+      top: ['shirt', '#ffd166'],
+      bottom: ['jeans', '#7f9fe0'],
+      l: ['hold', openBook],
+      r: ['out'],
+    }),
+    behind(980, { ...professor, l: ['hold'], r: ['hold', mug] }),
+    at(870, BASE, table(230, '#c98d5e')),
+    at(892, BASE - 92, papers),
+    at(1056, BASE - 92, potOf('#c9a7ff', 14), 0.7),
+    says(806, 62, 'I think...|because...', 728, 112, 16),
+    says(1046, 66, 'Interesting!|Go on.', 1006, 112, 15),
+  ],
+);
+
+story(
+  'build-trust-in-ability',
+  'room',
+  () => indoors({ floor: '#7f5a94', rug: '#ffe0ee' }),
+  () => [
+    at(
+      884,
+      46,
+      board(
+        220,
+        136,
+        `${word(110, 28, 'I DID THIS', 17, '#c9407f')}${many(['hard exam', 'first report', 'helped a friend'], (text, i) => `${tick(30, 56 + i * 28)}${word(50, 61 + i * 28, text, 15, '#3a2350', FROM_LEFT)}`)}`,
+        '#fff',
+        '#ffb84d',
+      ),
+    ),
+    stand(760, {
+      face: 'happy',
+      top: ['knit', '#8fe0c8'],
+      bottom: ['skirt', '#8f7ff0'],
+      l: ['hip'],
+      r: ['out'],
+    }),
+    thinks(640, 84, word(0, 4, 'Only luck?', 13, '#8a7a9c'), 716, 116),
+    pet(980, BASE + 4),
+    star(866, 60, 9),
+    star(1112, 196, 10),
+  ],
+);
+
+story(
+  'deal-hard-question',
+  'office',
+  () =>
+    indoors({
+      window: cityWindow,
+      at: [170],
+      floor: '#6f86b8',
+      rug: '#fff0d9',
+      garland: false,
+      behind: [
+        [250, 262, deskWorker(0, { l: ['up'] }), 0.92],
+        [400, 252, deskWorker(3), 0.92],
+      ],
+      visitor: officeVisitor(),
+      sides: [[1176, 250, pottedPlant, 1.25]],
+    }),
+  () => [
+    at(590, 60, board(150, 104, word(75, 78, '?', 76, '#ff7fa8'), '#fff', '#5b6fc0')),
+    stand(800, {
+      face: 'soft',
+      hair: 'pony',
+      top: ['blazer', '#ff9a8a'],
+      bottom: ['trousers', '#4a4580'],
+      l: ['down'],
+      r: ['face'],
+    }),
+    stand(1040, { ...professor, bottom: ['skirt', '#3f3f7a'], l: ['out'], r: ['hold', mug] }),
+    says(920, 58, 'Good question.|Let me check.', 830, 108, 15),
+    badge(666, 200, 'I do not know... yet', '#c9407f', 13),
+  ],
+);
+
 story(
   'be-kind-to-yourself',
   'vanity',
@@ -155,10 +264,11 @@ story(
       floor: '#d9b08a',
       rug: '',
       garland: false,
-      sides: [
-        [70, plant(1.2)],
-        [480, plant(1.2)],
-        [1170, plant(1.1)],
+      sides: [[1176, 250, pottedPlant, 1.2]],
+      visitor: stand(0, someone(3), 1, 0).html,
+      behind: [
+        [250, 262, chatting(0, 1), 1],
+        [520, 256, stand(0, someone(4, { r: ['hip'] }), 1, 0).html, 1],
       ],
       wall:
         picture(

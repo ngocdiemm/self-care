@@ -41,7 +41,7 @@ story(
 story(
   'day-womens-day',
   'picnic',
-  () => park(),
+  () => park({ life: ['picnic'] }),
   () => [
     stand(618, {
       ...grandma,

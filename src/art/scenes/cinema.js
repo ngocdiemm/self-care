@@ -12,10 +12,17 @@ const filmGirl =
     detail: at(80, -110, hood('#cdb4ff', '#a98aec')),
   });
 
-const cinemaHtml =
-  () => `<rect ${FULL} y="${FLOOR}" height="90" fill="#6b3b56"/><path stroke="#5a2f4a" stroke-width="3" d="M${-EDGE} 284H${1200 + EDGE}M${-EDGE} 312H${1200 + EDGE}"/><rect ${FULL} y="${FLOOR - 8}" height="8" fill="#fff0e4" opacity=".55"/>
-  ${at(180, 46, nightWindow)}${at(-230, 46, nightWindow)}${at(1290, 46, nightWindow)}${lightString(-440, 22, 160, 22, 26)}${lightString(160, 22, 560, 22, 30)}${lightString(1160, 22, 1700, 22, 34)}
-  <ellipse cx="800" cy="312" rx="330" ry="20" fill="#f3d9c6"/><ellipse cx="800" cy="312" rx="290" ry="14" fill="#fff0e4"/>
-  ${at(1010, FLOOR + 8, fireplace)}${at(900, 14, film)}
-  <path fill="#fff6d8" opacity=".13" d="M508 152L900 14V132Z"/><path fill="#7a4636" d="M452 184H516V192H452ZM460 192H468V${FLOOR + 22}H460ZM500 192H508V${FLOOR + 22}H500Z"/><rect x="458" y="140" width="50" height="44" rx="8" fill="#fff6ee"/><circle cx="502" cy="154" r="8" fill="#ffe3a3"/>
-  ${at(556, 236, sofa)}${at(822, 240, popcorn)}`;
+const cinemaHtml = () => {
+  const left = sideWall(150);
+  return `${at(200, 40, nightWindow)}<rect ${FULL} y="${BACK_WALL - 9}" height="9" fill="#fff0e4" opacity=".55"/>${floorBoards('#6b3b56')}${left.html}${openDoor(left)}${sideWall(1238).html}
+  <path fill="#ffb84d" opacity=".12" d="M930 262H1090L1230 346H690Z"/>${lightString(-440, -14, 150, 22, 26)}${lightString(150, 22, 560, 20, 30)}${lightString(1130, 20, 1700, -10, 34)}
+  ${byRoomDepth([
+    [178, 250, pottedPlant, 1.2],
+    [1160, 254, pottedPlant, 1.3],
+    [330, 262, `${table(190, '#a8646f', 60)}${at(20, -60, openBook, 0.9)}${at(120, -72, mug)}`, 1],
+  ])}
+  ${rugAt(800, 314, 340, '#f3d9c6')}
+  ${at(1010, 266, fireplace, 0.98)}${at(900, 14, film)}
+  <path fill="#fff6d8" opacity=".13" d="M508 152L900 14V132Z"/><path fill="#7a4636" d="M452 184H516V192H452ZM460 192H468V276H460ZM500 192H508V276H500Z"/><rect x="458" y="140" width="50" height="44" rx="8" fill="#fff6ee"/><circle cx="502" cy="154" r="8" fill="#ffe3a3"/>
+  ${at(556, 236, sofa)}${at(822, 240, popcorn)}${at(-150, 382, pottedPlant, 2.2)}${at(1330, 380, pottedPlant, 2.3)}`;
+};

@@ -2,7 +2,7 @@
 story(
   'deal-anxiety',
   'studio',
-  () => park({ ground: '#5fc9a8', path: '' }),
+  () => park({ ground: '#5fc9a8', path: '', life: ['picnic', 'skates'] }),
   () => [
     at(724, 82, scribble('#6b5f9c'), 1.1),
     at(778, 40, scribble('#8f86b8'), 0.6),
@@ -33,7 +33,7 @@ story(
 story(
   'deal-comparison',
   'vanity',
-  () => park({ ground: '#7fd0a8', path: '' }),
+  () => park({ ground: '#7fd0a8', path: '', life: ['badminton', 'dog'] }),
   () => [
     at(
       600,

@@ -104,6 +104,15 @@ const MOODS = [
         'be-disciplined',
       ],
       [
+        ['I am afraid to speak to my professor', 'Mình sợ nói ý mình với giáo sư', '我不敢向教授说出想法'],
+        [
+          'Knowing less is not the same as having nothing to say. Write one line: “I think this, because of that.” Say only that line. The rest is a conversation, not an exam.',
+          'Biết ít hơn không có nghĩa là không có gì để nói. Viết một dòng thôi: “Em nghĩ thế này, vì thế kia.” Chỉ cần nói dòng đó. Phần còn lại là trò chuyện, không phải kỳ thi.',
+          '懂得少，不等于没有话可说。只写一句：“我这样想，因为那个原因。”只说这一句就好。剩下的是交流，不是考试。',
+        ],
+        'be-heard-by-experts',
+      ],
+      [
         ['I lose focus all the time', 'Mình hay bị mất tập trung', '我总是无法专心'],
         [
           'That is not a character flaw. Put the phone in another room, write down one task and try ten minutes. If your mind runs off, just bring it back. Coming back is the whole skill.',

@@ -31,7 +31,17 @@ story(
 story(
   'friend-make',
   'picnic',
-  () => indoors({ window: dayWindow, floor: '#c98d6e' }),
+  () =>
+    indoors({
+      window: dayWindow,
+      floor: '#c98d6e',
+      behind: [
+        [260, 262, tableForTwo(0, 3), 0.92],
+        [430, 252, chatting(5, 1), 0.92],
+      ],
+      visitor: stand(0, someone(2, { r: ['hold', openBook] }), 1, 0).html,
+      sides: [[1176, 250, pottedPlant, 1.25]],
+    }),
   () => [
     at(938, 4, board(170, 62, word(85, 40, 'BOOK CLUB', 25, '#c9407f'), '#fff', '#c98d5e')),
     stand(690, {
@@ -65,7 +75,7 @@ story(
 story(
   'friend-drift',
   'ride',
-  () => park({ path: '' }),
+  () => park({ path: '', life: ['kite', 'dog'] }),
   () => [
     '<path fill="#8fe0b8" d="M560 340Q570 296 660 296T770 340ZM930 340Q940 296 1020 296T1130 340Z"/><path fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="3 12" stroke-linecap="round" d="M700 180Q850 80 985 180"/>',
     stand(

@@ -2,7 +2,7 @@
 story(
   'body-love',
   'ride',
-  () => park(),
+  () => park({ life: ['yoga'] }),
   () => [
     stand(
       604,

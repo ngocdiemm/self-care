@@ -46,7 +46,7 @@ story(
 story(
   'build-emotional-strength',
   'winter',
-  () => `${rainbow(950, 262, 230)}${park({ trees: ['violet', 'pink'], path: '#c9b8e8' })}`,
+  () => `${rainbow(950, 262, 230)}${park({ trees: ['violet', 'pink'], path: '#c9b8e8', life: ['juice'] })}`,
   () => [
     at(660, 66, stormCloud(), 1.3),
     at(760, 40, stormCloud('#7a72a0'), 1),
@@ -81,15 +81,8 @@ story(
   'ride',
   () =>
     indoors({
-      window: null,
+      window: dayWindow,
       floor: '#e0a07f',
-      at: [],
-      sides: [
-        [70, plant(1.1)],
-        [470, plant(1.2)],
-        [1165, plant(1.2)],
-      ],
-      wall: at(180, 40, dayWindow),
     }),
   () => [
     at(830, 30, sunriseWindow, 0.9),

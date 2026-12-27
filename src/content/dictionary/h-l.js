@@ -237,6 +237,7 @@ defineWords([
   ['low mood', 'tâm trạng buồn; tâm trạng xuống thấp', '情绪低落 (qíngxù dīluò)'],
   ['lower', 'hạ xuống; giảm; thấp hơn', '降低 (jiàngdī); 放低; 更低'],
   ['lower the bar', 'hạ tiêu chuẩn; bớt đòi hỏi', '降低标准 (jiàngdī biāozhǔn)'],
+  ['luck', 'may mắn; vận may', '运气 (yùnqi)'],
   ['lucky', 'may mắn', '幸运 (xìngyùn); 吉利; 走运'],
   ['lucky money', 'tiền lì xì; tiền mừng tuổi', '压岁钱 (yāsuìqián); 红包'],
   ['lukewarm', 'âm ấm; hơi ấm', '微温 (wēiwēn); 温热'],

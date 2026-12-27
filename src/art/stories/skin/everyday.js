@@ -161,11 +161,12 @@ story(
       window: null,
       floor: '#c98aa8',
       rug: '',
-      sides: [[70, plant(1.1)]],
-      wall: many([140, 330], (x) =>
+      sides: [],
+      visitor: stand(0, someone(5), 1, 0).html,
+      wall: many([190, 380], (x) =>
         at(
           x,
-          BASE - 20,
+          BASE - 60,
           many(
             [-190, -130, -70],
             (y) =>

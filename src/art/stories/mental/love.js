@@ -2,7 +2,7 @@
 story(
   'build-dating-standards',
   'cinema',
-  () => indoors({ floor: '#9c4f6f', rug: '' }),
+  () => indoors({ floor: '#9c4f6f', rug: '', behind: cafeGuests(), sides: [[1176, 250, pottedPlant, 1.25]] }),
   () => [
     behind(730, { face: 'happy', extra: earrings, top: ['tee', '#e8566f'], l: ['face'], r: ['hold'] }),
     behind(950, { who: 'vilect', face: 'happy', top: ['shirt', '#a9d8ff'], l: ['hold'], r: ['down'] }),
@@ -101,7 +101,7 @@ story(
 story(
   'deal-rejection',
   'ride',
-  () => park({ path: '#f4cba8' }),
+  () => park({ path: '#f4cba8', life: ['swing'] }),
   () => [
     at(
       590,

@@ -1,5 +1,6 @@
 /* Friends on a picnic blanket. */
-const picnicHtml = () => park({ path: '', extra: at(340, 318, picnic, 1.1) });
+const picnicHtml = () =>
+  park({ path: '', life: ['badminton', 'dog', 'skates'], extra: at(340, 318, picnic, 1.1) });
 
 const picnicCast = () => [
   '<path fill="#ff8fb8" d="M560 334L610 286H1066L1116 334Z"/><path fill="#fff" opacity=".4" d="M640 334L676 286H724L700 334ZM790 334L800 286H848L850 334ZM940 334L926 286H974L1000 334Z"/>',

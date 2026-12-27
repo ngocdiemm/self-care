@@ -31,7 +31,7 @@ story(
 story(
   'body-smell',
   'vanity',
-  () => park({ ground: '#7fd0a8', path: '' }),
+  () => park({ ground: '#7fd0a8', path: '', life: ['swing', 'dog'] }),
   () => [
     stand(810, {
       face: 'calm',
@@ -109,7 +109,13 @@ story(
 story(
   'body-hands-feet',
   'vanity',
-  () => indoors({ floor: '#c07fb0', window: dayWindow }),
+  () =>
+    indoors({
+      floor: '#c07fb0',
+      window: dayWindow,
+      behind: [[290, 262, tableForTwo(4, 0, '#ffd3e4'), 0.92]],
+      visitor: stand(0, someone(5), 1, 0).html,
+    }),
   () => [
     behind(740, { face: 'happy', hair: 'bun', top: ['knit', '#8fe0d0'], l: ['hold'], r: ['give'] }),
     behind(946, {

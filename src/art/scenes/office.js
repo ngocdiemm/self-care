@@ -1,6 +1,15 @@
 /* Colleagues around one table. */
 const officeHtml = () =>
-  indoors({ window: cityWindow, at: [170], floor: '#8f8ab8', rug: '#dfe6ff', garland: false });
+  indoors({
+    window: cityWindow,
+    at: [170],
+    floor: '#8f8ab8',
+    rug: '#dfe6ff',
+    garland: false,
+    behind: officeLife(),
+    visitor: officeVisitor(),
+    sides: [[1176, 250, pottedPlant, 1.25]],
+  });
 
 const officeCast = () => [
   at(

@@ -17,30 +17,6 @@ const drinker = `<ellipse cx="50" cy="2" rx="42" ry="6" fill="${DARK}" opacity="
 /** Jogging in the park: one runs, one has a water break. 270 wide, 250 tall. */
 const runners = jogger + at(150, 0, drinker);
 
-/* A wide lawn in perspective. Everything gets smaller towards the horizon, where all lines meet. */
-const HORIZON = 160;
-/** How large a person is whose feet are at y: 1 next to the runners, almost nothing at the horizon. */
-const depth = (y) => (y - HORIZON) / 162;
-/** Things of the park as [x, y, drawing, its size when a person is drawn at 1]: the far ones are drawn first. */
-const byDepth = (things) =>
-  many(
-    [...things].sort((a, b) => a[1] - b[1]),
-    ([x, y, thing, size = 1]) => at(x, y, thing, +(depth(y) * size).toFixed(3)),
-  );
-const parkTree = (tone) =>
-  `<ellipse cx="6" cy="1" rx="44" ry="7" fill="#1f5f5a" opacity=".22"/>${tree(tone)}`;
-
-/* stripes of cut grass that run to one point far away */
-const lawn = () =>
-  `<rect ${FULL} y="${HORIZON + 6}" height="190" fill="#57c9a0"/><g fill="#7be0b4" opacity=".42">${many(
-    [-1900, -1420, -980, -600, -280, 20, 320, 620, 920, 1220, 1540, 1920, 2360, 2840],
-    (x) => `<path d="M770 ${HORIZON + 6}L${x} 346H${x + 150}Z"/>`,
-  )}</g><path fill="#a8d8e8" opacity=".34" d="M${-EDGE} 166H1700V178H${-EDGE}Z"/><path fill="#a8d8e8" opacity=".2" d="M${-EDGE} 178H1700V194H${-EDGE}Z"/>`;
-
-/* the path starts wide at our feet and winds away */
-const windingPath =
-  '<path fill="#e3b08c" d="M330 346C470 300 620 292 640 262 654 236 500 226 520 206 540 190 700 190 752 167L764 167C740 194 604 196 606 210 612 228 850 232 880 262 912 296 960 310 1090 346Z"/><path fill="#f9d8b8" d="M352 346C500 300 634 290 654 262 666 236 514 224 530 206 548 191 700 190 754 167L762 167C738 192 594 196 596 210 602 230 834 234 862 262 892 296 940 312 1062 346Z"/>';
-
 const pond =
   '<ellipse cx="250" cy="196" rx="112" ry="11" fill="#fff6ee" opacity=".7"/><ellipse cx="250" cy="196" rx="107" ry="9" fill="#5fb8e8"/><path stroke="#dff4ff" stroke-width="1.500" stroke-linecap="round" d="M180 194H214M236 200H284M300 193H330"/><g fill="#fff"><path d="M206 197q9 5 18 0l3 -5 -6 2q-6 -3 -8 0l-2 -7 -5 2 3 1Z"/><path d="M276 195q8 4 15 0l3 -4 -5 1q-6 -2 -7 0l-2 -6 -4 2 2 1Z"/></g>';
 
@@ -58,7 +34,7 @@ const parkHtml =
     ],
     ([x, y]) => at(x, y, flyingBird, 0.6),
   )}
-  ${hill('#6b6fd6', 156, 26)}${hill('#3fa8a6', 168, 12)}${lawn()}${pond}${windingPath}${sandPit}${court}
+  ${hill('#6b6fd6', 156, 26)}${hill('#3fa8a6', 168, 12)}${lawn()}${pond}${windingPath()}${sandPit}${court}
   ${byDepth([
     ...[-380, -250, -90, 30, 110, 380, 440, 620, 690, 850, 900, 1130, 1190, 1330, 1450].map((x, i) => [
       x,

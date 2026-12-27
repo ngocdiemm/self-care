@@ -111,10 +111,6 @@ const dogRunner = () => {
 const skater = () =>
   `<g class="passing back">${stand(0, { who: 'woman', skin: '#e9b08a', tone: '#c9407f', hair: 'bob', face: 'happy', tilt: -5, isShort: true, top: ['tee', '#c9a7ff'], bottom: ['shorts', '#4a4560'], l: ['out'], r: ['out'] }, 1, -7).html}<g fill="#ffd166">${many([-33, -22, -11, 11, 22, 33], (x) => `<circle cx="${x}" cy="-3" r="4.500"/>`)}</g></g>`;
 
-/** Somebody far away: a few simple shapes. */
-const stroller = ({ hair, skin = '#f0c09a', top, bottom, isSkirt, extra = '' }) =>
-  `<g class="hop"><path fill="${bottom}" d="${isSkirt ? 'M-18 -124H18L34 -50H-34Z' : 'M-18 -120H18L16 -4H4L0 -84 -4 -4H-16Z'}"/>${isSkirt ? `<path stroke="${skin}" stroke-width="9" d="M-9 -52V-4M9 -52V-4"/>` : ''}<path stroke="${top}" stroke-width="13" stroke-linecap="round" d="M-20 -158L-28 -112M20 -158L28 -112"/><rect x="-22" y="-172" width="44" height="60" rx="14" fill="${top}"/><circle cy="-202" r="27" fill="${hair}"/><ellipse cy="-196" rx="20" ry="21" fill="${skin}"/><path fill="${hair}" d="M-22 -198Q-16 -226 0 -226 16 -226 22 -198 8 -212 -22 -198Z"/>${extra}</g>`;
-
 /* [x, y of the feet, look] */
 const strollers = [
   [560, 193, { hair: '#5a3540', top: '#ff8fb0', bottom: '#fff0e4', isSkirt: true }],

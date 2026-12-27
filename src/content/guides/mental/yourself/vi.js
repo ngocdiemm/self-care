@@ -23,6 +23,95 @@ translateGuides('vi', {
     say: 'Mình không cần phải giỏi nhất trong phòng thì mới xứng đáng có mặt ở đó.',
     tonight: 'Viết ra ba việc bạn đã xử lý tốt trong tháng này.',
   },
+  'be-heard-by-experts': {
+    title: 'Cách trình bày suy nghĩ trước giáo sư',
+    why: 'Một người có thể biết nhiều hơn bạn mà vẫn cần nghe bạn nghĩ gì. Giáo sư biết trước rằng ý tưởng của bạn còn dang dở. Buổi gặp sinh ra là để làm việc đó.',
+    tips: [
+      [
+        'Đổi mục tiêu',
+        'Bạn đến đó không phải để chứng minh mình giỏi. Bạn đến để ý tưởng tốt hơn, và hai người làm việc đó nhanh hơn một người.',
+      ],
+      [
+        'Chuẩn bị ba dòng',
+        'Viết ra điều bạn nghĩ, lý do bạn nghĩ vậy, và chỗ bạn chưa chắc. Ba dòng là đủ để mở đầu một cuộc trao đổi thật sự.',
+      ],
+      [
+        'Mượn sẵn câu mở đầu',
+        'Thử nói “Em chưa chắc lắm, nhưng em nghĩ là…” hoặc “Em xin thử một ý với thầy cô được không ạ?”. Một câu có sẵn sẽ đưa bạn qua mười giây đáng sợ nhất.',
+      ],
+      [
+        'Hỏi đúng một điểm cụ thể',
+        '“Như vậy có được không ạ?” là câu rất khó trả lời. “Bước thứ hai của em có hợp lý không ạ?” cho thấy bạn đã suy nghĩ, và bạn nhận được góp ý dùng được ngay.',
+      ],
+      [
+        'Bắt đầu ở nơi nhỏ hơn',
+        'Gửi ý tưởng qua email trước, hoặc nói với một người bạn cùng lớp. Sau đó mới nói trong buổi gặp. Mỗi bước làm bước sau bớt đáng sợ.',
+      ],
+      [
+        'Xem lời sửa là sự giúp đỡ',
+        'Khi giáo sư sửa ý của bạn, nghĩa là ý đó đáng để họ dành thời gian. Hãy ghi lại, nói cảm ơn và hỏi nên đọc gì tiếp theo.',
+      ],
+    ],
+    say: 'Mình có thể là người mới học mà vẫn có điều đáng nói.',
+    tonight: 'Viết một câu về việc bạn đang học hoặc đang làm: bạn nghĩ gì, và vì sao.',
+    care: 'Nếu nỗi sợ nói khiến bạn bỏ lớp hoặc bỏ buổi gặp hết lần này đến lần khác, hãy nói chuyện với chuyên viên tâm lý hoặc bác sĩ. Lo âu xã hội rất phổ biến, và luôn có cách giúp.',
+  },
+  'build-trust-in-ability': {
+    title: 'Cách tin vào năng lực của mình',
+    why: 'Cảm giác mình không đủ giỏi chỉ là cảm giác, không phải thước đo. Nhiều người có năng lực cũng thấy như vậy, thường là khi họ đang học một điều khó.',
+    tips: [
+      [
+        'Nhìn bằng chứng, đừng nhìn tâm trạng',
+        'Giữ một trang ghi sự thật: việc bạn đã làm xong, vấn đề bạn đã giải quyết, lời khen bạn đã nhận. Đọc lại trước một buổi gặp quan trọng.',
+      ],
+      [
+        'So số năm, đừng so con người',
+        'Giáo sư của bạn đã có thêm rất nhiều năm luyện tập. So sánh công bằng là bạn hôm nay với bạn năm ngoái.',
+      ],
+      [
+        'Thêm chữ “chưa”',
+        '“Mình không hiểu cái này” trở thành “Mình chưa hiểu cái này”. Một chữ nhỏ biến bức tường thành con đường.',
+      ],
+      [
+        'Nhận phần công của mình',
+        'Nếu gọi mọi thành công là may mắn, bạn sẽ không bao giờ biết mình làm được gì. Hãy nói ra việc bạn đã làm: “Mình đã làm việc này suốt ba tuần.”',
+      ],
+      [
+        'Giảng lại cho ai đó',
+        'Giải thích một ý cho bạn bè bằng lời đơn giản. Bạn sẽ thấy mình biết nhiều đến đâu, và cần học tiếp đúng phần nào.',
+      ],
+    ],
+    say: 'Mình vẫn đang học, và mình đã làm được rất nhiều rồi.',
+    tonight: 'Viết ra một việc khó mà giờ bạn làm được, còn một năm trước thì chưa.',
+  },
+  'deal-hard-question': {
+    title: 'Cách trả lời khi mình không biết',
+    why: 'Không ai biết hết mọi thứ, và chuyên gia vẫn thường nói “tôi không biết”. Một câu trả lời bình tĩnh, thành thật đáng tin hơn một lần đoán trúng.',
+    tips: [
+      [
+        'Cho mình một nhịp thở',
+        'Nói “Câu hỏi hay quá, cho em nghĩ một chút ạ.” Ba giây im lặng với bạn thì dài, với mọi người thì rất bình thường.',
+      ],
+      [
+        'Nhắc lại câu hỏi',
+        'Nói lại câu hỏi bằng lời của bạn. Bạn kiểm tra xem mình hiểu đúng chưa, và đầu óc có thêm thời gian để nghĩ.',
+      ],
+      [
+        'Trả lời phần mình biết',
+        'Thử nói “Phần đầu thì em chắc ạ. Phần sau em cần kiểm tra lại.” Nửa câu trả lời vẫn có ích.',
+      ],
+      [
+        'Hẹn rồi quay lại',
+        'Nói rõ khi nào bạn sẽ trả lời, rồi gửi một tin nhắn ngắn kể điều bạn tìm được. Người ta nhớ người biết quay lại.',
+      ],
+      [
+        'Đừng tua lại cả đêm',
+        'Viết ra một điều đã ổn và một điều cần chuẩn bị cho lần sau. Rồi gấp sổ lại và dịu dàng với mình.',
+      ],
+    ],
+    say: 'Không biết là nơi việc học bắt đầu. Mình có thể nói điều đó thật bình tĩnh.',
+    tonight: 'Nói to câu này ba lần: “Em chưa biết, nhưng em sẽ tìm hiểu ạ.”',
+  },
   'be-kind-to-yourself': {
     title: 'Cách dịu dàng với chính mình',
     why: 'Tự trách mình nặng lời có vẻ giống kỷ luật, nhưng phần lớn chỉ khiến bạn mệt mỏi và sợ thử. Sự dịu dàng giúp bạn đứng dậy nhanh hơn.',
