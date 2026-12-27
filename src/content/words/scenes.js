@@ -66,6 +66,7 @@ const SCENE_WORDS = {
   '12 PM': ['12 giờ', '12 点'],
   '3 PM': ['15 giờ', '15 点'],
   '6 PM': ['18 giờ', '18 点'],
+  'FRESH JUICE': ['NƯỚC ÉP', '鲜榨果汁'],
   FUN: ['VUI', '玩乐'],
   HOME: ['NHÀ', '家'],
   'HER WAY': ['ĐƯỜNG CỦA CÔ ẤY', '她的路'],

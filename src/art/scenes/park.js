@@ -1,4 +1,4 @@
-/* Jogging in the park. */
+/* Jogging in the park, on a day when everybody is out. */
 const jogger = `<ellipse class="shadow" cx="60" cy="2" rx="48" ry="6" fill="${DARK}" opacity=".28"/><g class="jog">${at(62, -200, ponytail, HEAD)}
   ${at(66, -156, runningArm('second', '#efbd9d'))}${at(60, -110, runningLeg('second', '#efbd9d', '#2f3f8f', '#ff9a4d'))}${at(56, -110, runningLeg('first', SKIN, '#4557b8', '#ff7f9d'))}
   <path fill="${FAIR}" d="M54 -186H69V-158H54Z"/><path fill="#ff7f9d" d="M42 -112L41 -140 37 -156Q42 -167 53 -168 61 -160 70 -168 80 -166 84 -156L78 -138 77 -112Z"/><path stroke="#fff" stroke-width="4" d="M42 -128H78"/><path fill="#4557b8" d="M41 -118H78L80 -100H38Z"/><path stroke="#fff" stroke-width="2.500" d="M41 -114H78"/>
@@ -17,8 +17,17 @@ const drinker = `<ellipse cx="50" cy="2" rx="42" ry="6" fill="${DARK}" opacity="
 /** Jogging in the park: one runs, one has a water break. 270 wide, 250 tall. */
 const runners = jogger + at(150, 0, drinker);
 
+/* The people around them are in park-life.js. */
 const parkHtml =
-  () => `${farBuildings(23, 200, 30, 120, 'far-2')}${hill('#6b6fd6', 210, 70)}${hill('#3fa8a6', 244, 46)}${hill('#57c9a0', 276, 26)}
+  () => `${farBuildings(23, 200, 30, 120, 'far-2')}${at(1020, 128, ferrisWheel, 0.98)}${at(400, 110, hotAirBalloon)}${many(
+    [
+      [250, 60],
+      [286, 76],
+      [900, 40],
+      [930, 30],
+    ],
+    ([x, y]) => at(x, y, flyingBird, 0.6),
+  )}${hill('#6b6fd6', 210, 70)}${hill('#3fa8a6', 244, 46)}${hill('#57c9a0', 276, 26)}
   ${many(
     [
       [90, 'pink'],
@@ -33,5 +42,7 @@ const parkHtml =
     ([x, tone]) => at(x, 268, tree(tone), 1.3),
   )}
   <path fill="#f4cba8" d="M${-EDGE} 304Q300 292 760 304T1650 300V332Q1200 340 760 334T${-EDGE} 334Z"/><path fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="26 22" opacity=".8" d="M${-EDGE} 319Q300 308 760 319T1650 316"/>
-  ${at(960, 284, swing)}${at(380, 292, picnic, 0.8)}${many([600, 900, 1040, 220, 40, 1220], (x, i) => at(x, 292 + (i % 2) * 6, flowers, 0.85))}
-  ${lightString(560, 170, 1130, 166, 60)}${lightString(90, 166, 560, 170, 60)}${at(620, 70, kite, 0.8)}${at(1050, 60, kite, 0.7)}`;
+  ${lightString(560, 170, 1130, 166, 60)}${lightString(90, 166, 560, 170, 60)}
+  ${at(470, 296, kiteBoy())}${at(30, 288, juiceCart(), 0.8)}${at(182, 298, badminton())}${at(-190, 296, yogaClass())}${at(-420, 296, taiChi())}
+  ${at(588, 300, picnicPair())}${at(946, 296, swingFamily(), 0.86)}${at(1180, 298, taiChi())}${at(0, 312, dogRunner(), 0.6)}${at(0, 318, skater(), 0.56)}
+  ${many([440, 900, 1140, -60, 1300], (x, i) => at(x, 300 + (i % 2) * 6, flowers, 0.7))}`;

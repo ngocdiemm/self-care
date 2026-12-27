@@ -1,0 +1,21 @@
+/* The park: everybody moves at their own speed */
+.wheel-turn { animation: wheel-turn 48s linear infinite; }
+.wheel-turn.back { animation-direction: reverse; }
+@keyframes wheel-turn { to { transform: rotate(360deg); } }
+.float { animation: float 9s ease-in-out infinite alternate; }
+@keyframes float { from { transform: translate(-14px, 6px); } to { transform: translate(16px, -10px); } }
+.swinging { animation: swinging 1.5s ease-in-out infinite alternate; }
+@keyframes swinging { from { transform: rotate(-17deg); } to { transform: rotate(17deg); } }
+.kite-dance { transform-origin: 17px -79px; animation: kite-dance 3.4s ease-in-out infinite alternate; }
+@keyframes kite-dance { from { transform: rotate(-5deg); } to { transform: rotate(7deg); } }
+.slow-sway { transform-box: fill-box; transform-origin: 50% 100%; animation: slow-sway 4s ease-in-out infinite alternate; }
+@keyframes slow-sway { from { transform: rotate(-3.5deg); } to { transform: rotate(3.5deg); } }
+.swat { animation: swat 1.2s ease-in-out infinite alternate; }
+@keyframes swat { from { transform: rotate(-9deg); } to { transform: rotate(9deg); } }
+.shuttle-across { animation: shuttle-across 1.2s linear infinite alternate; }
+@keyframes shuttle-across { from { transform: translateX(48px); } to { transform: translateX(182px); } }
+.shuttle-up { animation: shuttle-up .6s ease-out infinite alternate; }
+@keyframes shuttle-up { from { transform: translateY(-112px); } to { transform: translateY(-160px); } }
+.passing { animation: passing 26s linear -9s infinite; }
+@keyframes passing { from { transform: translateX(-900px); } to { transform: translateX(2900px); } }
+.passing.back { animation-duration: 21s; animation-direction: reverse; animation-delay: -4s; }
