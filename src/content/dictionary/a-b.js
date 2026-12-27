@@ -250,6 +250,6 @@ defineWords([
   ['by accident', 'vô tình; tình cờ', '偶然 (ǒurán); 不小心'],
   ['by themselves', 'tự chúng; một mình họ', '他们自己 (tāmen zìjǐ); 自动地'],
   ['bye', 'tạm biệt; tạm biệt nhé', '再见 (zàijiàn)'],
-  ['bánh', 'bánh (như trong bánh chưng)', '饼 (bǐng); 糕点（越南语）'],
-  ['bánh chưng', 'bánh chưng', '越南方粽 (Yuènán fāngzòng); 年粽'],
+  ['ao dai', 'áo dài', '奥黛 (àodài)'],
+  ['blossoms', 'hoa nở; hoa', '花朵 (huāduǒ); 花'],
 ]);

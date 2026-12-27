@@ -57,7 +57,6 @@ defineWords([
   ['chose', 'đã chọn', '选择了 (xuǎnzé le); 选了'],
   ['chosen', 'được chọn; đã chọn', '选定的 (xuǎndìng de); 被选中的'],
   ['Christmas', 'Giáng Sinh; Nô-en', '圣诞节 (Shèngdànjié); 圣诞'],
-  ['chưng', 'chưng (trong bánh chưng)', '方粽 (fāngzòng)（越南年粽 bánh chưng）'],
   ['circle', 'vòng tròn; xoay vòng', '圆圈 (yuánquān); 圈子; 打转'],
   ['city', 'thành phố', '城市 (chéngshì); 城'],
   ['class', 'lớp học; lớp', '课程 (kèchéng); 班级; 课'],
@@ -148,7 +147,6 @@ defineWords([
   ['cushion', 'cushion (phấn nước); gối tựa; đệm', '气垫 (qìdiàn); 垫子; 靠垫'],
   ['cut', 'cắt; cắt giảm', '剪 (jiǎn); 切; 减少'],
   ['cuticles', 'lớp biểu bì quanh móng; da quanh móng', '指甲角质 (zhǐjia jiǎozhì); 指甲边的软皮'],
-  ['cuội', 'Cuội (chú Cuội trên cung trăng)', 'Cuội（越南传说中的月亮人物）'],
   ['cycle', 'chu kỳ; chu kỳ kinh nguyệt', '周期 (zhōuqī); 循环'],
   ['daily', 'hằng ngày; mỗi ngày', '每天 (měitiān); 日常'],
   ['damp', 'ẩm; hơi ướt', '微湿 (wēishī); 潮湿'],
@@ -232,5 +230,4 @@ defineWords([
   ['during', 'trong; trong suốt', '在……期间 (zài … qījiān); 期间'],
   ['duty', 'nghĩa vụ; nhiệm vụ', '责任 (zérèn); 义务'],
   ['dye', 'nhuộm; thuốc nhuộm', '染 (rǎn); 染发; 染料'],
-  ['dài', 'dài (trong áo dài)', '长 (cháng)（áo dài 即越南奥黛）'],
 ]);

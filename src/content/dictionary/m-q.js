@@ -148,7 +148,6 @@ defineWords([
   ['now', 'bây giờ; hiện tại; giờ', '现在 (xiànzài); 如今'],
   ['number', 'số; con số', '数字 (shùzì); 号码; 数量'],
   ['obvious', 'hiển nhiên; rõ ràng', '明显 (míngxiǎn); 显然'],
-  ['October', 'tháng Mười', '十月 (shíyuè)'],
   ['of', 'của; trong số', '的 (de); 之中'],
   ['off', 'tắt; rời khỏi; nghỉ', '关掉 (guāndiào); 离开; 休假'],
   ['off work', 'tan làm; nghỉ làm', '下班 (xiàbān)'],
@@ -319,5 +318,5 @@ defineWords([
   ['quickly', 'nhanh chóng; nhanh', '很快地 (hěn kuài de); 迅速'],
   ['quiet', 'yên tĩnh; im lặng; yên ắng; yên; yên lặng; lặng', '安静 (ānjìng); 宁静; 安; 平'],
   ['quiet hours', 'giờ yên tĩnh', '安静时间 (ānjìng shíjiān)'],
-  ['áo', 'áo (trong "áo dài")', '奥黛 (àodài); 衣服'],
+  ['qipao', 'sườn xám', '旗袍 (qípáo)'],
 ]);

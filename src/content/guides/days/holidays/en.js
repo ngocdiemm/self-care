@@ -2,19 +2,22 @@ defineGuides('days', 'holidays', [
   {
     id: 'day-lunar-new-year',
     title: 'Things to do on Lunar New Year',
-    why: 'Tết is a fresh page: a clean home, a full table and everyone back together.',
+    why: 'The new year is a fresh page: a clean home, a full table and everyone back together.',
     tips: [
       ['Clean and let go', 'Sweep the house before the first day. Give away clothes you no longer wear.'],
       [
         'Bring home spring',
-        'Choose a peach or apricot branch, or a kumquat tree. Hang something red and gold.',
+        'Choose fresh flowers or a branch full of blossoms. Hang something red and gold.',
       ],
-      ['Cook one family dish', 'Wrap bánh chưng or make spring rolls with your mum. Write her recipe down.'],
+      ['Cook one family dish', 'Make a favourite dish with your mum. Write her recipe down.'],
       [
         'Prepare lucky money',
         'Put new notes in red envelopes for children and grandparents. A kind wish matters more than the amount.',
       ],
-      ['Wear your áo dài', 'Take one good photo with the whole family, every single year.'],
+      [
+        'Wear an ao dai or a qipao',
+        'Choose the one that makes you feel lovely. Take one good photo with the whole family, every single year.',
+      ],
       ['Answer questions with a smile', '“When will you marry?” “When I am ready, auntie. Try this candy!”'],
     ],
     say: 'New year, soft heart, fresh start.',
@@ -98,7 +101,7 @@ defineGuides('days', 'holidays', [
         'Go early, wear comfortable shoes and enjoy the drums and the lion dance.',
       ],
       ['Take moon photos', 'Hold the phone still, tap on the moon and lower the brightness.'],
-      ['Tell the old stories', 'Hằng and Cuội, the rabbit, or what your parents did as children.'],
+      ['Tell the old stories', 'The rabbit on the moon, or what your parents did as children.'],
       ['Call the ones far away', 'You are looking at the same moon.'],
     ],
     say: 'Under this moon, nobody I love is far.',

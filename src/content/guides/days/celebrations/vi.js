@@ -21,7 +21,7 @@ translateGuides('vi', {
   },
   'day-womens-day': {
     title: 'Những điều nên làm vào ngày Phụ nữ',
-    why: 'Vào 8/3, và 20/10 ở Việt Nam, hãy tôn vinh những người phụ nữ đã nâng đỡ bạn, và cả chính bạn.',
+    why: 'Vào 8/3, hoặc bất cứ ngày nào bạn thích, hãy tôn vinh những người phụ nữ đã nâng đỡ bạn, và cả chính bạn.',
     tips: [
       [
         'Cảm ơn ba người phụ nữ',

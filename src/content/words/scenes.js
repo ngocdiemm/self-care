@@ -45,7 +45,6 @@ const SCENE_WORDS = {
   '10 minutes': ['10 phút', '10 分钟'],
   '11 PM': ['23 giờ', '晚上 11 点'],
   '3:00 AM': ['3:00 sáng', '凌晨 3:00'],
-  '20 October': ['20 tháng 10', '10 月 20 日'],
   '8 March': ['8 tháng 3', '3 月 8 日'],
   '3 things are enough': ['3 món là đủ', '三样就够'],
   'A LITTLE EVERY DAY': ['MỖI NGÀY MỘT CHÚT', '每天一点点'],

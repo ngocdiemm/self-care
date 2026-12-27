@@ -1,19 +1,19 @@
 translateGuides('vi', {
   'day-lunar-new-year': {
     title: 'Những điều nên làm vào Tết Nguyên đán',
-    why: 'Tết là một trang mới: nhà cửa sạch sẽ, mâm cơm đầy đặn và mọi người sum họp.',
+    why: 'Năm mới là một trang mới: nhà cửa sạch sẽ, mâm cơm đầy đặn và mọi người sum họp.',
     tips: [
       ['Dọn dẹp và buông bỏ', 'Quét nhà trước mùng Một. Cho đi những bộ đồ bạn không còn mặc.'],
-      [
-        'Mang mùa xuân về nhà',
-        'Chọn một cành đào, cành mai, hoặc một cây quất. Treo thứ gì đó màu đỏ và vàng.',
-      ],
-      ['Nấu một món của gia đình', 'Gói bánh chưng hoặc cuốn chả giò cùng mẹ. Ghi lại công thức của mẹ.'],
+      ['Mang mùa xuân về nhà', 'Chọn hoa tươi hoặc một cành đang nở rộ. Treo thứ gì đó màu đỏ và vàng.'],
+      ['Nấu một món của gia đình', 'Nấu món cả nhà thích cùng mẹ. Ghi lại công thức của mẹ.'],
       [
         'Chuẩn bị lì xì',
         'Cho tiền mới vào bao đỏ để mừng tuổi các em nhỏ và ông bà. Lời chúc chân thành quan trọng hơn số tiền.',
       ],
-      ['Mặc áo dài', 'Chụp một tấm ảnh đẹp với cả nhà, năm nào cũng vậy.'],
+      [
+        'Mặc áo dài hoặc sườn xám',
+        'Chọn bộ làm bạn thấy mình thật xinh. Chụp một tấm ảnh đẹp với cả nhà, năm nào cũng vậy.',
+      ],
       [
         'Trả lời câu hỏi bằng nụ cười',
         '“Chừng nào con lấy chồng?” “Khi nào con sẵn sàng ạ. Cô ăn thử kẹo này đi!”',
@@ -99,7 +99,7 @@ translateGuides('vi', {
       ],
       ['Dạo phố lồng đèn', 'Đi sớm, mang giày thoải mái và tận hưởng tiếng trống cùng múa lân.'],
       ['Chụp ảnh trăng', 'Giữ yên điện thoại, chạm vào mặt trăng và giảm độ sáng.'],
-      ['Kể chuyện ngày xưa', 'Chị Hằng và chú Cuội, thỏ ngọc, hoặc những trò ba mẹ chơi hồi nhỏ.'],
+      ['Kể chuyện ngày xưa', 'Chú thỏ trên cung trăng, hoặc những trò ba mẹ chơi hồi nhỏ.'],
       ['Gọi cho người ở xa', 'Mọi người đang ngắm cùng một vầng trăng.'],
     ],
     say: 'Dưới ánh trăng này, không ai mình thương là ở xa.',

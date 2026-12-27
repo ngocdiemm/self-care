@@ -20,7 +20,7 @@ defineGuides('days', 'celebrations', [
   {
     id: 'day-womens-day',
     title: 'Things to do on Women’s Day',
-    why: 'On 8 March, and on 20 October in Vietnam, celebrate the women who hold you up, and yourself.',
+    why: 'On 8 March, or on any day you like, celebrate the women who hold you up, and yourself.',
     tips: [
       ['Thank three women', 'Your mother, a teacher, a colleague. Tell them exactly what they gave you.'],
       ['Bring flowers home', 'For your mum, your grandma, and your own table.'],

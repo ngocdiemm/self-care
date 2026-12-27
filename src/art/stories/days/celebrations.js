@@ -78,7 +78,6 @@ story(
     }),
     stand(1070, { ...doctor, face: 'happy', l: ['down'], r: ['hold', posy] }),
     badge(670, 44, '8 March', '#c9407f', 17),
-    badge(1062, 44, '20 October', '#c9407f', 17),
   ],
 );
 
