@@ -12,6 +12,10 @@ const disc = (className, y, r) =>
   `<circle class="${className}-glow" cx="506" cy="${y}" r="${r * 2}"/><circle class="${className}" cx="506" cy="${y}" r="${r}"/>`;
 
 const HEAVENS = {
+  library: disc('sun', 120, 34) + balloon(590, 130, 0.55),
+  savings: disc('sun', 96, 30),
+  closet: disc('sun', 110, 32),
+  gym: disc('sun', 110, 34),
   room: disc('moon', 84, 27),
   cinema: disc('sun', 150, 40),
   vanity: disc('moon', 70, 32),

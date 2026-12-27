@@ -15,3 +15,14 @@ const doctor = {
 };
 
 const SPORTY = { hair: 'pony', extra: sweatband('#8feae2'), isShort: true };
+
+/* a teacher who has read every book on the shelf, and listens */
+const professor = {
+  who: 'woman',
+  skin: '#f0c9a8',
+  tone: '#b9b3c9',
+  hair: 'bun',
+  face: 'happy',
+  extra: roundGlasses,
+  top: ['blazer', '#5b6fc0'],
+};

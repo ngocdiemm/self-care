@@ -15,12 +15,15 @@ const PLACES = {
   square: { scene: squareHtml, cast: squareCast, drift: 'snow' },
   closet: { scene: closetHtml, cast: closetCast, drift: 'glow' },
   gym: { scene: gymHtml, cast: gymCast, drift: 'glow' },
+  library: { scene: libraryHtml, cast: libraryCast, drift: 'note' },
+  savings: { scene: savingsHtml, cast: savingsCast, drift: 'glow' },
   ride: { scene: rideHtml, actor: ['bike', 700, 318, 1.05], drift: 'petal' },
 };
 
 /* No place is used twice. */
 const PLACE_OF_TAB = {
   mental: ['room', 'picnic', 'sea', 'office', 'family'],
+  grow: ['library', 'savings'],
   skin: ['cinema', 'vanity'],
   body: ['winter', 'studio', 'closet'],
   physical: ['park', 'gym', 'roof'],

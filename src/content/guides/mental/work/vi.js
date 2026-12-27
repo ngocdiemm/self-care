@@ -1,38 +1,4 @@
 translateGuides('vi', {
-  'be-focused': {
-    title: 'Cách tập trung sâu khi làm việc',
-    why: 'Mất tập trung không có nghĩa là bạn lười. Sự chú ý vốn hay đi lang thang. Tập trung chủ yếu là sắp xếp tốt, cộng với kỹ năng quay trở lại.',
-    tips: [
-      [
-        'Gọi tên một việc',
-        'Viết một dòng rõ ràng trước khi bắt đầu, như “Viết trang đầu của bản báo cáo”. Việc mơ hồ sẽ cho tâm trí bạn lý do để chạy trốn.',
-      ],
-      [
-        'Để điện thoại ở phòng khác',
-        'Để im lặng trên bàn vẫn là quá gần. Đóng các tab thừa, tắt thông báo, và chỉ xem tin nhắn vào những giờ bạn chọn.',
-      ],
-      [
-        'Làm theo từng hiệp ngắn',
-        'Hẹn giờ 25 phút, rồi nghỉ 5 phút. Khó quá à? Hãy bắt đầu với 10 phút và mỗi tuần thêm một chút.',
-      ],
-      [
-        'Gửi tạm những suy nghĩ khác',
-        'Đặt một tờ giấy bên cạnh. Khi “Mình phải mua sữa” hiện ra, hãy ghi lại rồi quay về. Giấy nhớ giúp rồi, nên bạn có thể buông ra.',
-      ],
-      [
-        'Quay lại mà không giận mình',
-        'Bạn vừa lơ đãng à? Nhận ra, thở ra, đọc lại dòng việc của bạn và làm bước nhỏ tiếp theo. Mỗi lần quay lại chính là một lần luyện tập.',
-      ],
-      [
-        'Dùng giờ tốt nhất của bạn',
-        'Để ý xem lúc nào đầu óc bạn sáng nhất và dành giờ đó cho việc khó nhất. Ngủ đủ, uống nước và đi bộ một chút giúp ích hơn ly cà phê thứ ba.',
-      ],
-    ],
-    say: 'Từng việc một thôi. Mình luôn có thể quay lại.',
-    tonight:
-      'Viết ra giấy một việc của ngày mai và chọn cho điện thoại một chỗ không phải bàn làm việc của bạn.',
-    care: 'Nếu chuyện khó tập trung đã theo bạn nhiều năm, hoặc ảnh hưởng đến công việc và cuộc sống hằng ngày, hãy nói chuyện với bác sĩ. ADHD, lo âu, tâm trạng xuống thấp và ngủ kém đều có thể gây ra điều này, và có cách hỗ trợ.',
-  },
   'work-colleagues': {
     title: 'Cách hòa hợp với đồng nghiệp',
     why: 'Hai bên không cần phải là bạn thân. Tử tế, rõ ràng và đáng tin giúp công việc dễ dàng hơn cho mọi người.',
@@ -172,29 +138,5 @@ translateGuides('vi', {
     say: 'Nghỉ ngơi không phải phần thưởng. Mình cần nó để sống.',
     tonight: 'Hủy hoặc hoãn một việc không thiết yếu.',
     care: 'Nếu bạn thấy trống rỗng, tuyệt vọng hoặc kiệt quệ hơn hai tuần, hãy đi gặp bác sĩ. Kiệt sức và trầm cảm có thể trông giống nhau.',
-  },
-  'build-money-calm': {
-    title: 'Cách bình tâm với chuyện tiền bạc',
-    why: 'Tiền của riêng bạn cho bạn lựa chọn: để rời đi, để nghỉ ngơi, để thử điều mới.',
-    tips: [
-      [
-        'Trả cho mình trước',
-        'Chuyển một khoản nhỏ vào tiết kiệm ngay ngày lĩnh lương, trước khi tiêu. Dù chỉ một chút cũng tạo nên thói quen.',
-      ],
-      [
-        'Lập quỹ an toàn',
-        'Đặt mục tiêu một tháng chi phí cơ bản, rồi tăng lên ba tháng hoặc hơn. Đây là quỹ tự do của bạn.',
-      ],
-      [
-        'Chờ một chút rồi hãy mua',
-        'Để món đồ trong giỏ hàng một ngày. Nếu bạn quên nó, tức là bạn không cần nó.',
-      ],
-      [
-        'Đề nghị mức lương của bạn',
-        'Tìm hiểu xem người khác cùng nghề kiếm được bao nhiêu. Tập nói con số đó ra, rồi im lặng và để nó ngấm.',
-      ],
-    ],
-    say: 'Mình là người phụ nữ nhìn vào những con số của mình mà không sợ.',
-    tonight: 'Hủy một gói đăng ký mà bạn không dùng.',
   },
 });

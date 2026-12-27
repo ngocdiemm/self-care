@@ -25,40 +25,6 @@ defineGuides('mental', 'yourself', [
     tonight: 'Write down three things you handled well this month.',
   },
   {
-    id: 'be-heard-by-experts',
-    title: 'How to share your ideas with your professor',
-    why: 'Someone can know more than you and still need to hear what you think. Your professor expects unfinished ideas. That is what the meeting is for.',
-    tips: [
-      [
-        'Change the goal',
-        'You are not there to prove that you are clever. You are there to make the idea better, and two people can do that faster than one.',
-      ],
-      [
-        'Prepare three lines',
-        'Write what you think, why you think so, and where you are unsure. Three lines are enough to start a real conversation.',
-      ],
-      [
-        'Borrow a first sentence',
-        'Try “I am not sure yet, but I think…” or “Can I test an idea with you?”. A ready sentence carries you through the scariest ten seconds.',
-      ],
-      [
-        'Ask about one exact point',
-        '“Is this good?” is hard to answer. “Does my second step make sense?” shows that you have thought about it, and you get help you can use.',
-      ],
-      [
-        'Start in a smaller room',
-        'Send your idea by email first, or say it to one classmate. Then say it in the meeting. Each step makes the next one less scary.',
-      ],
-      [
-        'Hear a correction as help',
-        'When your professor changes your idea, it means the idea was worth their time. Write it down, say thank you and ask what to read next.',
-      ],
-    ],
-    say: 'I can be a beginner and still have something to say.',
-    tonight: 'Write one sentence about your work: what you think, and why.',
-    care: 'If fear of speaking makes you skip classes or meetings again and again, talk to a counsellor or a doctor. Social anxiety is common, and there is help.',
-  },
-  {
     id: 'build-trust-in-ability',
     title: 'How to trust your own ability',
     why: 'Feeling not good enough is a feeling, not a measurement. Many capable people have it, often when they are learning something hard.',

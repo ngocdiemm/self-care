@@ -14,7 +14,7 @@ const readSelection = () => {
   let element = node.nodeType === Node.TEXT_NODE ? node.parentElement : node;
   if (
     !element ||
-    element.closest('.translation, svg, textarea') ||
+    element.closest('.translation, svg, textarea, .pages li') ||
     document.activeElement?.matches('textarea')
   )
     return null;

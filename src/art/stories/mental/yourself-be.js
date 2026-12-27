@@ -23,52 +23,6 @@ story(
   ],
 );
 
-/* a teacher who has read every book on the shelf, and listens */
-const professor = {
-  who: 'woman',
-  skin: '#f0c9a8',
-  tone: '#b9b3c9',
-  hair: 'bun',
-  face: 'happy',
-  extra: roundGlasses,
-  top: ['blazer', '#5b6fc0'],
-};
-
-story(
-  'be-heard-by-experts',
-  'office',
-  () =>
-    indoors({
-      window: dayWindow,
-      floor: '#a8708c',
-      rug: '#ffe9d6',
-      garland: false,
-      behind: [
-        [470, 250, bookcase, 0.86],
-        [1010, 250, bookcase, 0.86],
-        [290, 262, chatting(1, 5), 0.9],
-      ],
-      visitor: stand(0, someone(3, { r: ['hold', openBook] }), 1, 0).html,
-      sides: [],
-    }),
-  () => [
-    stand(700, {
-      face: 'happy',
-      hair: 'pony',
-      top: ['shirt', '#ffd166'],
-      bottom: ['jeans', '#7f9fe0'],
-      l: ['hold', openBook],
-      r: ['out'],
-    }),
-    behind(980, { ...professor, l: ['hold'], r: ['hold', mug] }),
-    at(870, BASE, table(230, '#c98d5e')),
-    at(892, BASE - 92, papers),
-    at(1056, BASE - 92, potOf('#c9a7ff', 14), 0.7),
-    says(806, 62, 'I think...|because...', 728, 112, 16),
-    says(1046, 66, 'Interesting!|Go on.', 1006, 112, 15),
-  ],
-);
-
 story(
   'build-trust-in-ability',
   'room',

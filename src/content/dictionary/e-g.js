@@ -82,6 +82,7 @@ defineWords([
   ['fact', 'sự thật; thực tế', '事实 (shìshí); 真相'],
   ['fade', 'mờ dần; làm mờ; phai', '淡化 (dànhuà); 褪色; 变淡'],
   ['fail', 'thất bại; trượt', '失败 (shībài); 不及格'],
+  ['failed', 'thất bại; trượt', '失败 (shībài)'],
   ['failure', 'sự thất bại', '失败 (shībài)'],
   ['faint', 'ngất; ngất xỉu; mờ nhạt', '晕倒 (yūndǎo); 昏厥; 微弱'],
   ['fair', 'công bằng', '公平 (gōngpíng); 公正'],

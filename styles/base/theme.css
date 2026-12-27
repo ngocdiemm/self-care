@@ -25,6 +25,7 @@
 }
 /* The light of a district */
 .mental { --light: var(--rose); }
+.grow { --light: #a8cfff; }
 .skin { --light: var(--champagne); }
 .body { --light: var(--aqua); }
 .physical { --light: var(--coral); }

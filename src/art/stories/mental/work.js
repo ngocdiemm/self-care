@@ -1,54 +1,5 @@
 /* Work. */
 story(
-  'be-focused',
-  'room',
-  () => indoors({ floor: '#6f5a94' }),
-  () => [
-    at(
-      556,
-      54,
-      board(
-        124,
-        92,
-        `${word(62, 32, 'TODAY', 15, '#d9508a')}${tick(24, 58)}${word(74, 64, 'one task', 17, DARK)}<path stroke="#ffd166" stroke-width="4" stroke-linecap="round" d="M42 74H106"/>`,
-        '#fff',
-        '#ff9fc6',
-      ),
-    ),
-    behind(800, {
-      face: 'study',
-      hair: 'bun',
-      extra: earmuffs,
-      top: ['hoodie', '#ffc3da'],
-      l: ['hold'],
-      r: ['hold'],
-    }),
-    at(640, BASE, table(330, '#c98d5e')),
-    at(762, BASE - 92, laptop, 1.4),
-    at(690, BASE - 92, at(0, -12, mug)),
-    at(
-      890,
-      BASE - 92,
-      `<path fill="#ffe08a" d="M0 0L4 -34H46L42 0Z"/>${lines(10, -26, 26, 3, 8, '#a8743a')}`,
-    ),
-    pet(650),
-    at(
-      912,
-      92,
-      `<circle r="36" fill="#fff"/><path fill="#ff7fa8" d="M0 0V-29A29 29 0 1 1 -26 13Z"/><circle r="4" fill="${DARK}"/>${badge(0, 52, '25:00', '#d9508a', 16)}`,
-    ),
-    at(
-      1010,
-      BASE - 4,
-      door(
-        '#8f7ac0',
-        `<rect x="12" y="-190" width="86" height="60" rx="8" fill="#fff"/>${at(32, -158, phone, 0.9)}${word(68, -162, 'phone', 14, DARK)}${word(68, -146, 'out', 14, DARK)}`,
-      ),
-    ),
-  ],
-);
-
-story(
   'work-colleagues',
   'office',
   () =>
@@ -314,28 +265,5 @@ story(
     ),
     word(1050, 128, 'recharge', 15),
     { html: '', who: 'vilect', spot: [900, 74] },
-  ],
-);
-
-story(
-  'build-money-calm',
-  'kitchen',
-  () => indoors({ floor: '#c98a7a' }),
-  () => [
-    behind(742, {
-      face: 'happy',
-      hair: 'bun',
-      top: ['knit', '#8fd0c0'],
-      l: ['hold'],
-      r: ['give', coin(0, -6)],
-    }),
-    at(610, BASE, table(460, '#ffc7a8')),
-    at(850, BASE - 92, piggy, 1.15),
-    at(950, BASE - 92, moneyJar('RENT', '#ff7f9d', 6)),
-    at(1016, BASE - 92, moneyJar('FUN', '#ffb84d', 3)),
-    at(658, BASE - 92, at(0, -14, openBook)),
-    coin(846, 128),
-    coin(858, 100),
-    badge(985, 118, 'pay yourself first', '#a8508a', 15),
   ],
 );

@@ -4,15 +4,31 @@ Web self-care cho phụ nữ tự tin, hiện đại, bằng tiếng Anh, tiến
 
 | Chủ đề | Nhóm bài | Số bài |
 | --- | --- | --- |
-| Mental care | Yourself, Friendship, Love, Work, Family | 43 |
+| Mental care | Yourself, Friendship, Love, Work, Family | 40 |
+| Study and money | Study and research, Money | 11 |
 | Skin care | Everyday skin, Skin worries | 10 |
 | Body care | Fresh and soft, At home in your body, Fashion | 19 |
 | Physical care | Move, Full body, Eat, sleep, rest | 31 |
 | Special days | Holidays, Little celebrations | 10 |
 
-Mỗi bài có 4 đến 6 lời khuyên, một câu để tự nói với mình và một việc nhỏ để làm trong tối nay. Bài có thể lưu lại ở tab **Saved**. Dữ liệu chỉ nằm trong trình duyệt.
+Mỗi bài có 4 đến 6 lời khuyên, một câu để tự nói với mình và một việc nhỏ để làm trong tối nay. Bài có thể lưu lại ở tab **Saved**. Ô cửa đã sáng và bài đã lưu chỉ nằm trong trình duyệt.
 
 Bấm vào bong bóng trên đầu nhân vật để trò chuyện với Natalie, Vilect, Sherry, Cheryl hoặc chú mèo Meow. Lời thoại soạn sẵn trong `src/content/talk`, không có gì được gửi đi.
+
+## Nhật ký và đăng nhập
+
+Trang `#journal` để viết nhật ký. Không đăng nhập thì các trang nằm trong trình duyệt. Đăng nhập thì các trang nằm trong Firebase, chỉ người viết mở được, và có thể chuyển các trang cũ vào tài khoản. Cách giữ và xoá dữ liệu ghi ở `privacy.html`.
+
+### Bật đăng nhập
+
+1. Vào https://console.firebase.google.com, tạo project (không cần Google Analytics).
+2. **Authentication > Sign-in method**: bật **Google**.
+3. **Authentication > Settings > Authorized domains**: thêm `ngocdiemm.github.io`.
+4. **Firestore Database**: tạo database ở production mode. Mở tab **Rules**, dán toàn bộ `firebase/firestore.rules` rồi bấm **Publish**. Bước này bắt buộc, nó giữ nhật ký riêng tư.
+5. **Project settings > Your apps > Web**: thêm app, chép `apiKey`, `authDomain`, `projectId`, `appId` vào `src/config/account.js`.
+6. Tăng số `?v=` trong `index.html`.
+
+Thêm Facebook: tạo app ở https://developers.facebook.com, thêm Facebook Login. Dán App ID và App Secret vào **Firebase > Sign-in method > Facebook** (không để App Secret trong code), rồi chép địa chỉ OAuth redirect mà Firebase đưa ra sang phần Facebook Login. Privacy Policy URL là `https://ngocdiemm.github.io/self-care/privacy.html`, hướng dẫn xoá dữ liệu là `https://ngocdiemm.github.io/self-care/privacy.html#delete`. Chuyển app sang Live, rồi thêm `'facebook'` vào `providers` trong `src/config/account.js`.
 
 ## Ba ngôn ngữ
 
@@ -30,10 +46,10 @@ Mở file `index.html`. Không cần cài gì và không cần mạng.
 ```
 index.html                khung trang, danh sách script theo thứ tự nạp
 assets/fonts              phông Baloo 2
-styles/                   base, city, pages, talk, language, dictionary
+styles/                   base, city, pages, talk, language, dictionary, journal
 src/core                  ngôn ngữ, danh sách bài, từ điển, dữ liệu đã lưu
 src/content
-  districts.js            năm chủ đề và các nhóm bài
+  districts.js            sáu chủ đề và các nhóm bài
   guides/<chủ đề>/<nhóm>  en.js, vi.js, zh.js: bài đọc
   talk                    nhân vật, tâm trạng, lời thoại
   words                   chữ trên nút bấm và chữ trong hình
@@ -44,7 +60,9 @@ src/art
                                 rooms.js: các phòng, outdoors.js: công viên, phố, biển)
   characters/exercises.js     tư thế của từng bài tập, athlete.js vẽ người tập theo đó
   stories/<chủ đề>            hình riêng của từng bài
-src/app                   home, guide, talk, language, dictionary, main.js
+src/app                   home, guide, talk, language, dictionary, account, journal, main.js
+src/config/account.js     cấu hình đăng nhập
+firebase/firestore.rules  ai được đọc nhật ký
 ```
 
 ### Khung cảnh

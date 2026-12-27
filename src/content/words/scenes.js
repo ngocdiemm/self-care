@@ -1,6 +1,31 @@
 /* The words inside the pictures: English: [Vietnamese, Chinese]. A | starts a new line in a speech bubble.
    The pictures themselves are drawn with the English words, see word() in art/shapes/lettering.js. */
 const SCENE_WORDS = {
+  /* study and money */
+  'pictures first': ['hình trước', '先看图'],
+  'then the story': ['rồi tới nội dung', '再看内容'],
+  'maths last': ['toán sau cùng', '最后看数学'],
+  'MY PLAN': ['KẾ HOẠCH', '我的计划'],
+  goal: ['mục tiêu', '目标'],
+  'one page': ['một trang', '一页纸'],
+  '3 questions': ['3 câu hỏi', '3 个问题'],
+  'You are ready!': ['Bạn sẵn sàng rồi!', '你准备好了！'],
+  PROFESSOR: ['GIÁO SƯ', '教授'],
+  'One idea': ['Một ý thôi', '一个想法'],
+  'in... 4|out... 6': ['hít... 4|thở... 6', '吸……4|呼……6'],
+  'Am I enough?': ['Mình đủ giỏi chưa?', '我够好吗？'],
+  DONE: ['ĐÃ LÀM ĐƯỢC', '做到了'],
+  'asked for help': ['đã hỏi giúp đỡ', '请人帮忙'],
+  'read one paper': ['đọc một bài báo', '读了一篇论文'],
+  'kept going': ['vẫn bước tiếp', '坚持下去'],
+  'try again': ['thử lại', '再试一次'],
+  'One small step.': ['Một bước nhỏ thôi.', '一小步就好。'],
+  NEEDS: ['CẦN', '必需'],
+  'just in case': ['phòng khi cần', '以防万一'],
+  'Need or mood?': ['Cần hay hứng?', '需要还是心情？'],
+  'Sleep on it!': ['Ngủ một giấc đã!', '睡一觉再说！'],
+  'wait 1 day': ['chờ 1 ngày', '等一天'],
+  TRIP: ['DU LỊCH', '旅行'],
   /* what the coach says during the exercises */
   'lift one knee': ['nâng một gối', '抬起一侧膝盖'],
   'and the other': ['rồi bên kia', '再换另一侧'],

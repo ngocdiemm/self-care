@@ -1,4 +1,4 @@
-/* The five districts of the city. Each one is a building in the skyline, each group a tab. */
+/* The six districts of the city. Each one is a building in the skyline, each group a tab. */
 defineDistrict({
   id: 'mental',
   title: ['Mental care', 'Chăm sóc tâm hồn', '心灵呵护'],
@@ -14,6 +14,20 @@ defineDistrict({
     { id: 'love', title: ['Love', 'Tình yêu', '爱情'] },
     { id: 'work', title: ['Work', 'Công việc', '工作'] },
     { id: 'family', title: ['Family', 'Gia đình', '家庭'] },
+  ],
+});
+defineDistrict({
+  id: 'grow',
+  title: ['Study and money', 'Học tập, tiền bạc', '学习与金钱'],
+  sign: ['GROW', 'HỌC', '成长'],
+  blurb: [
+    'Study with a calmer mind and look after your own money.',
+    'Học với cái đầu nhẹ hơn và tự lo được tiền của mình.',
+    '更从容地学习，照顾好自己的钱。',
+  ],
+  groups: [
+    { id: 'study', title: ['Study and research', 'Học tập, nghiên cứu', '学习与研究'] },
+    { id: 'money', title: ['Money', 'Tiền bạc', '金钱'] },
   ],
 });
 defineDistrict({

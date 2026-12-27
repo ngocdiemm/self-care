@@ -1,39 +1,5 @@
 defineGuides('mental', 'work', [
   {
-    id: 'be-focused',
-    title: 'How to focus deeply at work',
-    why: 'Losing focus does not mean you are lazy. Attention wanders by nature. Focus is mostly a good setup, plus the skill of coming back.',
-    tips: [
-      [
-        'Name one task',
-        'Write one clear line before you start, like “Write the first page of the report”. A vague task gives your mind a reason to run away.',
-      ],
-      [
-        'Put your phone in another room',
-        'Silent on the desk is still too close. Close extra tabs, turn off alerts, and check messages only at times you choose.',
-      ],
-      [
-        'Work in short rounds',
-        'Set a timer for 25 minutes, then rest for 5. Too hard? Begin with 10 and add a little each week.',
-      ],
-      [
-        'Park the other thoughts',
-        'Keep paper beside you. When “I must buy milk” appears, write it down and return. Paper remembers, so you can let go.',
-      ],
-      [
-        'Come back without anger',
-        'You drifted? Notice it, breathe out, read your one line again and do the next small step. Every return is the training.',
-      ],
-      [
-        'Use your best hour',
-        'Notice when your head is clearest and keep that hour for the hardest work. Sleep, water and a short walk help more than a third coffee.',
-      ],
-    ],
-    say: 'One thing at a time. I can always come back.',
-    tonight: 'Write tomorrow’s one task on paper and choose a place for your phone that is not your desk.',
-    care: 'If poor focus has followed you for years, or hurts your work and daily life, talk to a doctor. ADHD, anxiety, low mood and poor sleep can all cause it, and there is help.',
-  },
-  {
     id: 'work-colleagues',
     title: 'How to get along with colleagues',
     why: 'You do not need to be best friends. Being kind, clear and reliable makes work easier for everybody.',
@@ -175,27 +141,5 @@ defineGuides('mental', 'work', [
     say: 'Rest is not a prize. I need it to live.',
     tonight: 'Cancel or postpone one thing that is not essential.',
     care: 'If you feel empty, hopeless or exhausted for more than two weeks, see a doctor. Burnout and depression can look alike.',
-  },
-  {
-    id: 'build-money-calm',
-    title: 'How to build calm around money',
-    why: 'Your own money gives you choices: to leave, to rest, to try something new.',
-    tips: [
-      [
-        'Pay yourself first',
-        'Move a small amount to savings on payday, before you spend. Even a little builds the habit.',
-      ],
-      [
-        'Build a safety fund',
-        'Aim for one month of basic costs, then grow to three or more. This is your freedom fund.',
-      ],
-      ['Wait before you buy', 'Leave it in the basket for a day. If you forget it, you did not need it.'],
-      [
-        'Ask for your price',
-        'Learn what others in your job earn. Practise saying the number, then stay silent and let it land.',
-      ],
-    ],
-    say: 'I am a woman who looks at her numbers without fear.',
-    tonight: 'Cancel one subscription that you do not use.',
   },
 ]);

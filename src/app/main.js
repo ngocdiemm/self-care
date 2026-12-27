@@ -1,31 +1,33 @@
-/* Routes: #<district>, #saved, #<guide id>. Anything else shows the city. */
+/* Routes: #<district>, #saved, #journal, #<guide id>. Anything else shows the city. */
 const routeOf = () => {
   const hash = decodeURIComponent(location.hash.slice(1));
   return {
+    isJournal: hash === 'journal',
     guide: GUIDES.find(({ id }) => id === hash),
     tab: (hash === SAVED || DISTRICTS.some(({ id }) => id === hash)) && hash,
   };
 };
 
 /** Draws the open page again, for example in another language. */
-const renderPage = () => {
-  const { guide } = routeOf();
-  if (guide) showGuide(guide);
+const renderPage = (isNew = false) => {
+  const { guide, isJournal } = routeOf();
+  if (isJournal) showJournal(isNew);
+  else if (guide) showGuide(guide);
   else showHome();
 };
 
 const openRoute = () => {
-  const { guide, tab } = routeOf();
+  const { guide, tab, isJournal } = routeOf();
   closeTranslation();
   if (guide) {
     home.tab = guide.district.id;
     home.groups[home.tab] = guide.group.index;
     if (guide.part) home.parts[guide.group.id] = guide.part.index;
   } else if (tab) home.tab = tab;
-  renderPage();
+  renderPage(true);
   if (tab) $('.districts').scrollIntoView();
   else scrollTo(0, 0);
-  if (guide) $('h1').focus({ preventScroll: true });
+  if (guide || isJournal) $('h1').focus({ preventScroll: true });
 };
 
 const selectTab = ({ group, tab }) => {
@@ -64,5 +66,8 @@ document.addEventListener('keydown', (event) => {
 addEventListener('hashchange', openRoute);
 language.load();
 memory.load();
+journal.findDraft();
 renderSwitcher();
+renderAccountButton();
 openRoute();
+if (vault.isOn && signedInBefore.get()) loadCloud();

@@ -1,0 +1,141 @@
+/* The words of the journal and of signing in: [English, Vietnamese, Chinese]. */
+const JOURNAL = {
+  title: ['My journal', 'Nhật ký của mình', '我的日记'],
+  keptHere: [
+    'Only in this browser. If you clear its data, the pages are gone.',
+    'Chỉ nằm trong trình duyệt này. Nếu xoá dữ liệu trình duyệt, các trang viết sẽ mất.',
+    '只保存在这个浏览器里。如果清除浏览器数据，日记就会消失。',
+  ],
+  keptInAccount: [
+    'Kept in your account, {name}. You can read it on your other devices.',
+    'Được giữ trong tài khoản của bạn, {name}. Bạn đọc được trên các máy khác.',
+    '保存在你的账户里，{name}。在其他设备上也能看到。',
+  ],
+  mood: ['How is today?', 'Hôm nay thế nào?', '今天怎么样？'],
+  moods: [
+    ['😊', ['Happy', 'Vui', '开心']],
+    ['😌', ['Calm', 'Bình yên', '平静']],
+    ['😐', ['So-so', 'Bình thường', '一般']],
+    ['😢', ['Sad', 'Buồn', '难过']],
+    ['😮‍💨', ['Tired', 'Mệt', '疲惫']],
+  ],
+  prompts: [
+    [
+      'What made today a little lighter?',
+      'Điều gì làm hôm nay nhẹ hơn một chút?',
+      '今天有什么让你轻松了一点？',
+    ],
+    ['What are you proud of today?', 'Hôm nay bạn tự hào về điều gì?', '今天你为什么感到骄傲？'],
+    ['What do you want to put down tonight?', 'Tối nay bạn muốn đặt điều gì xuống?', '今晚你想放下什么？'],
+    ['Who was kind to you?', 'Ai đã tử tế với bạn?', '谁对你很友善？'],
+    ['What did you learn about yourself?', 'Bạn hiểu thêm gì về chính mình?', '你对自己有了什么新的了解？'],
+    ['What do you need tomorrow?', 'Ngày mai bạn cần gì?', '明天你需要什么？'],
+    [
+      'What would you tell a friend who feels like you?',
+      'Bạn sẽ nói gì với một người bạn đang thấy giống mình?',
+      '你会对一个和你感受相同的朋友说什么？',
+    ],
+  ],
+  another: ['Another question', 'Câu hỏi khác', '换一个问题'],
+  hint: ['Write anything you like.', 'Viết gì cũng được.', '写什么都可以。'],
+  save: ['Save this page', 'Lưu trang này', '保存这一页'],
+  update: ['Save the changes', 'Lưu thay đổi', '保存修改'],
+  cancel: ['Cancel', 'Huỷ', '取消'],
+  saved: ['Saved.', 'Đã lưu.', '已保存。'],
+  saving: ['Saving…', 'Đang lưu…', '正在保存……'],
+  notSaved: [
+    'Not saved. Your words are still here, please try again.',
+    'Chưa lưu được. Chữ của bạn vẫn còn đây, bạn thử lại nhé.',
+    '没有保存成功。你写的内容还在，请再试一次。',
+  ],
+  pages: ['My pages', 'Các trang đã viết', '写过的日记'],
+  empty: [
+    'No pages yet. The first one can be one line.',
+    'Chưa có trang nào. Trang đầu chỉ cần một dòng.',
+    '还没有日记。第一篇只写一行也可以。',
+  ],
+  loading: ['Opening your journal…', 'Đang mở nhật ký…', '正在打开日记……'],
+  notLoaded: [
+    'Your pages could not be opened. Check the internet.',
+    'Chưa mở được các trang của bạn. Hãy kiểm tra mạng.',
+    '无法打开你的日记。请检查网络。',
+  ],
+  retry: ['Try again', 'Thử lại', '再试一次'],
+  more: ['Older pages', 'Trang cũ hơn', '更早的日记'],
+  edit: ['Edit', 'Sửa', '编辑'],
+  remove: ['Delete', 'Xoá', '删除'],
+  sure: ['Delete for good?', 'Xoá hẳn nhé?', '确定永久删除？'],
+  notRemoved: [
+    'Not deleted, please try again.',
+    'Chưa xoá được, bạn thử lại nhé.',
+    '没有删除成功，请再试一次。',
+  ],
+  waiting: [
+    'Pages written in this browser: {count}. Move them to your account?',
+    'Số trang viết trong trình duyệt này: {count}. Chuyển vào tài khoản của bạn nhé?',
+    '在这个浏览器里写的日记：{count} 篇。要移到你的账户吗？',
+  ],
+  move: ['Move them', 'Chuyển vào', '移过去'],
+};
+
+const ACCOUNT = {
+  signIn: ['Sign in', 'Đăng nhập', '登录'],
+  mine: ['Journal', 'Nhật ký', '日记'],
+  why: [
+    'Sign in to write your journal and read it on any device. Everything else works without an account.',
+    'Đăng nhập để viết nhật ký và đọc lại trên máy nào cũng được. Mọi phần khác vẫn dùng bình thường, không cần tài khoản.',
+    '登录后可以写日记，并在任何设备上查看。其他内容不需要账户也能用。',
+  ],
+  notOpen: [
+    'Signing in is not open yet. You can already write: your pages stay in this browser, and you can move them to your account later.',
+    'Đăng nhập chưa mở. Bạn vẫn viết được ngay: các trang nằm trong trình duyệt này, sau này chuyển vào tài khoản được.',
+    '登录功能还没有开放。你现在就可以写：日记保存在这个浏览器里，以后可以移到你的账户。',
+  ],
+  google: ['Continue with Google', 'Tiếp tục với Google', '使用 Google 继续'],
+  facebook: ['Continue with Facebook', 'Tiếp tục với Facebook', '使用 Facebook 继续'],
+  without: ['Write without signing in', 'Viết mà không đăng nhập', '不登录，直接写'],
+  open: ['Open my journal', 'Mở nhật ký của mình', '打开我的日记'],
+  hello: ['Hello, {name}', 'Chào {name}', '你好，{name}'],
+  friend: ['my friend', 'bạn', '朋友'],
+  signOut: ['Sign out', 'Đăng xuất', '退出登录'],
+  erase: ['Delete my account and all pages', 'Xoá tài khoản và mọi trang viết', '删除账户和所有日记'],
+  eraseSure: [
+    'This cannot be undone. Tap again and sign in once more to delete.',
+    'Không lấy lại được đâu. Bấm lần nữa và đăng nhập lại để xoá.',
+    '删除后无法恢复。请再点一次，并重新登录以确认删除。',
+  ],
+  erased: [
+    'Your account and pages are deleted.',
+    'Tài khoản và các trang của bạn đã được xoá.',
+    '你的账户和日记已删除。',
+  ],
+  privacy: ['What happens to my words?', 'Chữ của mình được giữ thế nào?', '我写的内容会怎样保存？'],
+  wait: ['One moment…', 'Chờ một chút…', '请稍等……'],
+  errors: {
+    blocked: [
+      'Your browser closed the sign-in window. Allow pop-ups and try again.',
+      'Trình duyệt đã chặn cửa sổ đăng nhập. Hãy cho phép cửa sổ bật lên rồi thử lại.',
+      '浏览器拦截了登录窗口。请允许弹出窗口后再试。',
+    ],
+    other: [
+      'This email already uses the other button. Please sign in with that one.',
+      'Email này đã dùng nút còn lại. Bạn hãy đăng nhập bằng nút đó nhé.',
+      '这个邮箱已经用另一种方式登录过。请使用那个按钮。',
+    ],
+    network: [
+      'No connection. Check the internet and try again.',
+      'Không có kết nối. Hãy kiểm tra mạng rồi thử lại.',
+      '没有网络连接。请检查网络后再试。',
+    ],
+    place: [
+      'Signing in only works on the website, not in this copy of the page.',
+      'Chỉ đăng nhập được trên trang web, không đăng nhập được ở bản này.',
+      '只能在网站上登录，这个页面副本不支持登录。',
+    ],
+    unknown: [
+      'That did not work. Please try again.',
+      'Chưa được rồi. Bạn thử lại nhé.',
+      '没有成功。请再试一次。',
+    ],
+  },
+};

@@ -1,0 +1,37 @@
+/* The journal: one sheet to write on, and the pages you have written */
+.desk { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: start; gap: 16px; margin-top: 18px; }
+.write-page, .pages { padding: 18px 20px 20px; border-radius: 24px; background: var(--paper); color: var(--ink); }
+.desk :focus-visible { outline-color: #5b3fa8; }
+.write-page .date { color: var(--ink-soft); font-weight: 700; }
+.moods { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.moods button { display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 4px 14px 4px 10px; border: 2px solid #e3cfe6; border-radius: 99px; background: #fff; font-size: 16px; font-weight: 600; }
+.moods i, .pages summary i { font-size: 20px; font-style: normal; line-height: 1; }
+.moods [aria-pressed='true'] { border-color: #5b3fa8; background: #efe4ff; }
+.question { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 14px; margin-top: 14px; }
+.question label { font-size: 21px; font-weight: 700; line-height: 1.25; }
+.question button, .page-tools button { min-height: 40px; padding: 4px 0; border: 0; background: none; color: #5b3fa8; font-size: 16px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.write-page textarea { display: block; width: 100%; min-height: 190px; margin-top: 6px; padding: 12px 16px; border: 2px solid #e3cfe6; border-radius: 18px; background: #fff; color: var(--ink); font: 500 18px/1.55 var(--font); resize: vertical; }
+.write-page textarea::placeholder { color: var(--ink-soft); opacity: 1; }
+.save-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 12px; }
+.save, .plain { min-height: 46px; padding: 6px 24px; border: 2px solid #5b3fa8; border-radius: 99px; background: #5b3fa8; color: #fff; font-weight: 700; }
+.save:disabled { opacity: .45; cursor: default; }
+.plain { margin-top: 10px; background: none; color: #5b3fa8; }
+.save-row .plain { margin-top: 0; }
+.pages h2 { margin-bottom: 8px; font-size: 24px; }
+.pages li { border-top: 2px solid #f0dfe9; }
+.pages summary { display: grid; padding: 10px 0; cursor: pointer; list-style: none; }
+.pages summary::-webkit-details-marker { display: none; }
+.pages summary small { display: flex; align-items: center; gap: 8px; color: var(--ink-soft); }
+.pages summary b { overflow: hidden; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.pages summary:hover b { color: #5b3fa8; }
+.pages [open] summary b { display: none; }
+.pages li p { overflow-wrap: anywhere; white-space: pre-wrap; }
+.page-tools { display: flex; gap: 22px; padding-bottom: 8px; }
+.waiting { margin-bottom: 12px; padding: 12px 16px; border-radius: 18px; background: #ffe9bd; }
+
+@media (max-width: 860px) {
+  .desk { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .write-page, .pages { padding: 16px; }
+  .moods { gap: 6px; }
+  .moods button { padding: 4px 11px 4px 8px; font-size: 15px; }
+}

@@ -11,7 +11,7 @@ const textIndex = () => {
       add(value);
     else if (value && typeof value === 'object') Object.values(value).forEach(collect);
   };
-  collect([UI, TALK, FRIENDS, PETS, MOODS]);
+  collect([UI, JOURNAL, ACCOUNT, TALK, FRIENDS, PETS, MOODS]);
   for (const { title, sign, blurb, action, groups } of DISTRICTS)
     collect([
       title,

@@ -26,6 +26,7 @@ const chooseLanguage = (index) => {
   language.choose(index);
   closeTranslation();
   renderSwitcher();
+  renderAccountButton();
   renderPage();
   scrollTo(0, top);
 };
