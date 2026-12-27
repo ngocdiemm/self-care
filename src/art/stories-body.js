@@ -89,7 +89,7 @@ story(
   () => [
     sit(790, { face: 'calm', extra: '', top: ['hoodie', '#ffc3da'], bottom: '#8f9cf0' }, 1.05),
     stand(896, {
-      who: 'suri',
+      who: 'sherry',
       face: 'happy',
       top: ['tee', '#8fe0c8'],
       bottom: ['jeans', '#6f8fe0'],
@@ -115,7 +115,7 @@ story(
   () => [
     behind(740, { face: 'happy', hair: 'bun', top: ['knit', '#8fe0d0'], l: ['hold'], r: ['give'] }),
     behind(946, {
-      who: 'suri',
+      who: 'sherry',
       face: 'study',
       top: ['tee', '#c9a7ff'],
       l: ['give', '<path stroke="#3a2350" stroke-width="4" stroke-linecap="round" d="M0 0L-12 -8"/>'],
@@ -233,7 +233,7 @@ story(
     stand(
       1084,
       {
-        who: 'suri',
+        who: 'sherry',
         face: 'happy',
         top: ['tee', '#ffb08a'],
         isShort: true,
@@ -273,7 +273,7 @@ story(
       BASE - 44,
     ),
     stand(980, {
-      who: 'leo',
+      who: 'vilect',
       face: 'happy',
       top: ['knit', '#3f7f6f'],
       bottom: ['trousers', '#4a4560'],

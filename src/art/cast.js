@@ -1,4 +1,4 @@
-/* Everybody who can appear in the picture of a guide: Mia, Leo, Suri, the cat and the people they meet.
+/* Everybody who can appear in the picture of a guide: Natalie, Vilect, Sherry, the cat and the people they meet.
    stand(), behind(), sit(), lie() and pet() each return { html, who, spot }: the drawing, and where a speech bubble goes. */
 const BASE = 318;
 
@@ -66,9 +66,9 @@ const moustache = '<path fill="#8a8592" d="M0 10Q-8 6 -14 14 -6 17 0 13 6 17 14 
 
 /* who: [skin, drawing behind the head, head] */
 const WHO = {
-  mia: ({ face, hair = 'loose', extra = hairClips }) => [SKIN, HAIRDOS[hair], girlHead(FACES[face], extra)],
-  suri: ({ face, extra = '' }) => [FRIEND_SKIN, friendHair, friendFace(FACES[face]) + extra],
-  leo: ({ face, extra = '' }) => ['#f5c49f', '', boyFace(face === 'happy' ? grin : softSmile) + extra],
+  natalie: ({ face, hair = 'loose', extra = hairClips }) => [SKIN, HAIRDOS[hair], girlHead(FACES[face], extra)],
+  sherry: ({ face, extra = '' }) => [FRIEND_SKIN, friendHair, friendFace(FACES[face]) + extra],
+  vilect: ({ face, extra = '' }) => ['#f5c49f', '', boyFace(face === 'happy' ? grin : softSmile) + extra],
   woman: ({ face, skin = '#e9b08a', tone = '#3b2630', hair = 'bob', extra }) => [
     skin,
     recolour(HAIRDOS[hair], skin, tone),
@@ -152,7 +152,7 @@ const BOTTOMS = {
 /** A standing person. x is the middle, y the ground. l and r are the arms: [pose, thing in the hand, class]. */
 const stand = (x, look, scale = 1, y = BASE) => {
   const {
-    who = 'mia',
+    who = 'natalie',
     top = ['tee', '#ffb8d2'],
     bottom = ['jeans', '#8fb4ec'],
     shoes = '#fff',
@@ -181,7 +181,7 @@ const holding = (thing) => (colour, skin) =>
 const onHeart = (colour, skin) =>
   `<path fill="none" stroke="${colour}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M54 -94Q38 -60 74 -58M106 -94Q122 -66 90 -82"/><circle cx="78" cy="-58" r="6.500" fill="${skin}"/><circle cx="85" cy="-84" r="6.500" fill="${skin}"/>`;
 const sit = (x, look, scale = 0.95, y = BASE - 6) => {
-  const { who = 'mia', top = ['knit', '#ffd9b8'], bottom = '#8fb4ec', arms = hugging, tilt = 0 } = look;
+  const { who = 'natalie', top = ['knit', '#ffd9b8'], bottom = '#8fb4ec', arms = hugging, tilt = 0 } = look;
   const [skin, hair, head] = WHO[who]({ face: 'happy', ...look });
   const [kind, colour] = top;
   const detail =
@@ -219,7 +219,7 @@ const bed = (blanket, sleeper = '') =>
     .map(([a, b]) => `<circle cx="${a}" cy="${b}" r="4"/>`)
     .join('')}</g></g>`;
 
-/** Mia in bed. x is the left edge of the bed. */
+/** Natalie in bed. x is the left edge of the bed. */
 const lie = (x, face, blanket) => ({
   html: at(
     x,
@@ -229,13 +229,13 @@ const lie = (x, face, blanket) => ({
       `<path class="hair" d="M40 -80Q36 -116 70 -118 96 -116 98 -86 104 -72 90 -66 60 -64 40 -80Z"/><g transform="translate(74 -90) rotate(-14) scale(.86)">${girlHead(FACES[face], '')}</g>`,
     ),
   ),
-  who: 'mia',
+  who: 'natalie',
   spot: [x + 74, BASE - 142],
 });
 
-/** Mochi. extra is drawn on top of him. */
+/** Meow. extra is drawn on top of him. */
 const pet = (x, y = BASE, scale = 1.1, extra = '') => ({
   html: at(x - 24 * scale, y, `<g class="purr">${cat}${extra}</g>`, scale),
-  who: 'mochi',
+  who: 'meow',
   spot: [x, y - 46 * scale],
 });

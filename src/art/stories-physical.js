@@ -15,7 +15,7 @@ story(
       r: ['up'],
     }),
     stand(940, {
-      who: 'suri',
+      who: 'sherry',
       face: 'happy',
       isShort: true,
       top: ['tee', '#8fe0c8'],
@@ -46,7 +46,7 @@ story(
       r: ['down'],
     }),
     stand(840, {
-      who: 'leo',
+      who: 'vilect',
       face: 'happy',
       top: ['hoodie', '#8fb8ff'],
       bottom: ['trousers', '#4a4560'],
@@ -182,9 +182,9 @@ story(
   'kitchen',
   () => indoors({ floor: '#c98a6a', window: dayWindow }),
   () => [
-    behind(690, { who: 'suri', face: 'happy', top: ['tee', '#8fb8ff'], l: ['up'], r: ['hold'] }),
+    behind(690, { who: 'sherry', face: 'happy', top: ['tee', '#8fb8ff'], l: ['up'], r: ['hold'] }),
     behind(838, { face: 'happy', top: ['knit', '#ff9fc6'], l: ['hold'], r: ['hold'] }),
-    behind(986, { who: 'leo', face: 'happy', top: ['shirt', '#8fd0c0'], l: ['hold'], r: ['up'] }),
+    behind(986, { who: 'vilect', face: 'happy', top: ['shirt', '#8fd0c0'], l: ['hold'], r: ['up'] }),
     at(600, BASE, table(476, '#ffd3a8')),
     at(690, BASE - 98, plateOf(['#3fae86', '#ff7f5f', '#ffd166', '#8fe0b8'])),
     at(838, BASE - 98, plateOf(['#ffd166', '#e8566f', '#3fae86', '#ffb08a'])),
@@ -281,7 +281,7 @@ story('rest-checkups', 'sea', clinic, () => [
     r: ['down'],
   }),
   stand(1000, {
-    who: 'leo',
+    who: 'vilect',
     face: 'happy',
     top: ['hoodie', '#ff9f8f'],
     bottom: ['trousers', '#4a4560'],

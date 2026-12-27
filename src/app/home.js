@@ -19,7 +19,7 @@ const heroHtml = (place) => {
     <h1 class="logo">Bling City${sparkle()}${sparkle()}</h1>
     <p class="lead">Self-care for the woman you are becoming. Read a guide, light a window.</p>
     <a class="today" href="#${today.id}"><small>Today’s note</small><q>${today.say}</q></a>
-    <div class="count-row"><p class="count">${lit ? `${lit} of ${GUIDES.length} windows are glowing` : `${GUIDES.length} windows are waiting for your light`}</p><button class="talk-link" data-talk="mia">${say(TALK.invite)} Mia</button></div>
+    <div class="count-row"><p class="count">${lit ? `${lit} of ${GUIDES.length} windows are glowing` : `${GUIDES.length} windows are waiting for your light`}</p><button class="talk-link" data-talk="natalie">${say(TALK.invite)} Natalie</button></div>
   </div></header>`;
 };
 

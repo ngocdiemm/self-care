@@ -281,7 +281,7 @@ story(
     sit(
       752,
       {
-        who: 'suri',
+        who: 'sherry',
         face: 'sad',
         top: ['hoodie', '#8fb8ff'],
         bottom: '#5b5f9c',
@@ -400,7 +400,7 @@ story(
     ),
     sit(
       906,
-      { who: 'suri', face: 'soft', top: ['knit', '#8fe0c8'], bottom: '#7f8fe0', arms: hugging, tilt: -8 },
+      { who: 'sherry', face: 'soft', top: ['knit', '#8fe0c8'], bottom: '#7f8fe0', arms: hugging, tilt: -8 },
       1,
       BASE - 46,
     ),
@@ -518,7 +518,7 @@ story(
       stand(
         0,
         {
-          who: 'leo',
+          who: 'vilect',
           face: 'soft',
           top: ['knit', '#3f7f6f'],
           bottom: ['trousers', '#4a4560'],
@@ -545,7 +545,7 @@ story(
       `<rect x="-34" y="-18" width="62" height="34" rx="7" fill="#fff"/><rect x="30" y="-8" width="6" height="14" fill="#fff"/><rect x="-29" y="-13" width="12" height="24" rx="3" fill="#ff5f7f"/>`,
     ),
     word(1050, 128, 'recharge', 15),
-    { html: '', who: 'leo', spot: [900, 74] },
+    { html: '', who: 'vilect', spot: [900, 74] },
   ],
 );
 
@@ -562,7 +562,7 @@ story(
       `<path fill="#fff0e4" d="M-10 0V-228H136V0Z"/><path fill="#ffd9a0" d="M0 0V-218H126V0Z"/><path fill="#c98a7a" d="M126 0V-218L164 -200V14Z"/>`,
     ),
     stand(990, {
-      who: 'suri',
+      who: 'sherry',
       face: 'happy',
       top: ['hoodie', '#ff9fc6'],
       bottom: ['jeans', '#6f8fe0'],
@@ -738,7 +738,7 @@ story(
       BASE - 60,
     ),
     stand(1030, {
-      who: 'suri',
+      who: 'sherry',
       face: 'happy',
       top: ['tee', '#8fe0c8'],
       bottom: ['jeans', '#6f8fe0'],
@@ -747,7 +747,7 @@ story(
       r: ['up'],
     }),
     stand(640, {
-      who: 'leo',
+      who: 'vilect',
       face: 'happy',
       top: ['shirt', '#a9d8ff'],
       bottom: ['trousers', '#4a4560'],
@@ -795,7 +795,7 @@ story(
   () => indoors({ floor: '#9c4f6f', rug: '' }),
   () => [
     behind(730, { face: 'happy', extra: earrings, top: ['tee', '#e8566f'], l: ['face'], r: ['hold'] }),
-    behind(950, { who: 'leo', face: 'happy', top: ['shirt', '#a9d8ff'], l: ['hold'], r: ['down'] }),
+    behind(950, { who: 'vilect', face: 'happy', top: ['shirt', '#a9d8ff'], l: ['hold'], r: ['down'] }),
     at(660, BASE, table(360, '#ffc3da')),
     at(840, BASE - 92, `${at(0, -18, posy, 1.1)}`),
     at(764, BASE - 92, at(0, -12, mug)),
@@ -954,7 +954,7 @@ story(
     }),
     at(846, BASE, suitcase),
     stand(950, {
-      who: 'suri',
+      who: 'sherry',
       face: 'happy',
       top: ['tee', '#ffd166'],
       bottom: ['skirt', '#ff9fc6'],
@@ -963,7 +963,7 @@ story(
       r: ['down'],
     }),
     stand(1062, {
-      who: 'leo',
+      who: 'vilect',
       face: 'happy',
       top: ['knit', '#3f7f6f'],
       bottom: ['trousers', '#4a4560'],

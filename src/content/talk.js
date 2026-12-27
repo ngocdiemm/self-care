@@ -2,8 +2,8 @@
    A mood has one answer from each friend, then three things you can say back:
    [what you say, what they answer, guide to read next]. */
 const FRIENDS = {
-  mia: {
-    name: 'Mia',
+  natalie: {
+    name: 'Natalie',
     role: ['a friend who listens', 'người bạn luôn lắng nghe'],
     hello: [
       'Hey, come sit with me. How is your heart today?',
@@ -18,8 +18,8 @@ const FRIENDS = {
       'Mình mừng lắm. Hãy dịu dàng với bản thân như cách bạn vẫn dịu dàng với mình nhé.',
     ],
   },
-  leo: {
-    name: 'Leo',
+  vilect: {
+    name: 'Vilect',
     role: ['calm, one step at a time', 'điềm tĩnh, gỡ từng bước một'],
     hello: [
       'Hi. No rush. Tell me what is on your mind, and we will look at it together.',
@@ -31,8 +31,8 @@ const FRIENDS = {
     ],
     glad: ['Good. One small step is enough for today.', 'Tốt rồi. Hôm nay một bước nhỏ là đủ.'],
   },
-  suri: {
-    name: 'Suri',
+  sherry: {
+    name: 'Sherry',
     role: ['sunshine and honest words', 'vui vẻ và nói thật lòng'],
     hello: [
       'There you are! I saved you a seat. Good day, bad day, or a weird one?',
@@ -47,16 +47,16 @@ const FRIENDS = {
       'Đó, phải vậy chứ! Giờ thì uống miếng nước giùm mình nha.',
     ],
   },
-  mochi: {
-    name: 'Mochi',
+  meow: {
+    name: 'Meow',
     role: ['a cat, gives no advice', 'một chú mèo, không khuyên gì cả'],
     hello: [
-      'Meow. (Mochi moves over to make room for you.)',
-      'Meo. (Mochi nhích qua một bên chừa chỗ cho bạn.)',
+      'Purr. (Meow moves over to make room for you.)',
+      'Grừ. (Meow nhích qua một bên chừa chỗ cho bạn.)',
     ],
     stay: [
-      '(Mochi puts one warm paw on your hand and closes his eyes.)',
-      '(Mochi đặt một chân ấm lên tay bạn rồi nhắm mắt lại.)',
+      '(Meow puts one warm paw on your hand and closes his eyes.)',
+      '(Meow đặt một chân ấm lên tay bạn rồi nhắm mắt lại.)',
     ],
     glad: ['Prrr.', 'Grừ grừ.'],
   },
@@ -66,8 +66,8 @@ const PETS = [
   ['Prrr. (He leans into your hand.)', 'Grừ grừ. (Chú dụi đầu vào tay bạn.)'],
   ['Prrrrr. (He rolls over. This is a great honour.)', 'Grừừừ. (Chú lăn ra ngửa bụng. Vinh dự lắm đó.)'],
   [
-    'Meow. (He pretends that he does not like it. He likes it.)',
-    'Meo. (Chú giả vờ không thích. Thật ra thích lắm.)',
+    'Purr. (He pretends that he does not like it. He likes it.)',
+    'Grừ. (Chú giả vờ không thích. Thật ra thích lắm.)',
   ],
   [
     '(He falls asleep on your sleeve. You cannot move now. Those are the rules.)',
@@ -78,15 +78,15 @@ const PETS = [
 const MOODS = [
   {
     label: ['I feel sad', 'Mình buồn'],
-    mia: [
+    natalie: [
       'I am sorry it hurts. You can be sad here, you do not have to hide it. What does it feel like?',
       'Thương bạn. Ở đây bạn được buồn, không cần giấu đâu. Nỗi buồn đó giống như thế nào?',
     ],
-    leo: [
+    vilect: [
       'Thank you for telling me. Sadness is heavy, so let us put it down for a minute. Where does it come from?',
       'Cảm ơn bạn đã nói với mình. Nỗi buồn nặng lắm, mình đặt nó xuống một chút nhé. Nó đến từ đâu?',
     ],
-    suri: [
+    sherry: [
       'Oh no. Come here, big hug. I will not say “cheer up”. Tell me what happened?',
       'Trời ơi. Lại đây ôm cái nào. Mình sẽ không nói “vui lên đi” đâu. Có chuyện gì vậy?',
     ],
@@ -119,15 +119,15 @@ const MOODS = [
   },
   {
     label: ['I feel anxious', 'Mình lo lắng'],
-    mia: [
+    natalie: [
       'Your alarm is ringing loudly today. You are safe in this minute. What is it about?',
       'Hôm nay chuông báo động trong bạn kêu to quá. Ngay phút này bạn vẫn an toàn. Bạn đang lo chuyện gì?',
     ],
-    leo: [
+    vilect: [
       'Let us slow it down. First your shoulders, then the problem. What is the loudest thought?',
       'Mình cho nó chậm lại nhé. Thả lỏng vai trước, rồi mới tới chuyện kia. Suy nghĩ nào đang to nhất?',
     ],
-    suri: [
+    sherry: [
       'Ugh, the brain at full speed. I know that one. What is it shouting at you?',
       'Ôi, cái não chạy hết tốc lực. Mình biết cảm giác đó. Nó đang la gì với bạn vậy?',
     ],
@@ -168,15 +168,15 @@ const MOODS = [
   },
   {
     label: ['I am exhausted', 'Mình kiệt sức'],
-    mia: [
+    natalie: [
       'You have carried a lot. Being tired does not mean you are weak. What kind of tired is it?',
       'Bạn đã gánh nhiều quá rồi. Mệt không có nghĩa là yếu. Bạn đang mệt kiểu nào?',
     ],
-    leo: [
+    vilect: [
       'Then we do not add anything today, we only remove. What takes the most from you?',
       'Vậy hôm nay mình không thêm gì cả, chỉ bớt đi thôi. Điều gì đang lấy của bạn nhiều sức nhất?',
     ],
-    suri: [
+    sherry: [
       'Shoes off. Phone down. You are officially off duty. What wore you out?',
       'Cởi giày ra. Bỏ điện thoại xuống. Bạn chính thức hết ca. Cái gì làm bạn mệt vậy?',
     ],
@@ -209,15 +209,15 @@ const MOODS = [
   },
   {
     label: ['I feel lonely', 'Mình cô đơn'],
-    mia: [
+    natalie: [
       'I am happy you came. Many people feel this way and almost nobody says it. When is it strongest?',
       'Mình vui vì bạn ghé qua. Rất nhiều người thấy vậy mà hầu như chẳng ai nói ra. Lúc nào bạn thấy cô đơn nhất?',
     ],
-    leo: [
+    vilect: [
       'Loneliness is like hunger: it only says that you need something. What do you miss?',
       'Cô đơn giống như đói bụng: nó chỉ báo là bạn đang cần điều gì đó. Bạn đang thiếu điều gì?',
     ],
-    suri: [
+    sherry: [
       'Well, now you have me and a cat. That is a start. What is it like lately?',
       'Giờ bạn có mình với một con mèo rồi nè. Khởi đầu vậy cũng được. Dạo này sao rồi?',
     ],
@@ -250,15 +250,15 @@ const MOODS = [
   },
   {
     label: ['I am angry', 'Mình tức giận'],
-    mia: [
+    natalie: [
       'Good that you say it. Anger often stands guard in front of something soft. What happened?',
       'Nói ra được là tốt. Cơn giận thường đứng canh cho một chỗ mềm yếu nào đó. Có chuyện gì vậy?',
     ],
-    leo: [
+    vilect: [
       'Fair enough. Do not send any messages yet. Tell me first. What was it?',
       'Cũng phải thôi. Khoan hãy nhắn tin cho ai nhé. Kể mình trước đã. Chuyện gì thế?',
     ],
-    suri: [
+    sherry: [
       'Ooh, who do we not like today? Tell me everything.',
       'Ủa, hôm nay mình không ưa ai? Kể hết cho mình nghe.',
     ],
@@ -291,15 +291,15 @@ const MOODS = [
   },
   {
     label: ['My heart is broken', 'Mình đau lòng vì yêu'],
-    mia: [
+    natalie: [
       'Oh, love. That pain is real, even your body feels it. Where are you in it?',
       'Thương quá. Nỗi đau đó có thật, cả cơ thể cũng thấy đau. Giờ bạn đang ở đoạn nào rồi?',
     ],
-    leo: [
+    vilect: [
       'I am sorry. It takes as long as it takes. What is the hardest part right now?',
       'Mình rất tiếc. Cần bao lâu thì cứ bấy lâu. Lúc này điều gì khó nhất?',
     ],
-    suri: [
+    sherry: [
       'Their loss, and I mean it. But I know it hurts. What is going on?',
       'Người đó mất bạn mới là thiệt, mình nói thật. Nhưng mình biết là đau. Chuyện sao rồi?',
     ],
@@ -332,15 +332,15 @@ const MOODS = [
   },
   {
     label: ['I am not good enough', 'Mình thấy mình không đủ tốt'],
-    mia: [
+    natalie: [
       'Who told you that? I see somebody who keeps trying. When does that voice get loud?',
       'Ai nói với bạn vậy? Mình thấy một người vẫn luôn cố gắng. Khi nào giọng nói đó to nhất?',
     ],
-    leo: [
+    vilect: [
       'That is a feeling, not a measurement. Let us check it. What started it?',
       'Đó là cảm giác, không phải phép đo. Mình cùng kiểm tra lại nhé. Nó bắt đầu từ đâu?',
     ],
-    suri: [
+    sherry: [
       'Excuse me? I will argue with that voice personally. What did it say?',
       'Gì cơ? Để mình cãi tay đôi với cái giọng đó. Nó nói gì với bạn?',
     ],
@@ -373,15 +373,15 @@ const MOODS = [
   },
   {
     label: ['I am happy today', 'Hôm nay mình vui'],
-    mia: [
+    natalie: [
       'Oh, I love this! Stay in it for a moment. What made it good?',
       'Ôi thích quá! Ở lại trong niềm vui này thêm chút nhé. Điều gì làm hôm nay vui vậy?',
     ],
-    leo: [
+    vilect: [
       'That is good to hear. Let us remember how we got here. What happened?',
       'Nghe vui thật. Mình nhớ lại xem vì sao được vậy nhé. Có chuyện gì thế?',
     ],
-    suri: [
+    sherry: [
       'Yesss! Dance first, details after. Okay, now the details!',
       'Yeahhh! Nhảy trước, kể sau. Rồi, giờ kể đi!',
     ],
@@ -433,17 +433,17 @@ const TALK = {
     'Well done. Feel your shoulders. Are they a little lower now?',
     'Giỏi lắm. Để ý vai bạn xem. Đã thả xuống được chút nào chưa?',
   ],
-  pet: ['Pet Mochi', 'Vuốt ve Mochi'],
-  tell: ['Tell Mochi a secret', 'Kể Mochi nghe một bí mật'],
+  pet: ['Pet Meow', 'Vuốt ve Meow'],
+  tell: ['Tell Meow a secret', 'Kể Meow nghe một bí mật'],
   tellIntro: [
-    '(Mochi turns one ear towards you.) Write anything. It is not sent or saved, and it disappears when you give it to him.',
-    '(Mochi vểnh một tai về phía bạn.) Viết gì cũng được. Không gửi đi đâu, không lưu lại, và sẽ biến mất khi bạn đưa cho chú.',
+    '(Meow turns one ear towards you.) Write anything. It is not sent or saved, and it disappears when you give it to him.',
+    '(Meow vểnh một tai về phía bạn.) Viết gì cũng được. Không gửi đi đâu, không lưu lại, và sẽ biến mất khi bạn đưa cho chú.',
   ],
   tellLabel: ['Your secret', 'Bí mật của bạn'],
-  tellGive: ['Give it to Mochi', 'Đưa cho Mochi'],
+  tellGive: ['Give it to Meow', 'Đưa cho Meow'],
   told: [
-    '(Mochi sits on your secret. Nobody will ever get it from him.) Prrr.',
-    '(Mochi ngồi đè lên bí mật của bạn. Không ai lấy được từ chú đâu.) Grừ grừ.',
+    '(Meow sits on your secret. Nobody will ever get it from him.) Prrr.',
+    '(Meow ngồi đè lên bí mật của bạn. Không ai lấy được từ chú đâu.) Grừ grừ.',
   ],
   care: [
     'I am really glad you said it. This is too big to carry alone, and I am only a drawing in a small web city. Please call or message somebody you trust now. If you are in danger or might hurt yourself, call your local emergency number. You deserve real help.',

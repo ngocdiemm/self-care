@@ -1,6 +1,6 @@
 /* Talking with the people in the pictures: one line and a few answers at a time, in English or Vietnamese. */
 const LANGUAGE_KEY = 'bling-city-language';
-const talk = { who: 'mia', language: 0, step: null, pets: 0, timer: 0 };
+const talk = { who: 'natalie', language: 0, step: null, pets: 0, timer: 0 };
 
 const say = (pair) => pair[talk.language];
 
@@ -31,7 +31,7 @@ const steps = {
     face: 'happy',
     note: TALK.honest,
     answers:
-      talk.who === 'mochi'
+      talk.who === 'meow'
         ? [
             [TALK.pet, ['pet']],
             [TALK.tell, ['tell']],
@@ -120,14 +120,14 @@ const breatheTogether = () => {
   talk.timer = setTimeout(next, 1200);
 };
 
-const PORTRAIT_COLOURS = { mia: '#ffc3da', leo: '#bfe3c8', suri: '#c9e6ff', mochi: '#c9b3f2' };
+const PORTRAIT_COLOURS = { natalie: '#ffc3da', vilect: '#bfe3c8', sherry: '#c9e6ff', meow: '#c9b3f2' };
 const portraitHtml = (who, face = 'happy') => {
   const isHappy = face === 'happy';
   const heads = {
-    mia: () => looseHair + girlHead(isHappy ? happyFace : softFace, hairClips),
-    leo: () => boyFace(isHappy ? grin : softSmile),
-    suri: () => friendHair + friendFace(isHappy ? happyFace : softFace),
-    mochi: () => at(-32, 36, cat, 1.45),
+    natalie: () => looseHair + girlHead(isHappy ? happyFace : softFace, hairClips),
+    vilect: () => boyFace(isHappy ? grin : softSmile),
+    sherry: () => friendHair + friendFace(isHappy ? happyFace : softFace),
+    meow: () => at(-32, 36, cat, 1.45),
   };
   return `<svg viewBox="-48 -56 96 96" aria-hidden="true"><circle cy="-8" r="48" fill="${PORTRAIT_COLOURS[who]}"/>${heads[who]()}</svg>`;
 };
