@@ -125,6 +125,40 @@ defineGuides('mental', 'How to be', [
     tonight: 'Prepare one thing for tomorrow: clothes, bag or breakfast.',
   },
   {
+    id: 'be-focused',
+    title: 'How to focus deeply at work',
+    why: 'Losing focus does not mean you are lazy. Attention wanders by nature. Focus is mostly a good setup, plus the skill of coming back.',
+    tips: [
+      [
+        'Name one task',
+        'Write one clear line before you start, like “Write the first page of the report”. A vague task gives your mind a reason to run away.',
+      ],
+      [
+        'Put your phone in another room',
+        'Silent on the desk is still too close. Close extra tabs, turn off alerts, and check messages only at times you choose.',
+      ],
+      [
+        'Work in short rounds',
+        'Set a timer for 25 minutes, then rest for 5. Too hard? Begin with 10 and add a little each week.',
+      ],
+      [
+        'Park the other thoughts',
+        'Keep paper beside you. When “I must buy milk” appears, write it down and return. Paper remembers, so you can let go.',
+      ],
+      [
+        'Come back without anger',
+        'You drifted? Notice it, breathe out, read your one line again and do the next small step. Every return is the training.',
+      ],
+      [
+        'Use your best hour',
+        'Notice when your head is clearest and keep that hour for the hardest work. Sleep, water and a short walk help more than a third coffee.',
+      ],
+    ],
+    say: 'One thing at a time. I can always come back.',
+    tonight: 'Write tomorrow’s one task on paper and choose a place for your phone that is not your desk.',
+    care: 'If poor focus has followed you for years, or hurts your work and daily life, talk to a doctor. ADHD, anxiety, low mood and poor sleep can all cause it, and there is help.',
+  },
+  {
     id: 'be-present',
     title: 'How to be present',
     why: 'Your mind likes to live in yesterday and tomorrow. Your life is happening in the room you are in now.',

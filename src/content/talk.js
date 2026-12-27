@@ -156,6 +156,14 @@ const MOODS = [
         ],
         'be-disciplined',
       ],
+      [
+        ['I lose focus all the time', 'Mình hay bị mất tập trung'],
+        [
+          'That is not a character flaw. Put the phone in another room, write down one task and try ten minutes. If your mind runs off, just bring it back. Coming back is the whole skill.',
+          'Đó không phải là tật xấu của bạn. Để điện thoại sang phòng khác, viết ra đúng một việc rồi thử mười phút. Đầu óc có chạy đi thì cứ dắt nó về. Biết quay lại chính là kỹ năng.',
+        ],
+        'be-focused',
+      ],
     ],
   },
   {

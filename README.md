@@ -35,6 +35,8 @@ src/app         trang chủ, trang bài đọc, khung trò chuyện, điều hư
 
 Mỗi mục trong tab mở một khung cảnh riêng: góc học bài, hòa nhạc bên biển, căn bếp, công viên mùa đông... Bảng `PLACE_OF_TAB` trong `src/art/places.js` quyết định tab nào ở đâu, màu trời nằm ở `styles/theme.css`.
 
+Mỗi bài viết có một hình riêng trong `src/art/stories-*.js`, gọi bằng `story(id, bầu trời, phông nền, nhân vật và đồ vật)`. Nhân vật dựng từ `src/art/cast.js` (đứng, ngồi, nằm, sau bàn), đồ vật và căn phòng từ `src/art/props.js`. Thêm bài mới thì thêm một `story` cùng `id`.
+
 ### Thêm hoặc sửa bài
 
 - Thêm một mục vào `defineGuides(...)` trong `src/content`. Các trường được mô tả ở `src/core/registry.js`.

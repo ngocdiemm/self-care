@@ -54,6 +54,13 @@
 .next { margin-left: auto; }
 .next small { opacity: .8; }
 
+/* A guide with six tips spreads over three columns, so there is less to scroll. */
+@media (min-width: 1021px) {
+  .columns:has(li:nth-child(5)) { grid-template-columns: 1fr; }
+  .columns:has(li:nth-child(5)) .tips { grid-template-columns: repeat(3, 1fr); }
+  .columns:has(li:nth-child(5)) aside { grid-template-columns: 1fr 1fr; }
+}
+
 @media (max-width: 1020px) {
   .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .columns { grid-template-columns: 1fr; }

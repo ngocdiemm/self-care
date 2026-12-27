@@ -81,7 +81,11 @@
 
 /* People */
 .actor { position: absolute; pointer-events: none; animation: arrive .7s ease-out; }
-.actor svg { display: block; width: 100%; overflow: visible; }
+.actor > svg { display: block; width: 100%; overflow: visible; }
+/* The picture of a guide fills the whole street, so speech bubbles can sit above every head. */
+.actor.story { inset: 0; }
+.actor.story > svg { height: 100%; }
+.word { font-family: inherit; font-weight: 700; text-anchor: middle; }
 @keyframes arrive { from { opacity: 0; transform: translateY(8%); } }
 .breathe { animation: breathe 4s ease-in-out infinite; }
 @keyframes breathe { 50% { transform: translateY(-2.5px); } }
