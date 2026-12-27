@@ -22,12 +22,21 @@ const studyGirl = `${at(40, -16, atTable({ hair: looseHair, head: `<g transform=
   <ellipse cx="240" cy="-33" rx="22" ry="4" fill="#7a4a3e" opacity=".45"/><path fill="none" stroke="#fff6ee" stroke-width="5" d="M255 -60Q270 -60 267 -48 264 -40 253 -41"/><path fill="#fff6ee" d="M222 -68H257V-40Q257 -32 249 -32H230Q222 -32 222 -40Z"/><ellipse cx="239.500" cy="-68" rx="17.500" ry="4.500" fill="#fff6ee"/><ellipse cx="239.500" cy="-68" rx="14.500" ry="3" fill="#6b3a2a"/><text class="spine mug" x="239.500" y="-51">STUDY</text><text class="spine mug" x="239.500" y="-42">HARD</text>
   <path class="steam rising" d="M232 -76q-6 -9 0 -18t0 -18M241 -78q-6 -9 0 -18t0 -18M250 -76q-6 -9 0 -18t0 -18"/>`;
 
+/** A quiet corner under the lamp: a big cushion with an open book, a pile of books and a candle. */
+const readingCorner = at(
+  150,
+  286,
+  `<path fill="#6f5fc0" d="M-46 -4Q-56 -34 -26 -42 4 -50 34 -42 62 -34 52 -4 4 8 -46 -4Z"/><path fill="#8b7bd8" d="M-38 -26Q-30 -40 4 -42 38 -40 44 -26 4 -16 -38 -26Z"/><circle cx="4" cy="-31" r="3" fill="#ffd9a0"/>
+  <g transform="rotate(-5)"><path fill="#c9407f" d="M-22 -40L6 -36 32 -40V-32L6 -28 -22 -32Z"/><path fill="#fff6ee" d="M-19 -43Q-6 -46 6 -39 18 -46 29 -43V-35Q18 -38 6 -31 -6 -38 -19 -35Z"/><path stroke="#d9c6b8" stroke-width="1.500" d="M6 -39V-31"/></g>
+  <rect x="66" y="-8" width="40" height="9" rx="2" fill="#5fae9a"/><rect x="69" y="-17" width="36" height="9" rx="2" fill="#d9805f"/><rect x="67" y="-26" width="34" height="9" rx="2" fill="#f3d27a"/><rect x="78" y="-42" width="13" height="16" rx="2" fill="#fff6ee"/><path fill="#ffb84d" d="M84.500 -56Q91 -47 84.500 -43 78 -47 84.500 -56Z"/><circle cx="84.500" cy="-49" r="16" fill="#ffd9a0" opacity=".25"/>`,
+);
+
 const roomHtml = () =>
   `${at(530, 0, bayWindow())}${at(-160, 0, bayWindow())}${at(1330, 0, bayWindow())}${floorBoards('#573543', { top: 254, x: 800 })}
   <path fill="#ffc98a" opacity=".13" d="M560 254H1120L1210 346H470Z"/><path fill="#8a5a78" d="M508 0H556Q560 130 540 258H504ZM1130 0H1176L1184 258H1146Q1124 130 1130 0Z"/>
   ${at(300, 262, bookcase, 0.94)}${at(-400, 262, bookcase, 0.94)}
   <g class="fairy">${lightString(546, 12, 840, 12, 20)}${lightString(840, 12, 1140, 12, 20)}${lightString(290, 12, 546, 12, 26)}${lightString(552, 14, 540, 246, 0)}${lightString(1134, 14, 1146, 246, 0)}${lightString(540, 250, 1146, 250, 8)}</g>
-  ${rugAt(150, 288, 130, '#6f86c9')}${sit(150, { who: 'sherry', face: 'calm', top: ['hoodie', '#8fe0c8'], bottom: '#6f5fc0', arms: holding(openBook), tilt: 6 }, 0.66, 284).html}${at(52, 280, `<path fill="none" stroke="#c98d5e" stroke-width="6" d="M0 0V-170M-20 0H20"/><path fill="#ffd9a0" d="M-34 -170L-20 -214H20L34 -170Z"/><circle cy="-176" r="80" fill="#ffd9a0" opacity=".14"/>`, 0.8)}
+  ${rugAt(150, 288, 130, '#6f86c9')}${readingCorner}${at(52, 280, `<path fill="none" stroke="#c98d5e" stroke-width="6" d="M0 0V-170M-20 0H20"/><path fill="#ffd9a0" d="M-34 -170L-20 -214H20L34 -170Z"/><circle cy="-176" r="80" fill="#ffd9a0" opacity=".14"/>`, 0.8)}
   ${rugAt(800, 318, 340, '#a56c72')}${at(1010, 284, armchair, 0.86)}${at(534, 276, pottedPlant, 0.9)}${at(1190, 280, pottedPlant, 0.95)}
 
   ${at(1320, 380, pottedPlant, 2.3)}`;
