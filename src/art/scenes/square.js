@@ -22,8 +22,10 @@ const squareCast = () => [
   stand(740, {
     who: 'sherry',
     face: 'happy',
-    top: ['knit', '#ff9fc6'],
-    bottom: ['jeans', '#6f8fe0'],
+    top: ['qipao', '#f0568f'],
+    bottom: ['qipao', '#f0568f'],
+    shoes: '#ffd166',
+    isShort: true,
     l: ['up'],
     r: ['down'],
   }),

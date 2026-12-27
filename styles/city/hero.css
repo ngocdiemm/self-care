@@ -13,8 +13,7 @@
 .today:hover { transform: translateY(-3px); }
 .today small { display: block; color: var(--ink-soft); }
 .today q { font-size: 20px; font-weight: 700; }
-.count-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
-.count { width: max-content; padding: 2px 14px; border-radius: 99px; background: rgb(29 21 82 / .75); font-size: 16px; }
+.count { margin-top: 12px; width: max-content; padding: 2px 14px; border-radius: 99px; background: rgb(29 21 82 / .75); font-size: 16px; }
 
 
 .moon { fill: #fff3da; }

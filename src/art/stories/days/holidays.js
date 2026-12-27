@@ -4,10 +4,10 @@ story(
   'square',
   () => indoors({ floor: '#b05a5a', rug: '#ffd9a0' }),
   () => [
-    many([570, 640, 1056, 1116], (x, i) => at(x, 62, lantern(i % 2 ? '#ffb84d' : '#e8485f'), 0.8)),
-    at(600, BASE, blossomTree('#ffd166'), 1.05),
-    at(1086, BASE, blossomTree('#ff8fbd'), 0.95),
-    stand(720, {
+    many([530, 730, 1040, 1110], (x, i) => at(x, 62, lantern(i % 2 ? '#ffb84d' : '#e8485f'), 0.8)),
+    at(590, BASE, blossomTree('#ffd166'), 1),
+    at(1120, BASE, blossomTree('#ff8fbd'), 0.95),
+    stand(680, {
       face: 'happy',
       hair: 'bun',
       top: ['knit', '#e8384f'],
@@ -16,14 +16,24 @@ story(
       l: ['heart'],
       r: ['give', envelope],
     }),
-    child(818, {
+    stand(794, {
+      who: 'sherry',
+      face: 'happy',
+      top: ['qipao', '#f0568f'],
+      bottom: ['qipao', '#f0568f'],
+      shoes: '#ffd166',
+      isShort: true,
+      l: ['heart'],
+      r: ['give', envelope],
+    }),
+    child(878, {
       top: ['knit', '#ffd166'],
       bottom: ['aodai', '#ffd166'],
       isShort: false,
       l: ['up'],
       r: ['up'],
     }),
-    stand(1000, {
+    stand(964, {
       ...grandma,
       face: 'happy',
       top: ['knit', '#8f6fd0'],
@@ -31,10 +41,12 @@ story(
       l: ['heart'],
       r: ['down'],
     }),
-    at(864, BASE, table(76, '#c9603f', 64)),
-    at(888, BASE - 64, stickyCake),
-    at(922, BASE - 64, stickyCake, 0.8),
-    says(866, 52, 'Chúc mừng|năm mới!', 768, 96, 18),
+    at(1012, BASE, table(76, '#c9603f', 64)),
+    at(1036, BASE - 64, stickyCake),
+    at(1070, BASE - 64, stickyCake, 0.8),
+    /* Natalie wishes in Vietnamese and Sherry in Chinese, whatever language is open */
+    says(592, 72, 'Chúc mừng|năm mới!', 654, 104, 17),
+    says(872, 62, '新年|快乐！', 822, 102, 17),
   ],
 );
 

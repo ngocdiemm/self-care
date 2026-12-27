@@ -5,7 +5,6 @@ const SCENE_WORDS = {
   'All good!': ['Ổn cả!', '都很好！'],
   'Blah|blah!': ['Bla|bla!', '叽里|呱啦！'],
   'Bye, day!': ['Tạm biệt ngày!', '今天再见！'],
-  'Chúc mừng|năm mới!': ['Chúc mừng|năm mới!', '新年|快乐！'],
   'Every line|is a laugh.': ['Mỗi nếp nhăn|là một nụ cười.', '每条皱纹|都是一次欢笑。'],
   'Hands off,|be patient!': ['Đừng nặn,|kiên nhẫn nhé!', '别动手，|耐心点！'],
   'Happy birthday!': ['Chúc mừng sinh nhật!', '生日快乐！'],

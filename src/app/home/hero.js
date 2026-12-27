@@ -1,4 +1,4 @@
-/* The top of the city page: the skyline, today's note and the button to talk. */
+/* The top of the city page: the skyline and today's note. */
 
 /** One guide a day, the same all day long. */
 const guideOfTheDay = () => {
@@ -14,6 +14,6 @@ const heroHtml = (place) => {
     <h1 class="logo">Bling City${sparkle()}${sparkle()}</h1>
     <p class="lead">${say(UI.lead)}</p>
     <a class="today" href="#${today.id}"><small>${say(UI.today)}</small><q>${textOf(today).say}</q></a>
-    <div class="count-row"><p class="count">${fill(lit ? UI.glowing : UI.waiting, { lit, all: GUIDES.length })}</p><button class="talk-link" data-talk="natalie">${say(TALK.invite)} Natalie</button></div>
+    <p class="count">${fill(lit ? UI.glowing : UI.waiting, { lit, all: GUIDES.length })}</p>
   </div></header>`;
 };

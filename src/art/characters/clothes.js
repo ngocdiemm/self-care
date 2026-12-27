@@ -25,6 +25,9 @@ const TOPS = {
   tee: (colour, skin) => at(50, -168, neckline(skin)),
   knit: (colour) =>
     `<path fill="${darker(colour)}" d="M40 -173Q50 -168 60 -173L62 -162Q50 -156 38 -162Z"/><path stroke="${darker(colour)}" stroke-width="4" d="M36 -114H64"/>`,
+  /* a stand-up collar, a slanted opening with gold piping and knotted buttons */
+  qipao: (colour) =>
+    `<path fill="${colour}" d="M41 -176Q50 -171 59 -176L62 -163Q50 -156 38 -163Z"/><path fill="none" stroke="#ffd166" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" d="M41 -176Q50 -171 59 -176M50 -173V-161Q53 -151 68 -147"/><g fill="#ffd166"><circle cx="50" cy="-161" r="2.600"/><circle cx="58" cy="-150.500" r="2.600"/><circle cx="66" cy="-147" r="2.600"/></g>`,
   hoodie: (colour) => at(50, -168, hood(colour, darker(colour)), 0.85),
   shirt: (colour) =>
     `<path fill="#fff" stroke="${darker(colour)}" stroke-width="1" d="M42 -171L50 -156 38 -152 33 -166ZM58 -171L50 -156 62 -152 67 -166Z"/><path stroke="${darker(colour)}" stroke-width="1.600" d="M50 -156V-113"/>`,
@@ -55,6 +58,19 @@ const BOTTOMS = {
     `${bareLegs(skin, shoes)}<path fill="${colour}" d="M35 -124H65Q78 -92 86 -34 50 -24 14 -34 22 -92 35 -124Z"/><path fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" opacity=".5" d="M40 -108Q30 -72 28 -42M58 -104Q64 -72 66 -46"/>`,
   aodai: (colour, skin, shoes) =>
     `${legs('#fff', true, shoes)}<path fill="${colour}" d="M34 -122H66Q71 -70 78 -20 50 -12 22 -20 29 -70 34 -122Z"/><g fill="#ffd166"><circle cx="42" cy="-44" r="4"/><circle cx="54" cy="-34" r="5"/><circle cx="62" cy="-50" r="3.500"/><circle cx="50" cy="-58" r="3"/></g>`,
+  /* a slim dress below the knee, with a small slit, gold edges and plum blossoms */
+  qipao: (colour, skin, shoes) =>
+    `${bareLegs(skin, shoes)}<path fill="${colour}" d="M36 -124H64Q75 -104 74 -84L70 -36Q50 -30 30 -36L26 -84Q25 -104 36 -124Z"/><path fill="none" stroke="#ffd166" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" d="M72 -66L70 -36Q50 -30 30 -36"/><path fill="none" stroke="#8a5a3f" stroke-width="1.800" stroke-linecap="round" d="M33 -44Q44 -62 40 -80 42 -92 52 -98M41 -72Q50 -74 55 -82"/>${[
+      [40, -80],
+      [53, -99],
+      [56, -83],
+      [37, -56],
+    ]
+      .map(
+        ([x, y]) =>
+          `<g fill="#fff">${[0, 72, 144, 216, 288].map((turn) => `<circle cx="${x}" cy="${y - 3}" r="2.400" transform="rotate(${turn} ${x} ${y})"/>`).join('')}</g><circle cx="${x}" cy="${y}" r="1.600" fill="#ffd166"/>`,
+      )
+      .join('')}`,
   shorts: (colour, skin, shoes) =>
     `${bareLegs(skin, shoes)}<path fill="${colour}" d="M34 -120H66L75 -78H53L50 -92 47 -78H25Z"/>`,
 };
