@@ -52,8 +52,6 @@ const exerciseStory = (
     ],
   );
 
-const WEIGHTS = `<g transform="scale(.62)">${dumbbell}</g>`;
-
 story(
   'fb-routine',
   'gym',
@@ -90,3 +88,42 @@ exerciseStory('fb-dead-bug', 'deadbug', { top: 120, mat: 330, x: 735, floor: '#a
 exerciseStory('fb-plank', 'plank', { look: SHERRY_SPORT, top: 130, mat: 360, x: 735, floor: '#c98a6e' });
 exerciseStory('fb-jumping-jack', 'jack', { mat: 170, floor: '#e0a0a8' });
 exerciseStory('fb-cool-down', 'child', { top: 150, mat: 330, x: 750, place: 'studio', floor: '#8fb0a0' });
+exerciseStory('fb-wall-sit', 'wallsit', {
+  look: { ...NATALIE_SPORT, hair: 'bun' },
+  mat: 150,
+  x: 790,
+  floor: '#a9b6d8',
+});
+exerciseStory('fb-calf-raise', 'calf', { look: SHERRY_SPORT, top: 242, mat: 170, floor: '#d8b08a' });
+exerciseStory('fb-donkey-kick', 'donkey', {
+  look: CHERYL_SPORT,
+  top: 160,
+  mat: 330,
+  x: 750,
+  floor: '#c79ab8',
+});
+exerciseStory('fb-curl', 'curl', {
+  look: { ...CHERYL_SPORT, thing: WEIGHTS },
+  mat: 170,
+  floor: '#9cc0b0',
+});
+exerciseStory('fb-press', 'press', {
+  look: { ...NATALIE_SPORT, thing: WEIGHTS },
+  top: 250,
+  scale: 0.98,
+  mat: 170,
+  floor: '#c9a0c8',
+});
+exerciseStory('fb-kickback', 'kickback', {
+  look: { ...SHERRY_SPORT, thing: WEIGHTS },
+  top: 216,
+  floor: '#d99a90',
+});
+exerciseStory('fb-crunch', 'crunch', { look: SHERRY_SPORT, top: 140, mat: 330, x: 745, floor: '#8fa8c8' });
+exerciseStory('fb-leg-raise', 'legraise', {
+  look: CHERYL_SPORT,
+  top: 120,
+  mat: 350,
+  x: 740,
+  floor: '#c9a27a',
+});

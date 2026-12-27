@@ -2,18 +2,21 @@
 const HEART =
   '<svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C5 15.5 3 12 3 8.8A4.8 4.8 0 0 1 12 6.5 4.8 4.8 0 0 1 21 8.8C21 12 19 15.5 12 20.5Z"/></svg>';
 
-const cardHtml = (guide, i) =>
-  `<li><a class="card g${i % 5}${isLit(guide) ? ' lit' : ''}" href="#${guide.id}"><b>${textOf(guide).title}</b>
+const cardHtml = (guide, i, isNumbered) =>
+  `<li><a class="card g${i % 5}${isLit(guide) ? ' lit' : ''}" href="#${guide.id}"><b>${isNumbered ? `<i class="number">${i + 1}</i>` : ''}${textOf(guide).title}</b>
     <span class="marks">${isSaved(guide) ? HEART : ''}<span class="pane" role="img" aria-label="${say(isLit(guide) ? UI.windowLit : UI.windowDark)}"></span></span></a></li>`;
 
-const cardsHtml = (guides) => `<ul class="cards">${guides.map(cardHtml).join('')}</ul>`;
+const cardsHtml = (guides, isNumbered = false) =>
+  `<ul class="cards">${guides.map((guide, i) => cardHtml(guide, i, isNumbered)).join('')}</ul>`;
 
 const headHtml = (title, blurb, tabs = '') =>
   `<div class="panel-head"><div><h2>${say(title)}</h2><p>${say(blurb)}</p></div>${tabs}</div>`;
 
 const districtHtml = (district) => {
-  const open = district.groups[home.groups[district.id] || 0];
-  return headHtml(district.title, district.blurb, groupTabsHtml(district, open)) + cardsHtml(open.guides);
+  const group = openGroup(district);
+  const part = openPart(group);
+  const head = headHtml(district.title, district.blurb, groupTabsHtml(district, group));
+  return head + (part ? partTabsHtml(group, part) + cardsHtml(part.guides, true) : cardsHtml(group.guides));
 };
 
 const savedHtml = () => {

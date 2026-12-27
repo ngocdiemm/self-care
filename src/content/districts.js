@@ -56,7 +56,68 @@ defineDistrict({
   ],
   groups: [
     { id: 'move', title: ['Move', 'Vận động', '动起来'] },
-    { id: 'full-body', title: ['Full body', 'Toàn thân', '全身训练'], isExercise: true },
+    {
+      id: 'full-body',
+      title: ['Full body', 'Toàn thân', '全身训练'],
+      isExercise: true,
+      /* one session, in this order */
+      parts: [
+        {
+          id: 'warm-up',
+          title: ['Warm up', 'Khởi động', '热身'],
+          hint: [
+            'Three to five minutes, until you feel warm.',
+            'Ba đến năm phút, tới khi thấy ấm người.',
+            '三到五分钟，直到身体发热。',
+          ],
+        },
+        {
+          id: 'legs',
+          title: ['Thighs, legs', 'Đùi, chân', '大腿、小腿'],
+          hint: [
+            'The biggest muscles go first. Choose one or two, 8 to 10 times each.',
+            'Nhóm cơ lớn nhất tập trước. Chọn một hoặc hai bài, mỗi bài 8 đến 10 lần.',
+            '先练最大的肌肉。选一到两个动作，每个 8 到 10 次。',
+          ],
+        },
+        {
+          id: 'glutes',
+          title: ['Glutes', 'Mông', '臀部'],
+          hint: [
+            'Slow and controlled. Choose one or two, 10 times each.',
+            'Tập chậm và có kiểm soát. Chọn một hoặc hai bài, mỗi bài 10 lần.',
+            '慢而有控制。选一到两个动作，每个 10 次。',
+          ],
+        },
+        {
+          id: 'arms',
+          title: ['Arms, back', 'Tay, lưng', '手臂、背部'],
+          hint: [
+            'One push and one pull, 8 to 10 times each. Water bottles are fine.',
+            'Một bài đẩy và một bài kéo, mỗi bài 8 đến 10 lần. Dùng chai nước cũng được.',
+            '一个推，一个拉，每个 8 到 10 次。用水瓶也可以。',
+          ],
+        },
+        {
+          id: 'belly',
+          title: ['Belly', 'Bụng', '腹部'],
+          hint: [
+            'Near the end, so your middle is fresh for the big moves. Choose one or two.',
+            'Để gần cuối, vì phần giữa người cần khỏe cho các bài lớn. Chọn một hoặc hai bài.',
+            '放在后面，让核心有力气完成前面的大动作。选一到两个。',
+          ],
+        },
+        {
+          id: 'cool-down',
+          title: ['Cool down', 'Thả lỏng', '放松'],
+          hint: [
+            'Two quiet minutes, and you are done.',
+            'Hai phút yên tĩnh là xong buổi tập.',
+            '安静的两分钟，训练就完成了。',
+          ],
+        },
+      ],
+    },
     { id: 'rest', title: ['Eat, sleep, rest', 'Ăn, ngủ, nghỉ', '吃、睡、休息'] },
   ],
 });

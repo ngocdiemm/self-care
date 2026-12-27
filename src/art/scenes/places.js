@@ -30,9 +30,10 @@ const PLACE_OF_TAB = {
 
 const placeOf = (tab, group = 0) => PLACE_OF_TAB[tab][group];
 
-const placeHtml = (place) => {
+/** part: the open step of a group with parts, the gym shows the exercises of that step. */
+const placeHtml = (place, part) => {
   const { scene, actor, cast } = PLACES[place];
-  if (cast) return pictureHtml(scene, cast);
+  if (cast) return pictureHtml(scene, () => cast(part));
   const [name, x, y, scale] = actor;
   return `<div class="street"><svg aria-hidden="true" viewBox="0 0 1200 ${PLACE_HEIGHT}">${scene()}</svg>${actorHtml(name, x, y, scale, PLACE_HEIGHT)}</div>`;
 };

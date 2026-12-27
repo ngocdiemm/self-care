@@ -20,6 +20,7 @@ const openRoute = () => {
   if (guide) {
     home.tab = guide.district.id;
     home.groups[home.tab] = guide.group.index;
+    if (guide.part) home.parts[guide.group.id] = guide.part.index;
   } else if (tab) home.tab = tab;
   renderPage();
   if (tab) $('.districts').scrollIntoView();
@@ -30,6 +31,8 @@ const openRoute = () => {
 const selectTab = ({ group, tab }) => {
   const top = scrollY;
   if (group === 'group') home.groups[home.tab] = Number(tab);
+  else if (group === 'part')
+    home.parts[openGroup(DISTRICTS.find(({ id }) => id === home.tab)).id] = Number(tab);
   else {
     home.tab = tab;
     history.replaceState(null, '', `#${tab}`);

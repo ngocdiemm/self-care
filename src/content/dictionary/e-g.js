@@ -200,6 +200,7 @@ defineWords([
   ['glass', 'cốc; ly; thủy tinh', '玻璃杯 (bōlibēi); 玻璃'],
   ['glow', 'rạng rỡ; tỏa sáng', '光泽 (guāngzé); 发光; 容光焕发'],
   ['glute bridge', 'nâng hông', '臀桥 (túnqiáo)'],
+  ['glutes', 'mông', '臀部 (túnbù)'],
   ['glycerin', 'glycerin', '甘油 (gānyóu)'],
   ['go', 'đi', '去 (qù); 走'],
   ['go back', 'quay lại; trở lại', '回去 (huíqù); 返回'],

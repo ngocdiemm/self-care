@@ -13,7 +13,13 @@ const textIndex = () => {
   };
   collect([UI, TALK, FRIENDS, PETS, MOODS]);
   for (const { title, sign, blurb, action, groups } of DISTRICTS)
-    collect([title, sign, blurb, action, groups.map((group) => group.title)]);
+    collect([
+      title,
+      sign,
+      blurb,
+      action,
+      groups.map(({ title, parts = [] }) => [title, ...parts.map((part) => [part.title, part.hint])]),
+    ]);
   for (const { texts } of GUIDES) {
     const versions = LANGUAGES.map(({ id }) => texts[id]);
     for (const field of ['title', 'why', 'say', 'tonight', 'care'])

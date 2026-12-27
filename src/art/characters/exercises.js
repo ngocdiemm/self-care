@@ -271,6 +271,195 @@ const EXERCISES = {
       { to: 0, seconds: 0.6, cue: 'jump in' },
     ],
   },
+  wallsit: {
+    /* the wall behind the back */
+    prop: '<path fill="#fff4e6" d="M-92 2V-226H-63V2Z"/><path fill="#e3cdbb" d="M-63 2V-226H-57V2Z"/>',
+    pose: (u) => {
+      const hip = [-44, mix(-97, -62, u)];
+      const chest = [-44, hip[1] - LIMBS.torso];
+      return {
+        hip,
+        chest,
+        feet: [
+          [10, -8],
+          [2, -8],
+        ],
+        hands: both(mixPoint([-24, -100], [-4, -78], u)),
+        head: [-41, chest[1] - 35],
+        turn: 2,
+      };
+    },
+    steps: [
+      { to: 1, seconds: 1.8, cue: 'slide down the wall' },
+      { to: 1, seconds: 4, cue: 'hold, breathe' },
+      { to: 0, seconds: 1.8, cue: 'push up slowly' },
+    ],
+  },
+  calf: {
+    /* a chair to hold */
+    prop: '<path fill="none" stroke="#b07a4e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M40 0V-126M40 -58H84V0"/>',
+    pose: (u) => {
+      const lift = 12 * u;
+      const hip = [0, -113.5 - lift];
+      const chest = leaning(hip, 2);
+      const foot = (x) => [x + 6 * u, -8 - lift];
+      return {
+        hip,
+        chest,
+        feet: [foot(2), foot(-6)],
+        toes: both(50 * u),
+        hands: both([37, -131]),
+        head: headOver(chest, 2),
+        turn: 2,
+      };
+    },
+    steps: [
+      { to: 1, seconds: 1.2, cue: 'heels up' },
+      { to: 1, seconds: 1, cue: 'hold' },
+      { to: 0, seconds: 2, cue: 'lower slowly' },
+    ],
+  },
+  donkey: {
+    pose: (u) => {
+      const t = Math.abs(u);
+      const hip = [-30, -63];
+      const footIn = [-82, -9];
+      const knee = polar(hip, LIMBS.thigh, mix(266, 176, t));
+      const footOut = polar(knee, LIMBS.shin, mix(180, 96, t));
+      return {
+        hip,
+        chest: [28, -65],
+        feet: u >= 0 ? [t ? footOut : footIn, footIn] : [footIn, footOut],
+        hands: both([32, -7]),
+        toes: [180, 180],
+        head: [62, -70],
+        turn: 50,
+      };
+    },
+    steps: [
+      { to: 1, seconds: 1.4, cue: 'push your foot up' },
+      { to: 1, seconds: 0.8, cue: 'squeeze and hold' },
+      { to: 0, seconds: 1.6, cue: 'come back slowly' },
+      { to: -1, seconds: 1.4, cue: 'other leg' },
+      { to: -1, seconds: 0.8, cue: 'squeeze and hold' },
+      { to: 0, seconds: 1.6, cue: 'come back slowly' },
+    ],
+  },
+  curl: {
+    pose: (u) => {
+      const hip = [0, -113.5];
+      const chest = leaning(hip, 3);
+      const elbow = [chest[0] + 1, chest[1] + LIMBS.upperArm];
+      return {
+        hip,
+        chest,
+        feet: [
+          [6, -8],
+          [-6, -8],
+        ],
+        hands: both(polar(elbow, LIMBS.forearm, mix(-78, 62, u))),
+        head: headOver(chest, 3),
+        turn: 2,
+      };
+    },
+    steps: [
+      { to: 1, seconds: 1.4, cue: 'curl up, breathe out' },
+      { to: 1, seconds: 0.6, cue: 'elbows stay still' },
+      { to: 0, seconds: 2.2, cue: 'lower slowly' },
+    ],
+  },
+  press: {
+    pose: (u) => {
+      const hip = [0, -113.5];
+      const chest = [0, hip[1] - LIMBS.torso + 2];
+      const hand = (way) => mixPoint([way * 46, chest[1] - 18], [way * 41, chest[1] - 56], u);
+      return {
+        hip,
+        chest,
+        feet: [
+          [-14, -8],
+          [14, -8],
+        ],
+        hands: [hand(-1), hand(1)],
+        elbows: 1,
+        head: [0, chest[1] - 35],
+        gap: 17,
+      };
+    },
+    steps: [
+      { to: 1, seconds: 1.4, cue: 'press up, breathe out' },
+      { to: 1, seconds: 0.5, cue: 'arms long' },
+      { to: 0, seconds: 2.2, cue: 'lower slowly' },
+    ],
+  },
+  kickback: {
+    pose: (u) => {
+      const hip = [-26, -104];
+      const chest = leaning(hip, 60);
+      const elbow = polar(chest, LIMBS.upperArm, 206);
+      return {
+        hip,
+        chest,
+        feet: [
+          [6, -8],
+          [-6, -8],
+        ],
+        hands: both(polar(elbow, LIMBS.forearm, mix(-80, -156, u))),
+        head: headOver(chest, 54),
+        turn: 42,
+      };
+    },
+    steps: [
+      { to: 1, seconds: 1.4, cue: 'push your hands back' },
+      { to: 1, seconds: 0.8, cue: 'elbows stay still' },
+      { to: 0, seconds: 1.8, cue: 'come back slowly' },
+    ],
+  },
+  crunch: {
+    pose: (u) => {
+      const hip = [6, -17];
+      const chest = polar(hip, LIMBS.torso, 180 - 30 * u);
+      const [x, y] = polar(chest, 36, 167 - 26 * u);
+      return {
+        hip,
+        chest,
+        feet: [
+          [50, -8],
+          [44, -8],
+        ],
+        hands: both([chest[0] + 62, chest[1] - mix(4, 12, u)]),
+        elbows: 1,
+        head: [x, y],
+        turn: mix(-82, -48, u),
+      };
+    },
+    steps: [
+      { to: 1, seconds: 1.5, cue: 'shoulders up, breathe out' },
+      { to: 1, seconds: 0.8, cue: 'hold' },
+      { to: 0, seconds: 2, cue: 'lower slowly' },
+    ],
+  },
+  legraise: {
+    pose: (u) => {
+      const hip = [-8, -17];
+      const angle = mix(82, 14, u);
+      return {
+        hip,
+        chest: [-66, -17],
+        feet: [polar(hip, 104, angle), polar(hip, 104, angle + 3)],
+        toes: both(-(angle + 60)),
+        hands: both([-2, -7]),
+        elbows: 1,
+        head: [-102, -25],
+        turn: -82,
+      };
+    },
+    steps: [
+      { to: 1, seconds: 2.4, cue: 'lower your legs slowly' },
+      { to: 1, seconds: 0.5, cue: 'lower back stays down' },
+      { to: 0, seconds: 1.8, cue: 'legs up, breathe out' },
+    ],
+  },
   child: {
     pose: (u) => {
       const knee = [-34, -10];

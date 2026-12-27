@@ -4,10 +4,10 @@ Web self-care cho phụ nữ tự tin, hiện đại, bằng tiếng Anh, tiến
 
 | Chủ đề | Nhóm bài | Số bài |
 | --- | --- | --- |
-| Mental care | Yourself, Friendship, Love, Work, Family | 40 |
+| Mental care | Yourself, Friendship, Love, Work, Family | 43 |
 | Skin care | Everyday skin, Skin worries | 10 |
-| Body care | Fresh and soft, At home in your body | 10 |
-| Physical care | Move, Eat, sleep, rest | 10 |
+| Body care | Fresh and soft, At home in your body, Fashion | 19 |
+| Physical care | Move, Full body, Eat, sleep, rest | 31 |
 | Special days | Holidays, Little celebrations | 10 |
 
 Mỗi bài có 4 đến 6 lời khuyên, một câu để tự nói với mình và một việc nhỏ để làm trong tối nay. Bài có thể lưu lại ở tab **Saved**. Dữ liệu chỉ nằm trong trình duyệt.
@@ -52,6 +52,10 @@ src/app                   home, guide, talk, language, dictionary, main.js
 Mỗi mục trong tab mở một khung cảnh riêng. Bảng `PLACE_OF_TAB` trong `src/art/scenes/places.js` quyết định tab nào ở đâu, màu trời nằm ở `styles/base/skies.css`.
 
 Mỗi bài có một hình riêng trong `src/art/stories`, gọi bằng `story(id, bầu trời, phông nền, nhân vật và đồ vật)`. Chữ trong hình viết bằng tiếng Anh, bản dịch nằm ở `src/content/words/scenes.js`.
+
+### Bài tập toàn thân
+
+Nhóm `full-body` chia thành sáu bước theo thứ tự một buổi tập (`parts` trong `districts.js`): khởi động, đùi và chân, mông, tay và lưng, bụng, thả lỏng. Mỗi bước là một thư mục trong `guides/physical/full-body`, tên bước là tham số cuối của `defineGuides`.
 
 ### Thêm hoặc sửa bài
 

@@ -47,7 +47,13 @@ const bodyLines = ({
     const from = [hip[0] + way * gap * 0.55, hip[1]];
     const shoulder = [chest[0] + way * gap, chest[1] + (gap ? 4 : 0)];
     const [knee, ankle] = bend(from, feet[i], LIMBS.thigh, LIMBS.shin, gap ? -way * 0.01 : knees);
-    const [elbow, hand] = bend(shoulder, hands[i], LIMBS.upperArm, LIMBS.forearm, gap ? way : elbows);
+    const [elbow, hand] = bend(
+      shoulder,
+      hands[i],
+      LIMBS.upperArm,
+      LIMBS.forearm,
+      gap ? -way * elbows : elbows,
+    );
     lines[`${side}Thigh`] = [from, knee];
     lines[`${side}Shin`] = [from, knee, ankle];
     lines[`${side}Shoe`] = [ankle, polar(ankle, 15, -(gap ? (i ? 0 : 180) : toes[i]))];
@@ -81,7 +87,7 @@ const isCalm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /** Somebody who does an exercise. look: who, face, hair, top and bottom colours, thing (in both hands).
     at: a number stops the movement at that moment, for the small pictures on the board. */
-const athlete = ({ pose, steps }, look = {}, { still = null, delay = 0 } = {}) => {
+const athlete = ({ pose, steps, prop = '' }, look = {}, { still = null, delay = 0 } = {}) => {
   const {
     who = 'natalie',
     top = '#ff7f9d',
@@ -134,7 +140,11 @@ const athlete = ({ pose, steps }, look = {}, { still = null, delay = 0 } = {}) =
     `${line(`${side}Shoe`, shoes, 13)}${line(`${side}Shin`, tone(bottom), 18)}${line(`${side}Thigh`, tone(bottom), 26)}`;
   const shade = (colour) => (isSideways ? darker(colour, 0.86) : colour);
   const same = (colour) => colour;
-  return `${headGroup(back)}${arm('far', shade)}${leg('far', shade)}${line('neck', skin, 13)}${line('torso', top, 34)}${leg('near', same)}${headGroup(face)}${arm('near', same)}`;
+  /* from the front the shirt covers both legs, from the side our leg is in front of it */
+  const trunk = isSideways
+    ? `${line('torso', top, 34)}${leg('near', same)}`
+    : `${leg('near', same)}${line('torso', top, 34)}`;
+  return `${prop}${headGroup(back)}${arm('far', shade)}${leg('far', shade)}${line('neck', skin, 13)}${trunk}${headGroup(face)}${arm('near', same)}`;
 };
 
 /** What to do now, in time with the movement. x is the middle; long words move left, to stay on a phone. */

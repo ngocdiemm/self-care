@@ -38,6 +38,7 @@ const trainer = (exercise, x, look, top = 246, scale = 1) => ({
   spot: [x, BASE - top * scale],
 });
 
+const WEIGHTS = `<g transform="scale(.62)">${dumbbell}</g>`;
 const NATALIE_SPORT = { hair: 'pony', extra: sweatband('#8feae2') };
 const SHERRY_SPORT = { who: 'sherry', extra: sweatband('#ff9fc6'), top: '#ffd166', bottom: '#3b9a92' };
 const CHERYL_SPORT = { who: 'cheryl', top: '#c9a7ff', bottom: '#4a4580' };
@@ -50,9 +51,27 @@ const gymHtml = () =>
     [1090, 258, gymGuest(2, 'squat'), 0.9],
   ]);
 
-const gymCast = () => [
-  gymMat(730, BASE, '#7a6be0', 170),
-  gymMat(940, BASE, '#5fd0c0', 170),
-  trainer('squat', 730, NATALIE_SPORT),
-  trainer('squat', 940, SHERRY_SPORT),
-];
+/** What the friends do in the gym picture, for every step of the session: [exercise, x, look, head, mat]. */
+const GYM_SHOW = {
+  'warm-up': () => [
+    ['march', 730, NATALIE_SPORT, 246, 170],
+    ['jack', 940, SHERRY_SPORT, 246, 170],
+  ],
+  legs: () => [
+    ['squat', 725, NATALIE_SPORT, 246, 170],
+    ['lunge', 945, CHERYL_SPORT, 246, 210],
+  ],
+  glutes: () => [['bridge', 838, NATALIE_SPORT, 120, 330]],
+  arms: () => [
+    ['row', 710, { ...SHERRY_SPORT, thing: WEIGHTS }, 226, 170],
+    ['press', 940, { ...NATALIE_SPORT, thing: WEIGHTS }, 262, 170],
+  ],
+  belly: () => [['plank', 838, SHERRY_SPORT, 130, 360]],
+  'cool-down': () => [['child', 838, NATALIE_SPORT, 150, 330]],
+};
+
+const gymCast = (part = 'legs') =>
+  GYM_SHOW[part]().flatMap(([exercise, x, look, top, mat], i) => [
+    gymMat(x, BASE, ['#7a6be0', '#5fd0c0'][i], mat),
+    trainer(exercise, x, look, top),
+  ]);

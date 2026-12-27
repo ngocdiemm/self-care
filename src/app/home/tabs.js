@@ -1,6 +1,8 @@
-/* Two rows of tabs: the districts, and the groups of the open district. */
+/* Rows of tabs: the districts, the groups of the open district, and the steps of a group that has parts. */
 const SAVED = 'saved';
-const home = { tab: 'mental', groups: {} };
+const home = { tab: 'mental', groups: {}, parts: {} };
+const openGroup = (district) => district.groups[home.groups[district.id] || 0];
+const openPart = (group) => group.parts?.[home.parts[group.id] || 0];
 
 const tabHtml = (row, id, selected, label) =>
   `<button role="tab" data-group="${row}" data-tab="${id}" aria-selected="${selected}" tabindex="${selected ? 0 : -1}">${label}</button>`;
@@ -23,3 +25,7 @@ const navHtml = () => {
 
 const groupTabsHtml = (district, open) =>
   `<div class="groups" role="tablist" aria-label="${say(UI.topics)}">${district.groups.map((group) => tabHtml('group', group.index, group === open, say(group.title))).join('')}</div>`;
+
+const partTabsHtml = (group, open) =>
+  `<div class="parts" role="tablist" aria-label="${say(group.title)}">${group.parts.map((part) => tabHtml('part', part.index, part === open, `<i>${part.index + 1}</i><span>${say(part.title)}</span>`)).join('')}</div>
+  <p class="part-hint">${say(open.hint)}</p>`;
