@@ -84,10 +84,10 @@ const parkHtml =
     [586, 258, kiteBoy(), 1.7],
     [936, 228, slide],
     [980, 238, swingFamily(), 1.8],
-    [0, 236, skater()],
+    [0, 216, skater()],
     [1168, 276, taiChi(), 2],
-    [0, 266, dogRunner()],
-    [84, 318, picnicPair(), 1.75],
+    [0, 227, dogRunner()],
+    [62, 252, picnicPair(), 1.75],
   ])}
   ${at(-150, 372, parkTree('violet'), 3)}${at(1440, 376, parkTree('pink'), 3.1)}
   ${many([-60, 250, 420, 960, 1130, 1260], (x, i) => at(x, 332 + (i % 2) * 5, flowers, 1.35))}`;
