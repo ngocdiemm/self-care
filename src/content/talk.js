@@ -47,6 +47,22 @@ const FRIENDS = {
       'Đó, phải vậy chứ! Giờ thì uống miếng nước giùm mình nha.',
     ],
   },
+  cheryl: {
+    name: 'Cheryl',
+    role: ['a gentle dreamer with a notebook', 'cô bạn mơ mộng, luôn có cuốn sổ'],
+    hello: [
+      'Hi, you. I was just writing about good things. What should we write about you today?',
+      'Chào bạn. Mình đang viết về những điều đẹp nè. Hôm nay mình viết gì về bạn đây?',
+    ],
+    stay: [
+      'Then let us just look out of the window together. I will turn the pages quietly.',
+      'Vậy mình cùng ngắm cửa sổ thôi nhé. Mình sẽ lật sách thật khẽ.',
+    ],
+    glad: [
+      'That goes in my notebook, on the page of good things.',
+      'Câu này mình ghi vào sổ, ở trang những điều đẹp.',
+    ],
+  },
   meow: {
     name: 'Meow',
     role: ['a cat, gives no advice', 'một chú mèo, không khuyên gì cả'],
@@ -90,6 +106,10 @@ const MOODS = [
       'Oh no. Come here, big hug. I will not say “cheer up”. Tell me what happened?',
       'Trời ơi. Lại đây ôm cái nào. Mình sẽ không nói “vui lên đi” đâu. Có chuyện gì vậy?',
     ],
+    cheryl: [
+      'Sad days are allowed here. I will make tea, you talk. What happened?',
+      'Ở đây được phép buồn. Mình pha trà, bạn kể nhé. Có chuyện gì vậy?',
+    ],
     options: [
       [
         ['I do not know why', 'Mình không biết vì sao'],
@@ -130,6 +150,10 @@ const MOODS = [
     sherry: [
       'Ugh, the brain at full speed. I know that one. What is it shouting at you?',
       'Ôi, cái não chạy hết tốc lực. Mình biết cảm giác đó. Nó đang la gì với bạn vậy?',
+    ],
+    cheryl: [
+      'Let us write the worries down and look at them one by one. Which one is the loudest?',
+      'Mình viết từng nỗi lo ra giấy rồi xem từng cái nhé. Cái nào đang ồn ào nhất?',
     ],
     options: [
       [
@@ -180,6 +204,10 @@ const MOODS = [
       'Shoes off. Phone down. You are officially off duty. What wore you out?',
       'Cởi giày ra. Bỏ điện thoại xuống. Bạn chính thức hết ca. Cái gì làm bạn mệt vậy?',
     ],
+    cheryl: [
+      'Even flowers close at night. What has been taking your energy?',
+      'Hoa còn khép lại lúc đêm về mà. Điều gì đang rút hết sức của bạn?',
+    ],
     options: [
       [
         ['Too much work', 'Quá nhiều việc'],
@@ -220,6 +248,10 @@ const MOODS = [
     sherry: [
       'Well, now you have me and a cat. That is a start. What is it like lately?',
       'Giờ bạn có mình với một con mèo rồi nè. Khởi đầu vậy cũng được. Dạo này sao rồi?',
+    ],
+    cheryl: [
+      'Come sit beside me. You can share my book and my blanket. When do you feel it most?',
+      'Ngồi cạnh mình nè, chung sách chung chăn luôn. Lúc nào bạn thấy vậy nhất?',
     ],
     options: [
       [
@@ -262,6 +294,10 @@ const MOODS = [
       'Ooh, who do we not like today? Tell me everything.',
       'Ủa, hôm nay mình không ưa ai? Kể hết cho mình nghe.',
     ],
+    cheryl: [
+      'Anger often guards something important. What was it guarding this time?',
+      'Cơn giận thường đang bảo vệ một điều quan trọng. Lần này nó bảo vệ điều gì?',
+    ],
     options: [
       [
         ['Somebody crossed a line', 'Có người vượt quá giới hạn'],
@@ -302,6 +338,10 @@ const MOODS = [
     sherry: [
       'Their loss, and I mean it. But I know it hurts. What is going on?',
       'Người đó mất bạn mới là thiệt, mình nói thật. Nhưng mình biết là đau. Chuyện sao rồi?',
+    ],
+    cheryl: [
+      'I am so sorry. A broken heart is proof that you loved bravely. Where are you now?',
+      'Mình thương bạn lắm. Đau lòng nghĩa là bạn đã yêu rất can đảm. Giờ bạn đang thế nào?',
     ],
     options: [
       [
@@ -344,6 +384,10 @@ const MOODS = [
       'Excuse me? I will argue with that voice personally. What did it say?',
       'Gì cơ? Để mình cãi tay đôi với cái giọng đó. Nó nói gì với bạn?',
     ],
+    cheryl: [
+      'I keep a list of things I admire in my friends. Yours is long. What makes you doubt it?',
+      'Mình có một danh sách những điều mình quý ở bạn bè. Của bạn dài lắm. Điều gì làm bạn nghi ngờ?',
+    ],
     options: [
       [
         ['Everyone is ahead of me', 'Ai cũng đi trước mình'],
@@ -384,6 +428,10 @@ const MOODS = [
     sherry: [
       'Yesss! Dance first, details after. Okay, now the details!',
       'Yeahhh! Nhảy trước, kể sau. Rồi, giờ kể đi!',
+    ],
+    cheryl: [
+      'Let us keep this day like a pressed flower. What made it good?',
+      'Mình ép ngày hôm nay lại như ép một bông hoa nhé. Điều gì làm nó đẹp vậy?',
     ],
     options: [
       [

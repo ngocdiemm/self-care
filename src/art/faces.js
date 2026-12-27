@@ -36,22 +36,23 @@ const spaBand =
 const looseHair =
   '<path class="hair" d="M-28 -8Q-32 -38 0 -39 32 -38 28 -8 29 10 37 24 45 40 36 54 46 68 33 82 22 88 14 78L-14 78Q-22 88 -33 82 -46 68 -36 54 -45 40 -37 24 -29 10 -28 -8Z"/>';
 const ponytail =
-  '<path class="hair" d="M-25 18Q-36 -38 0 -39 36 -38 25 18ZM6 -36Q28 -60 42 -36 52 -14 42 10 40 28 48 38 28 34 28 8 32 -18 18 -26Z"/><circle cx="17" cy="-37" r="6" fill="#ff9fc6"/>';
+  '<path class="hair" d="M-25 2Q-34 -38 0 -39 34 -38 25 2ZM6 -36Q28 -60 42 -36 52 -14 42 10 40 28 48 38 28 34 28 8 32 -18 18 -26Z"/><circle cx="17" cy="-37" r="6" fill="#ff9fc6"/>';
 const bun =
-  '<path class="hair" d="M-25 18Q-36 -38 0 -39 36 -38 25 18Z"/><circle class="hair" cy="-47" r="15"/>';
+  '<path class="hair" d="M-25 2Q-34 -38 0 -39 34 -38 25 2Z"/><circle class="hair" cy="-47" r="15"/>';
 
-/* parted in the middle, with a light fringe */
+/* parted in the middle, with a smooth curtain fringe that leaves the forehead free */
 const girlHead = (face, extra = earrings) => `${oval(SKIN)}${face}${blush}
-  <path fill="none" stroke="${HAIR}" stroke-width="2.200" stroke-linecap="round" d="M-3 -27Q-11 -18 -11 -9M0 -28Q-4 -18 -4 -11M4 -28Q6 -18 5 -11M6 -27Q13 -18 12 -9"/>
-  <path class="hair" d="M2 -29Q-8 -17 -20 -9 -25 4 -26 22 -34 4 -29 -16 -22 -38 2 -38 24 -38 29 -16 34 4 26 22 25 4 20 -9 10 -17 2 -29Z"/>
-  <path fill="none" stroke="#8a5a66" stroke-width="1.500" stroke-linecap="round" d="M-3 -32Q-20 -27 -25 -8M7 -32Q21 -27 25 -8"/>${extra}`;
+  <path class="hair" d="M1 -31Q-5 -16 -21 -9 -26 4 -26 22 -34 4 -29 -16 -22 -39 1 -39 24 -39 29 -16 34 4 26 22 26 4 21 -9 7 -16 1 -31Z"/>
+  <path fill="none" stroke="#8a5a66" stroke-width="1.500" stroke-linecap="round" d="M-5 -33Q-19 -28 -25 -12M7 -33Q21 -28 25 -12"/>${extra}`;
 
-/* her friend: a black bob, a fringe and a baseball cap */
+/* Sherry: caramel hair to the shoulders, swept to one side, with a pink bow */
 const friendHair =
-  '<path fill="#2a2230" d="M-28 -6Q-32 -37 0 -38 32 -37 28 -6L32 28Q24 36 12 32L-12 32Q-24 36 -32 28Z"/>';
-const friendFace = (face) => `${oval(FRIEND_SKIN)}${face}${blush}
-  <path fill="#2a2230" d="M-27 -16H27Q32 4 25 18L21 -6Q17 -12 12 -8 8 -14 3 -8 -2 -14 -7 -8 -12 -13 -16 -8 -20 -11 -21 -6L-25 18Q-32 4 -27 -16Z"/>
-  <path fill="#ffd166" d="M-28 -14Q-30 -43 0 -44 30 -43 28 -14Z"/><path fill="#f0b73f" d="M-32 -13Q0 -28 32 -13 34 -8 28 -9 0 -20 -28 -9 -34 -8 -32 -13Z"/><path fill="#fff" d="M0 -26Q-7 -31 -4 -35 -1 -36 0 -33 1 -36 4 -35 7 -31 0 -26Z"/>${earrings}`;
+  '<path fill="#a5633f" d="M-28 -8Q-33 -40 0 -41 33 -40 28 -8 29 8 36 19 43 34 32 42 20 48 11 39L-11 39Q-20 48 -32 42 -43 34 -36 19 -29 8 -28 -8Z"/>';
+const bow =
+  '<path fill="#ff7fa8" d="M0 0Q-13 -11 -14 -1 -13 9 0 0 13 -11 14 -1 13 9 0 0Z"/><circle r="3" fill="#ffc3da"/>';
+const friendFace = (face, extra = earrings) => `${oval(FRIEND_SKIN)}${face}${blush}
+  <path fill="#a5633f" d="M-11 -32Q-12 -17 -21 -8 -26 4 -26 21 -34 4 -29 -16 -22 -40 1 -40 24 -40 29 -16 34 4 26 21 26 5 21 -7 0 -12 -11 -32Z"/>
+  <path fill="none" stroke="#cf8f63" stroke-width="1.600" stroke-linecap="round" d="M-5 -33Q6 -20 23 -14M-16 -32Q-23 -26 -25 -14"/><g transform="translate(20 -29) rotate(28)">${bow}</g>${extra}`;
 
 /* short black hair brushed up to one side, rectangular glasses, a big smile */
 const grin =

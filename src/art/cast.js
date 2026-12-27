@@ -35,7 +35,7 @@ const FACES = {
 /* ---- Heads ---- */
 const bobHair =
   '<path class="hair" d="M-28 -6Q-32 -39 0 -40 32 -39 28 -6L32 28Q24 36 12 32L-12 32Q-24 36 -32 28Z"/>';
-const curls = `<g class="hair">${[
+const curls = `<g class="hair"><circle cy="-5" r="29"/>${[
   [-24, -14, 15],
   [-14, -32, 16],
   [6, -36, 17],
@@ -72,6 +72,10 @@ const WHO = {
     girlHead(FACES[face], extra),
   ],
   sherry: ({ face, extra = '' }) => [FRIEND_SKIN, friendHair, friendFace(FACES[face]) + extra],
+  cheryl: ({ face, extra }) => {
+    const [skin, hair] = ['#dba47c', '#74402f'];
+    return [skin, recolour(curls, skin, hair), womanHead({ skin, hair, face: FACES[face], extra })];
+  },
   vilect: ({ face, extra = '' }) => ['#f5c49f', '', boyFace(face === 'happy' ? grin : softSmile) + extra],
   woman: ({ face, skin = '#e9b08a', tone = '#3b2630', hair = 'bob', extra }) => [
     skin,

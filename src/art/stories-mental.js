@@ -980,7 +980,7 @@ story(
   'picnic',
   () => indoors({ window: dayWindow, floor: '#c98d6e' }),
   () => [
-    at(776, 28, board(170, 62, word(85, 40, 'BOOK CLUB', 25, '#c9407f'), '#fff', '#c98d5e')),
+    at(938, 4, board(170, 62, word(85, 40, 'BOOK CLUB', 25, '#c9407f'), '#fff', '#c98d5e')),
     stand(690, {
       face: 'happy',
       top: ['knit', '#ffd166'],
@@ -989,10 +989,7 @@ story(
       r: ['up'],
     }),
     stand(880, {
-      who: 'woman',
-      skin: '#c98d62',
-      tone: '#2a1c22',
-      hair: 'curls',
+      who: 'cheryl',
       face: 'happy',
       top: ['tee', '#8fd0c0'],
       bottom: ['skirt', '#ff9fc6'],

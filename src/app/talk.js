@@ -120,16 +120,16 @@ const breatheTogether = () => {
   talk.timer = setTimeout(next, 1200);
 };
 
-const PORTRAIT_COLOURS = { natalie: '#ffc3da', vilect: '#bfe3c8', sherry: '#c9e6ff', meow: '#c9b3f2' };
+const PORTRAIT_COLOURS = {
+  natalie: '#ffc3da',
+  vilect: '#bfe3c8',
+  sherry: '#c9e6ff',
+  cheryl: '#ffe3a8',
+  meow: '#c9b3f2',
+};
 const portraitHtml = (who, face = 'happy') => {
-  const isHappy = face === 'happy';
-  const heads = {
-    natalie: () => looseHair + girlHead(isHappy ? happyFace : softFace, hairClips),
-    vilect: () => boyFace(isHappy ? grin : softSmile),
-    sherry: () => friendHair + friendFace(isHappy ? happyFace : softFace),
-    meow: () => at(-32, 36, cat, 1.45),
-  };
-  return `<svg viewBox="-48 -56 96 96" aria-hidden="true"><circle cy="-8" r="48" fill="${PORTRAIT_COLOURS[who]}"/>${heads[who]()}</svg>`;
+  const [, hair, head] = who === 'meow' ? [null, '', at(-32, 36, cat, 1.45)] : WHO[who]({ face });
+  return `<svg viewBox="-48 -56 96 96" aria-hidden="true"><circle cy="-8" r="48" fill="${PORTRAIT_COLOURS[who]}"/>${hair}${head}</svg>`;
 };
 
 const guideLinkHtml = (id) => {

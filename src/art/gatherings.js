@@ -81,10 +81,7 @@ const picnicCast = () => [
   sit(
     986,
     {
-      who: 'woman',
-      skin: '#c98d62',
-      tone: '#2a1c22',
-      hair: 'curls',
+      who: 'cheryl',
       top: ['hoodie', '#c9a7ff'],
       bottom: '#5b6fc0',
       arms: holding(openBook),
@@ -120,7 +117,9 @@ const officeHtml = () =>
   indoors({ window: cityWindow, at: [170], floor: '#8f8ab8', rug: '#dfe6ff', garland: false });
 const officeCast = () => [
   at(
-    962, 8, board(
+    962,
+    8,
+    board(
       150,
       72,
       `<path fill="none" stroke="#3fae86" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M20 52L52 38 80 44 128 18"/>`,
@@ -161,7 +160,8 @@ const familyHtml = () => indoors({ floor: '#b0705f', rug: '#ffe3c4' });
 const familyCast = () => [
   many(
     [
-      [756, 14], [900, 14]
+      [756, 14],
+      [900, 14],
     ],
     ([x, y], i) =>
       at(

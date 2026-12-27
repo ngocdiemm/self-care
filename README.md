@@ -12,7 +12,7 @@ Web self-care bằng tiếng Anh cho phụ nữ tự tin, hiện đại. Bối c
 
 Mỗi bài có 4 đến 6 lời khuyên, một câu để tự nói với mình và một việc nhỏ để làm trong tối nay. Bài có thể lưu lại ở tab **Saved**. Dữ liệu chỉ nằm trong trình duyệt.
 
-Bấm vào bong bóng trên đầu nhân vật để trò chuyện với Natalie, Vilect, Sherry hoặc chú mèo Meow, bằng tiếng Anh hoặc tiếng Việt. Lời thoại soạn sẵn trong `src/content/talk.js`, không có gì được gửi đi.
+Bấm vào bong bóng trên đầu nhân vật để trò chuyện với Natalie, Vilect, Sherry, Cheryl hoặc chú mèo Meow, bằng tiếng Anh hoặc tiếng Việt. Lời thoại soạn sẵn trong `src/content/talk.js`, không có gì được gửi đi.
 
 Nội dung là lời khuyên chung, không thay cho bác sĩ hay chuyên gia tâm lý.
 

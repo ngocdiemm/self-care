@@ -302,10 +302,7 @@ story(
     sit(
       976,
       {
-        who: 'woman',
-        skin: '#c98d62',
-        tone: '#2a1c22',
-        hair: 'curls',
+        who: 'cheryl',
         face: 'happy',
         top: ['hoodie', '#8fe0c8'],
         bottom: '#c9a7ff',

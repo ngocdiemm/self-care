@@ -55,17 +55,14 @@
 
 @media (max-width: 480px) {
   .bubble { width: 40px; height: 32px; }
-  .friends { gap: 0; }
+  .friends { order: 3; gap: 0; justify-content: space-between; width: 100%; }
   .friends button { padding: 4px 5px 2px; }
   .friends svg { width: 36px; height: 36px; }
-  .talk-top { padding: 10px; gap: 2px; }
-  .language { padding: 4px 6px; white-space: normal; line-height: 1.1; }
+  .talk-top { flex-wrap: wrap; justify-content: flex-end; padding: 6px 10px; gap: 2px; }
   .friend { grid-template-columns: 60px 1fr; gap: 8px; }
   .friend > svg { width: 60px; }
   .answer { padding: 6px 11px; font-size: 16px; }
 }
 @media (max-width: 360px) {
-  .talk-top { flex-wrap: wrap; justify-content: flex-end; }
-  .friends { order: 3; justify-content: space-between; width: 100%; }
   .answers { grid-template-columns: 1fr; }
 }
