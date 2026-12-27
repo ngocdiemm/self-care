@@ -14,6 +14,7 @@ const PLACES = {
   family: { scene: familyHtml, cast: familyCast, drift: 'love' },
   square: { scene: squareHtml, cast: squareCast, drift: 'snow' },
   closet: { scene: closetHtml, cast: closetCast, drift: 'glow' },
+  gym: { scene: gymHtml, cast: gymCast, drift: 'glow' },
   ride: { scene: rideHtml, actor: ['bike', 700, 318, 1.05], drift: 'petal' },
 };
 
@@ -22,7 +23,7 @@ const PLACE_OF_TAB = {
   mental: ['room', 'picnic', 'sea', 'office', 'family'],
   skin: ['cinema', 'vanity'],
   body: ['winter', 'studio', 'closet'],
-  physical: ['park', 'roof'],
+  physical: ['park', 'gym', 'roof'],
   days: ['square', 'kitchen'],
   saved: ['ride'],
 };

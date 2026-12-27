@@ -56,6 +56,7 @@ defineDistrict({
   ],
   groups: [
     { id: 'move', title: ['Move', 'Vận động', '动起来'] },
+    { id: 'full-body', title: ['Full body', 'Toàn thân', '全身训练'], isExercise: true },
     { id: 'rest', title: ['Eat, sleep, rest', 'Ăn, ngủ, nghỉ', '吃、睡、休息'] },
   ],
 });

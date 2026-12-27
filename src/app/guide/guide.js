@@ -6,6 +6,8 @@ const tipHtml = ([name, text]) => `<li><h2>${name}</h2><p>${text}</p></li>`;
 const showGuide = (guide) => {
   const { id, district, group, index } = guide;
   const { title, why, tips, say: sentence, tonight, care } = textOf(guide);
+  /* an exercise is shown first, so that you can move along while you read */
+  const demo = group.isExercise ? `<div class="demo">${storyHtml(id)}</div>` : '';
   const next = GUIDES[(index + 1) % GUIDES.length];
   const { place } = STORIES[id];
   const back = fill(UI.back, { place: `${say(district.title)}, ${say(group.title)}` });
@@ -14,10 +16,10 @@ const showGuide = (guide) => {
   $('#page').innerHTML =
     `${bokehHtml(18)}${skyHtml(24)}${driftHtml(place, 10)}<main class="wrap guide" data-guide="${id}">
     <a class="back" href="#${district.id}" aria-label="${back}">${ARROW}</a>
-    <h1 tabindex="-1">${title}</h1><p class="why">${why}</p>
+    <h1 tabindex="-1">${title}</h1><p class="why">${why}</p>${demo}
     <div class="columns"><ul class="tips">${tips.map(tipHtml).join('')}</ul>
       <aside><div class="say">${sparkle()}<small>${say(UI.sayIt)}</small><q>${sentence}</q></div>
         <div class="tonight"><small>${say(district.action || UI.tonight)}</small><p>${tonight}</p></div></aside></div>
     ${care ? `<p class="care"><b>${say(UI.help)}</b> <span>${care}</span></p>` : ''}
-    <div class="actions">${MARKS.lit(guide)}${MARKS.saved(guide)}<a class="button next" href="#${next.id}"><small>${say(UI.next)}</small>${textOf(next).title}</a></div></main>${storyHtml(id)}`;
+    <div class="actions">${MARKS.lit(guide)}${MARKS.saved(guide)}<a class="button next" href="#${next.id}"><small>${say(UI.next)}</small>${textOf(next).title}</a></div></main>${demo ? '' : storyHtml(id)}`;
 };

@@ -44,3 +44,6 @@
   .why { font-size: 18px; }
   .next { margin-left: 0; }
 }
+/* An exercise: the picture comes first, like a small screen with a coach in it */
+.demo { position: relative; margin-top: 16px; overflow: hidden; border-radius: 24px; background: linear-gradient(var(--sky-1), var(--sky-2) 45%, var(--sky-3) 80%); }
+@media (max-width: 560px) { .demo { margin-inline: -16px; border-radius: 0; } }

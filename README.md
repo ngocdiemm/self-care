@@ -42,6 +42,7 @@ src/art
   shapes, characters, props   nét vẽ cơ bản, nhân vật, đồ vật
   city, scenes                thành phố, các khung cảnh (depth.js: phối cảnh, crowd.js: người ở phía sau,
                                 rooms.js: các phòng, outdoors.js: công viên, phố, biển)
+  characters/exercises.js     tư thế của từng bài tập, athlete.js vẽ người tập theo đó
   stories/<chủ đề>            hình riêng của từng bài
 src/app                   home, guide, talk, language, dictionary, main.js
 ```
