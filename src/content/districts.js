@@ -42,6 +42,7 @@ defineDistrict({
   groups: [
     { id: 'fresh', title: ['Fresh and soft', 'Thơm tho, mềm mại', '清爽柔软'] },
     { id: 'at-home', title: ['At home in your body', 'Yêu cơ thể mình', '自在地做自己'] },
+    { id: 'fashion', title: ['Fashion', 'Thời trang', '穿搭'] },
   ],
 });
 defineDistrict({

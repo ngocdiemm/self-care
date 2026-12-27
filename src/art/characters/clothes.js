@@ -35,6 +35,9 @@ const TOPS = {
     `<path fill="#fff" d="M42 -169L50 -122 58 -169Z"/>${at(50, -168, neckline(skin))}${mirrored(`<path fill="${colour}" d="M43 -169Q31 -168 28 -158L34 -136 30 -100H46L49 -136Z"/><path fill="${darker(colour)}" d="M42 -169L49 -136 36 -151Z"/>`)}`,
   coat: (colour) =>
     `<path fill="#bfe8e2" d="M42 -169L50 -122 58 -169Z"/>${mirrored('<path fill="#fff" d="M43 -169Q31 -168 28 -158L34 -136 25 -66H48L49 -136Z"/><path fill="#e6e0f0" d="M42 -169L49 -136 36 -151Z"/><path stroke="#d9d0e8" stroke-width="2" d="M32 -104H42"/>')}`,
+  /* two sides that cross at the waist */
+  wrap: (colour, skin) =>
+    `<path fill="${skin}" d="M41 -170H59L51 -146Z"/>${at(50, -168, neckline(skin))}<path fill="${darker(colour, 0.93)}" d="M59 -170L66 -166 62 -134 42 -118 40 -126Z"/><path fill="${colour}" d="M41 -170L34 -166 37 -134 60 -116 62 -124Z"/>`,
   robe: (colour) =>
     `<path fill="${colour}" d="M34 -120L22 -62H78L66 -120Z"/><path fill="none" stroke="#fff" stroke-width="5" d="M40 -169L56 -124M60 -169L47 -140"/><path stroke="${darker(colour, 0.78)}" stroke-width="6" d="M35 -122H65"/>`,
 };
@@ -50,6 +53,9 @@ const bareLegs = (skin, shoes) =>
   );
 
 const BOTTOMS = {
+  /* a high waist with a belt, room for the thighs, and legs that fall straight down */
+  wide: (colour, skin, shoes) =>
+    `${mirrored(`<path fill="${shoes}" d="M18 -11H44V-1H12Q10 -8 18 -11Z"/><path fill="#fff" d="M12 -2H44V3H12Z"/><path fill="${colour}" d="M50 -126H36Q34 -116 27 -104 20 -92 19 -76L11 -5H46L50 -84Z"/><path fill="none" stroke="${darker(colour, 0.88)}" stroke-width="1.600" d="M33 -100L28 -8"/>`)}<path fill="${darker(colour, 0.8)}" d="M35.500 -127H64.500V-120H35.500Z"/><rect x="46" y="-128" width="8" height="9" rx="2" fill="#ffd166"/>`,
   jeans: (colour, skin, shoes) => legs(colour, true, shoes),
   trousers: (colour, skin, shoes) => legs(colour, false, shoes),
   skirt: (colour, skin, shoes) =>

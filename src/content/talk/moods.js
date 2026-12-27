@@ -359,6 +359,15 @@ const MOODS = [
     ],
     options: [
       [
+        ['I do not know what to wear', 'Mình không biết mặc gì', '我不知道穿什么'],
+        [
+          'The clothes are the problem, not your body. Start with trousers that feel good on your thighs, then show your waist. Two good pieces are already an outfit.',
+          'Vấn đề nằm ở quần áo, không phải ở cơ thể bạn. Bắt đầu từ chiếc quần làm đùi bạn thoải mái, rồi khoe vòng eo. Hai món đẹp đã là một bộ.',
+          '问题在衣服，不在你的身体。先选一条大腿舒服的裤子，再露出腰线。两件好看的单品就是一套了。',
+        ],
+        'wear-shape',
+      ],
+      [
         ['Everyone is ahead of me', 'Ai cũng đi trước mình', '所有人都走在我前面'],
         [
           'You see their best photo and compare it with your whole day. Compare yourself with you, one year ago. What can you do now that she could not?',

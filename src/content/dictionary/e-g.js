@@ -21,6 +21,7 @@ defineWords([
   ['else', 'khác; nữa', '其他 (qítā); 别的'],
   ['email', 'email; thư điện tử', '电子邮件 (diànzǐ yóujiàn); 邮件'],
   ['embarrassed', 'xấu hổ; ngượng ngùng', '尴尬 (gāngà); 不好意思'],
+  ['emerald', 'xanh ngọc', '祖母绿 (zǔmǔlǜ)'],
   ['emergency', 'trường hợp khẩn cấp; cấp cứu', '紧急情况 (jǐnjí qíngkuàng); 急诊'],
   ['emotional', 'thuộc cảm xúc; dễ xúc động', '情绪的 (qíngxù de); 情感的; 感性'],
   [
@@ -83,6 +84,7 @@ defineWords([
   ['failure', 'sự thất bại', '失败 (shībài)'],
   ['faint', 'ngất; ngất xỉu; mờ nhạt', '晕倒 (yūndǎo); 昏厥; 微弱'],
   ['fair', 'công bằng', '公平 (gōngpíng); 公正'],
+  ['fall', 'rơi; rơi xuống', '垂下 (chuíxià)'],
   ['falls asleep', 'ngủ quên', '睡着 (shuìzháo)'],
   ['false', 'giả', '假 (jiǎ)'],
   ['familiar', 'quen thuộc; thân quen', '熟悉的 (shúxī de)'],
@@ -206,6 +208,7 @@ defineWords([
   ['goodbye', 'tạm biệt; lời tạm biệt', '再见 (zàijiàn); 告别'],
   ['gossip', 'chuyện phiếm; ngồi lê đôi mách; tin đồn', '八卦 (bāguà); 闲话; 流言'],
   ['got', 'nhận được; có được', '得到 (dédào)'],
+  ['gown', 'đầm dạ hội', '礼服 (lǐfú)'],
   ['grace', 'sự duyên dáng; sự bao dung', '优雅 (yōuyǎ); 从容; 宽容'],
   ['gradually', 'dần; dần dần', '渐渐 (jiànjiàn); 逐渐'],
   ['grains', 'ngũ cốc; hạt', '谷物 (gǔwù); 粮食'],

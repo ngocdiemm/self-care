@@ -2,6 +2,13 @@
    The pictures themselves are drawn with the English words, see word() in art/shapes/lettering.js. */
 const SCENE_WORDS = {
   /* speech bubbles */
+  'Hello, waist!': ['Chào vòng eo!', '你好，小腰！'],
+  'You look|great!': ['Bạn mặc|đẹp quá!', '你真|好看！'],
+  'Tell us|about you.': ['Em giới thiệu|nhé.', '请介绍|一下自己。'],
+  'high waist, wide leg': ['cạp cao, ống rộng', '高腰阔腿'],
+  '9 pieces, 20 outfits': ['9 món, 20 bộ', '9 件，20 套'],
+  'no dress needed': ['không cần mặc đầm', '不用穿裙子'],
+  MONDAY: ['THỨ HAI', '星期一'],
   'I think...|because...': ['Em nghĩ là...|vì...', '我认为……|因为……'],
   'Interesting!|Go on.': ['Hay đấy!|Em nói tiếp đi.', '有意思！|继续说。'],
   'Good question.|Let me check.': ['Câu hỏi hay.|Để em xem lại.', '好问题。|我查一下。'],
