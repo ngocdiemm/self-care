@@ -1,0 +1,8 @@
+/* What floats in the air */
+.drift { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.drift i { position: absolute; top: 0; height: 100%; opacity: .85; animation: rise 14s linear infinite; }
+.drift svg { fill: var(--gem); }
+.drift.petal i, .drift.snow i { animation-name: fall; }
+.drift.snow svg { fill: #fff; }
+@keyframes rise { from { transform: translate(0, 100%) rotate(-8deg); } 50% { transform: translate(34px, 45%) rotate(8deg); } to { transform: translate(0, -12%) rotate(-8deg); } }
+@keyframes fall { from { transform: translate(0, -10%); } 50% { transform: translate(-60px, 45%); } to { transform: translate(-20px, 102%); } }

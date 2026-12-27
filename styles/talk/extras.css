@@ -1,0 +1,9 @@
+/* The secret for Meow and the breathing circle. */
+.secret { display: grid; gap: 8px; margin-top: 12px; }
+.secret textarea { width: 100%; padding: 12px 16px; border: 2px solid #cbb6ea; border-radius: 18px; background: #fff; color: var(--ink); font: inherit; resize: none; }
+.secret .answer { justify-self: start; border-color: #5b3fa8; background: #5b3fa8; color: #fff; }
+.breath { position: relative; display: grid; place-items: center; height: 190px; margin-top: 12px; }
+.breath i { position: absolute; width: 170px; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(#ffc3da, #d3bcff); scale: .5; transition: scale 4s ease-in-out; }
+.breath.in i { scale: 1; }
+.breath.out i { transition-duration: 6s; }
+.breath b { position: relative; }

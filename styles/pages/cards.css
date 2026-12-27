@@ -1,0 +1,25 @@
+/* Guides of one group */
+.panel { position: relative; padding-block: 26px 10px; }
+.panel-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 14px 32px; }
+.panel-head h2 { font-size: 36px; }
+.panel-head p { color: var(--text-soft); }
+.cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+.card { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; height: 100%; min-height: 118px; padding: 16px 16px 14px; border: 2px solid var(--gem); border-radius: 22px; background: rgb(29 21 82 / .46); color: var(--text); font-size: 20px; font-weight: 600; line-height: 1.2; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+.card { box-shadow: 0 0 14px color-mix(in srgb, var(--gem) 40%, transparent); }
+.card:hover { transform: translateY(-4px); background: rgb(29 21 82 / .62); box-shadow: 0 0 30px var(--gem); }
+.marks { display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
+.marks .heart { fill: var(--rose); stroke: var(--rose); }
+.pane { width: 24px; height: 30px; border: 2px solid var(--gem); border-radius: 6px; background: linear-gradient(90deg, transparent 45%, var(--gem) 45% 55%, transparent 55%), linear-gradient(transparent 45%, var(--gem) 45% 55%, transparent 55%); }
+.lit .pane { background-color: #fffbe6; box-shadow: 0 0 16px 3px var(--gem); }
+.empty { max-width: 62em; margin-top: 18px; padding: 8px 16px; border-radius: 16px; background: rgb(29 21 82 / .62); font-size: 16px; }
+.empty { font-size: 18px; }
+
+@media (max-width: 1020px) {
+  .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 640px) {
+  .panel-head h2 { font-size: 30px; }
+  .cards { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .card { min-height: 116px; padding: 14px; font-size: 18px; }
+}

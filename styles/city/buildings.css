@@ -1,0 +1,15 @@
+/* Buildings */
+.far-2 { opacity: .72; }
+.far-2 .tone0 { fill: #a565c4; } .far-2 .tone1 { fill: #c46bb0; } .far-2 .tone2 { fill: #7d6bd1; } .far-2 .tone3 { fill: #5f86cf; }
+.far-1 .tone0 { fill: #5a3a9e; } .far-1 .tone1 { fill: #7a3f98; } .far-1 .tone2 { fill: #3f4aa3; } .far-1 .tone3 { fill: #346a9f; }
+.antenna { stroke: #ffd9f0; stroke-width: 2; }
+.dot { opacity: .9; }
+.wall { stroke: var(--light); stroke-width: 2; }
+.tower { cursor: pointer; }
+.tower .wall { transition: filter .2s; }
+.tower:hover .wall { filter: brightness(1.2); }
+.tower:focus-visible { outline: none; }
+.tower:focus-visible .wall { stroke: #fff; stroke-width: 5; }
+.window { fill: #fff; opacity: .26; }
+.window.lit { fill: #fffbe6; opacity: 1; stroke: var(--light); stroke-opacity: .6; stroke-width: 6; paint-order: stroke; }
+.sign { fill: #fff; stroke: var(--light); stroke-width: 5; paint-order: stroke; font: 800 27px var(--font); text-anchor: middle; letter-spacing: .06em; filter: drop-shadow(0 0 9px var(--light)); }

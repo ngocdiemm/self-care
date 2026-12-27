@@ -1,0 +1,60 @@
+/* People */
+.actor { position: absolute; pointer-events: none; animation: arrive .7s ease-out; }
+.actor > svg { display: block; width: 100%; overflow: visible; }
+/* The picture of a guide fills the whole street, so speech bubbles can sit above every head. */
+.actor.story { inset: 0; }
+.actor.story > svg { height: 100%; }
+.word { font-family: inherit; font-weight: 700; text-anchor: middle; }
+@keyframes arrive { from { opacity: 0; transform: translateY(8%); } }
+.breathe { animation: breathe 4s ease-in-out infinite; }
+@keyframes breathe { 50% { transform: translateY(-2.5px); } }
+.type-1, .type-2 { animation: type .5s ease-in-out infinite alternate; }
+.type-2 { animation-delay: -.3s; }
+@keyframes type { to { transform: translateY(-4px); } }
+@keyframes flicker { to { transform: scale(.8, 1.15); } }
+.fire { transform-box: fill-box; transform-origin: 50% 100%; animation: flicker .7s ease-in-out infinite alternate; }
+.fire.late { animation-delay: -.4s; }
+.warmth { opacity: .5; animation: warmth 1.6s ease-in-out infinite alternate; }
+@keyframes warmth { to { opacity: .75; } }
+.pan { animation: pan 16s linear infinite; }
+@keyframes pan { to { transform: translateX(-220px); } }
+.hop { animation: hop 2.4s ease-in-out infinite; }
+@keyframes hop { 0%, 70%, 100% { transform: none; } 78%, 92% { transform: translateY(-7px); } 85% { transform: none; } }
+.flap { animation: flap .5s ease-in-out infinite alternate; }
+@keyframes flap { to { transform: scaleY(.35); } }
+.write { animation: write 1.1s ease-in-out infinite alternate; }
+@keyframes write { 25% { transform: translate(-3px, 1px); } 50% { transform: translate(-7px, -1px); } 75% { transform: translate(-10px, 1px); } to { transform: translate(-14px, 0); } }
+.rising { animation: breathe 2.6s ease-in-out infinite; }
+.spine { fill: #fff6ee; font-size: 9px; font-weight: 700; text-anchor: middle; }
+.mug { fill: #7a4a3e; font-size: 8.5px; }
+.clap { animation: clap .36s ease-in-out infinite alternate; }
+.clap.other { --side: 5px; }
+@keyframes clap { to { transform: translateX(var(--side, -5px)); } }
+.lean-in { transform-origin: 121px -46px; animation: lean 1.8s ease-in-out infinite alternate; --turn: 3deg; }
+.flip { transform-box: fill-box; transform-origin: center; animation: flip 2.2s ease-in-out infinite; }
+@keyframes flip { 0%, 45% { transform: none; } 70% { transform: translateY(-46px) rotate(180deg); } 95%, 100% { transform: rotate(360deg); } }
+.spin { transform-box: fill-box; transform-origin: center; animation: spin 1.6s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.ride-bob { animation: breathe .8s ease-in-out infinite; }
+.moving { animation: road 1.1s linear infinite; }
+@keyframes road { to { stroke-dashoffset: 60; } }
+.jog { animation: jog .4s ease-in-out infinite alternate; }
+@keyframes jog { from { transform: translateY(-2px); } to { transform: translateY(-12px); } }
+.thigh { transform: rotate(-42deg); animation: thigh .8s ease-in-out infinite; }
+.shin { transform: rotate(40deg); animation: shin .8s ease-in-out infinite; }
+.thigh.second { transform: rotate(24deg); animation-delay: -.4s; }
+.shin.second { transform: rotate(50deg); animation-delay: -.4s; }
+@keyframes thigh { 0%, 100% { transform: rotate(-46deg); } 50% { transform: rotate(28deg); } }
+@keyframes shin { 0%, 100% { transform: rotate(42deg); } 22% { transform: rotate(10deg); } 50% { transform: rotate(34deg); } 76% { transform: rotate(98deg); } }
+.swing { animation: swing .8s ease-in-out infinite; }
+.swing.second { animation-delay: -.4s; }
+@keyframes swing { 0%, 100% { transform: rotate(38deg); } 50% { transform: rotate(-34deg); } }
+.sip { transform-origin: 68px -157px; animation: sip 2.6s ease-in-out infinite alternate; }
+@keyframes sip { to { transform: rotate(-5deg); } }
+.dab { transform-origin: 32px -157px; animation: dab .7s ease-in-out infinite alternate; }
+@keyframes dab { to { transform: translate(3px, 4px); } }
+.sweat { animation: sweat 1.4s ease-in infinite; }
+@keyframes sweat { from { transform: translateY(-4px); opacity: 1; } to { transform: translateY(16px); opacity: 0; } }
+.shadow { transform-origin: 60px 2px; animation: shrink .4s ease-in-out infinite alternate; }
+@keyframes shrink { to { transform: scale(.82); } }
+@keyframes lean { to { transform: rotate(var(--turn, -3deg)); } }

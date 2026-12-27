@@ -1,0 +1,8 @@
+/* Traffic: each vehicle is moved by the compositor, as wide as the scene */
+.traffic, .lane, .ride { position: absolute; inset: 0; pointer-events: none; }
+.ride { animation: drive 22s linear infinite; }
+.ride svg { position: absolute; bottom: 1%; left: 0; overflow: visible; }
+.left .ride { animation-name: drive-left; }
+.left .ride svg { bottom: 5.5%; transform: scaleX(-1); }
+@keyframes drive { from { transform: translateX(-60%); } to { transform: translateX(150%); } }
+@keyframes drive-left { from { transform: translateX(150%); } to { transform: translateX(-60%); } }

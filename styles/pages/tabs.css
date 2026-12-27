@@ -1,0 +1,26 @@
+/* District tabs */
+.districts { position: sticky; top: 0; z-index: 2; background: #241a66; border-bottom: 2px solid var(--light); }
+.districts .wrap { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; padding-block: 10px; }
+.districts button { display: grid; padding: 8px 14px; border: 0; border-radius: 16px; background: none; text-align: left; line-height: 1.2; }
+.districts small { color: var(--text-soft); }
+.districts button:hover { background: var(--tower); }
+.districts [aria-selected='true'], .groups [aria-selected='true'] { background: var(--light); color: var(--ink); }
+.districts [aria-selected='true'] small { color: var(--ink); }
+
+/* The groups of a district */
+.groups { display: flex; gap: 4px; padding: 4px; border-radius: 99px; background: rgb(29 21 82 / .6); }
+.groups button { padding: 8px 18px; border: 0; border-radius: 99px; background: none; font-weight: 700; }
+.groups [aria-selected='false']:hover { background: rgb(255 255 255 / .16); }
+
+@media (max-width: 640px) {
+  .districts .wrap { gap: 2px; width: calc(100% - 12px); }
+  .districts button { padding: 8px 2px; text-align: center; font-size: 14px; }
+  .districts small { display: none; }
+  .groups { width: 100%; }
+  .groups button { flex: 1; padding: 8px 6px; font-size: 16px; line-height: 1.15; }
+}
+
+@media (max-width: 360px) {
+  .districts button { font-size: 12px; }
+  .groups button { padding: 8px 2px; font-size: 14px; }
+}

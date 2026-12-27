@@ -1,0 +1,27 @@
+/* Hero and skyline */
+.hero { position: relative; overflow: hidden; height: clamp(460px, 50vw, 660px); background: linear-gradient(var(--sky-0), var(--sky-1) 34%, var(--sky-2) 62%, var(--sky-3) 78%); }
+.city { position: absolute; bottom: 0; left: 50%; width: min(100%, 1320px); aspect-ratio: 2; transform: translateX(-50%); }
+.city > svg, .street > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.hero-text { position: relative; pointer-events: none; padding-top: clamp(40px, 6vw, 84px); }
+.hero-text a, .hero-text .lead, .hero-text .count { pointer-events: auto; }
+.logo { position: relative; width: max-content; font-size: clamp(58px, 7vw, 88px); line-height: 1; letter-spacing: -.02em; background: linear-gradient(100deg, var(--champagne) 10%, #fff 30%, var(--rose) 48%, #fff 62%, var(--champagne) 85%) 0 / 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 0 18px rgb(255 190 200 / .45)); animation: shine 9s linear infinite; }
+.logo .sparkle { width: 34px; top: -14px; right: -22px; animation-duration: 3s; }
+.logo .sparkle + .sparkle { width: 18px; top: 26px; right: -38px; animation-delay: -1.4s; }
+@keyframes shine { to { background-position: -200% 0; } }
+.lead { max-width: 21em; margin-top: 10px; font-size: 20px; }
+.today { display: block; width: min(370px, 100%); margin-top: 18px; padding: 14px 20px; border-radius: 22px; background: var(--paper); color: var(--ink); text-decoration: none; line-height: 1.3; box-shadow: 0 10px 30px rgb(29 21 82 / .4); transition: transform .2s; }
+.today:hover { transform: translateY(-3px); }
+.today small { display: block; color: var(--ink-soft); }
+.today q { font-size: 20px; font-weight: 700; }
+.count-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.count { width: max-content; padding: 2px 14px; border-radius: 99px; background: rgb(29 21 82 / .75); font-size: 16px; }
+
+
+.moon { fill: #fff3da; }
+.moon-glow { fill: #ffe9c9; opacity: .2; }
+.sun { fill: #fff0b8; }
+.sun-glow { fill: #ffe08a; opacity: .35; }
+.clouds { fill: #fff; opacity: .2; }
+.beam { position: absolute; left: 63%; bottom: 40%; width: 11%; height: 75%; transform-origin: 50% 100%; background: linear-gradient(transparent, rgb(255 240 200 / .32)); clip-path: polygon(0 0, 100% 0, 54% 100%, 46% 100%); animation: sweep 13s ease-in-out infinite alternate; }
+.beam.two { left: 78%; background: linear-gradient(transparent, rgb(143 234 226 / .34)); animation-duration: 17s; animation-direction: alternate-reverse; }
+@keyframes sweep { from { transform: rotate(-34deg); } to { transform: rotate(28deg); } }

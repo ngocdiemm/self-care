@@ -1,0 +1,16 @@
+/* Small screens: the text sits in the sky and the four towers fill the width below it. */
+@media (max-width: 860px) {
+  .hero { height: calc(312px + 62vw); }
+  .city { left: -30vw; width: 130vw; transform: none; }
+  .hero-text { padding-top: 26px; }
+  .lead { font-size: 18px; }
+  .count, .heaven { display: none; }
+}
+@media (max-width: 560px) {
+  .hero { height: calc(324px + 96vw); }
+  .city { left: -91vw; width: 203vw; }
+  .street { width: 203vw; margin-left: -91vw; }
+}
+@media (max-width: 360px) {
+  .hero { height: calc(350px + 96vw); }
+}

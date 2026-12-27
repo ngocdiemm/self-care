@@ -1,6 +1,6 @@
 # Bling City
 
-Web self-care bằng tiếng Anh cho phụ nữ tự tin, hiện đại. Bối cảnh là một thành phố ven sông lúc chạng vạng: mỗi toà nhà là một chủ đề, mỗi bài đọc xong thắp sáng một ô cửa sổ.
+Web self-care cho phụ nữ tự tin, hiện đại, bằng tiếng Anh, tiếng Việt và tiếng Trung giản thể. Bối cảnh là một thành phố ven sông lúc chạng vạng: mỗi toà nhà là một chủ đề, mỗi bài đọc xong thắp sáng một ô cửa sổ.
 
 | Chủ đề | Nhóm bài | Số bài |
 | --- | --- | --- |
@@ -12,7 +12,12 @@ Web self-care bằng tiếng Anh cho phụ nữ tự tin, hiện đại. Bối c
 
 Mỗi bài có 4 đến 6 lời khuyên, một câu để tự nói với mình và một việc nhỏ để làm trong tối nay. Bài có thể lưu lại ở tab **Saved**. Dữ liệu chỉ nằm trong trình duyệt.
 
-Bấm vào bong bóng trên đầu nhân vật để trò chuyện với Natalie, Vilect, Sherry, Cheryl hoặc chú mèo Meow, bằng tiếng Anh hoặc tiếng Việt. Lời thoại soạn sẵn trong `src/content/talk.js`, không có gì được gửi đi.
+Bấm vào bong bóng trên đầu nhân vật để trò chuyện với Natalie, Vilect, Sherry, Cheryl hoặc chú mèo Meow. Lời thoại soạn sẵn trong `src/content/talk`, không có gì được gửi đi.
+
+## Ba ngôn ngữ
+
+- Nút lá cờ ở góc dưới bên phải đổi ngôn ngữ cho toàn bộ web, kể cả chữ trong hình và lời thoại.
+- Bôi đen một từ bất kỳ thì hiện bảng dịch sang hai ngôn ngữ còn lại, kèm cả câu chứa từ đó. Từ điển nằm sẵn trong web, không gọi dịch vụ bên ngoài.
 
 Nội dung là lời khuyên chung, không thay cho bác sĩ hay chuyên gia tâm lý.
 
@@ -23,26 +28,37 @@ Mở file `index.html`. Không cần cài gì và không cần mạng.
 ## Cấu trúc code
 
 ```
-index.html      khung trang và danh sách script
-assets/fonts    phông Baloo 2
-styles          màu, nền chung, thành phố, các trang
-src/core        danh sách bài, dữ liệu đã đọc và đã lưu
-src/art         hình rời, nhân vật, thành phố, các khung cảnh, ánh sao
-src/content     nội dung, mỗi file một chủ đề
-src/app         trang chủ, trang bài đọc, khung trò chuyện, điều hướng
+index.html                khung trang, danh sách script theo thứ tự nạp
+assets/fonts              phông Baloo 2
+styles/                   base, city, pages, talk, language, dictionary
+src/core                  ngôn ngữ, danh sách bài, từ điển, dữ liệu đã lưu
+src/content
+  districts.js            năm chủ đề và các nhóm bài
+  guides/<chủ đề>/<nhóm>  en.js, vi.js, zh.js: bài đọc
+  talk                    nhân vật, tâm trạng, lời thoại
+  words                   chữ trên nút bấm và chữ trong hình
+  dictionary              từ điển, chia theo chữ cái
+src/art
+  shapes, characters, props   nét vẽ cơ bản, nhân vật, đồ vật
+  city, scenes                thành phố, các khung cảnh
+  stories/<chủ đề>            hình riêng của từng bài
+src/app                   home, guide, talk, language, dictionary, main.js
 ```
 
 ### Khung cảnh
 
-Mỗi mục trong tab mở một khung cảnh riêng: góc học bài, hòa nhạc bên biển, căn bếp, công viên mùa đông... Bảng `PLACE_OF_TAB` trong `src/art/places.js` quyết định tab nào ở đâu, màu trời nằm ở `styles/theme.css`.
+Mỗi mục trong tab mở một khung cảnh riêng. Bảng `PLACE_OF_TAB` trong `src/art/scenes/places.js` quyết định tab nào ở đâu, màu trời nằm ở `styles/base/skies.css`.
 
-Mỗi bài viết có một hình riêng trong `src/art/stories-*.js`, gọi bằng `story(id, bầu trời, phông nền, nhân vật và đồ vật)`. Nhân vật dựng từ `src/art/cast.js` (đứng, ngồi, nằm, sau bàn), đồ vật và căn phòng từ `src/art/props.js`, đồ dùng ngày lễ từ `src/art/gatherings.js`. Thêm bài mới thì thêm một `story` cùng `id`.
+Mỗi bài có một hình riêng trong `src/art/stories`, gọi bằng `story(id, bầu trời, phông nền, nhân vật và đồ vật)`. Chữ trong hình viết bằng tiếng Anh, bản dịch nằm ở `src/content/words/scenes.js`.
 
 ### Thêm hoặc sửa bài
 
-- Thêm một mục vào `defineGuides(...)` trong `src/content`. Các trường được mô tả ở `src/core/registry.js`.
-- Không đổi `id` của bài đã có, vì ô cửa sổ và bài đã lưu được nhớ theo `id`.
-- Mỗi lần cập nhật, tăng số `?v=` ở mọi link trong `index.html` để trình duyệt tải file mới.
+1. Thêm bài vào `en.js` của nhóm, rồi thêm bản dịch cùng `id` vào `vi.js` và `zh.js`. Giữ số câu trong mỗi đoạn giống nhau ở ba bản, để bảng dịch tìm đúng câu.
+2. Thêm một `story` cùng `id` trong `src/art/stories`.
+3. Thêm từ mới vào `src/content/dictionary` theo dạng `[tiếng Anh, tiếng Việt, tiếng Trung (pinyin)]`.
+4. Tăng số `?v=` ở mọi link trong `index.html` để trình duyệt tải file mới.
+
+Không đổi `id` của bài đã có, vì ô cửa sổ và bài đã lưu được nhớ theo `id`.
 
 ## Giấy phép
 

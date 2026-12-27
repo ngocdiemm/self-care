@@ -1,0 +1,5 @@
+/* The evening behind the guides */
+.evening { position: relative; overflow: hidden; background: linear-gradient(var(--sky-0), var(--sky-1) 38%, var(--sky-2) 72%, var(--sky-3) 88%); }
+.street { position: relative; width: min(100%, 1320px); margin-inline: auto; aspect-ratio: 1200 / 340; }
+.bokeh { position: absolute; inset: 0; pointer-events: none; }
+.bokeh i { position: absolute; aspect-ratio: 1; border-radius: 50%; background: var(--gem); opacity: .17; }

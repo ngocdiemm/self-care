@@ -1,0 +1,15 @@
+/* The card with the other two languages, next to the selected words */
+::selection { background: #ffdf9e; color: #2a1a4f; }
+a, button { user-select: text; -webkit-user-select: text; -webkit-user-drag: none; }
+.translation { position: fixed; z-index: 8; width: min(360px, 100% - 20px); max-height: 60vh; padding: 14px 18px 16px; border-radius: 22px; background: var(--paper); color: var(--ink); box-shadow: 0 14px 50px rgb(10 6 40 / .55); font-size: 17px; line-height: 1.35; overflow: auto; }
+.translation .close { float: right; width: 34px; height: 34px; margin: -4px -8px 0 8px; background: #ffe3ee; }
+.translation p { display: flex; gap: 10px; margin-top: 6px; }
+.translation .flag { width: 22px; height: 22px; margin-top: 1px; }
+.meaning b { font-size: 21px; line-height: 1.2; }
+.meaning p { font-weight: 600; }
+.meaning + .meaning, .meaning + .sentence { margin-top: 12px; padding-top: 10px; border-top: 2px solid #ffd2e3; }
+.translation small { color: var(--ink-soft); font-weight: 500; }
+
+@media (max-width: 640px) {
+  .translation { top: auto !important; bottom: 10px; left: 10px !important; width: calc(100% - 20px); max-height: 46vh; }
+}

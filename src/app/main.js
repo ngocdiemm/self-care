@@ -1,18 +1,30 @@
 /* Routes: #<district>, #saved, #<guide id>. Anything else shows the city. */
-const openRoute = () => {
+const routeOf = () => {
   const hash = decodeURIComponent(location.hash.slice(1));
-  const guide = GUIDES.find(({ id }) => id === hash);
+  return {
+    guide: GUIDES.find(({ id }) => id === hash),
+    tab: (hash === SAVED || DISTRICTS.some(({ id }) => id === hash)) && hash,
+  };
+};
+
+/** Draws the open page again, for example in another language. */
+const renderPage = () => {
+  const { guide } = routeOf();
+  if (guide) showGuide(guide);
+  else showHome();
+};
+
+const openRoute = () => {
+  const { guide, tab } = routeOf();
+  closeTranslation();
   if (guide) {
     home.tab = guide.district.id;
     home.groups[home.tab] = guide.group.index;
-    showGuide(guide);
-    return;
-  }
-  const isTab = hash === SAVED || DISTRICTS.some(({ id }) => id === hash);
-  if (isTab) home.tab = hash;
-  showHome();
-  if (isTab) $('.districts').scrollIntoView();
+  } else if (tab) home.tab = tab;
+  renderPage();
+  if (tab) $('.districts').scrollIntoView();
   else scrollTo(0, 0);
+  if (guide) $('h1').focus({ preventScroll: true });
 };
 
 const selectTab = ({ group, tab }) => {
@@ -33,7 +45,7 @@ document.addEventListener('click', (event) => {
   const link = event.target.closest('a[href^="#"]');
   if (tab) selectTab(tab.dataset);
   if (toggle) toggleMark(toggle);
-  if (link && link.getAttribute('href') === location.hash) openRoute(); // same page again
+  if (link && !event.defaultPrevented && link.getAttribute('href') === location.hash) openRoute(); // same page again
 });
 
 /* Arrow keys move between the tabs of one row. */
@@ -47,5 +59,7 @@ document.addEventListener('keydown', (event) => {
 });
 
 addEventListener('hashchange', openRoute);
+language.load();
 memory.load();
+renderSwitcher();
 openRoute();

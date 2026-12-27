@@ -1,0 +1,17 @@
+/* River, bridge, street */
+.water { fill: #3a2a8c; }
+.reflection { opacity: .5; }
+.ripple { opacity: .6; }
+.bridge path:not(.cable), .bridge rect { fill: #ff9fc6; }
+.pavement { fill: #f3b6d3; }
+.road { fill: #33286f; }
+.lane-marks { stroke: #ffe3a3; stroke-width: 3; stroke-dasharray: 34 26; }
+.rail { fill: none; stroke: #fff0f6; stroke-width: 4; stroke-linecap: round; }
+.trunk { fill: #6b3f6e; }
+.pink { fill: #ff9ccb; } .gold { fill: #ffc36e; } .violet { fill: #b79bff; }
+.hair { fill: #5a3540; }
+.fairy .bulb { fill: #ffdf9e; }
+.gold-sign { --light: var(--champagne); }
+.frame { fill: none; stroke: #fff0f6; stroke-width: 7; opacity: .85; }
+.steam { fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; opacity: .8; }
+.front { pointer-events: none; }

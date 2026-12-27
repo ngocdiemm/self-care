@@ -1,0 +1,40 @@
+/* A river city at dusk: colourful skies, neon lights, blush paper for reading. */
+:root {
+  --sky-0: #10243f;
+  --sky-1: #2b4a72;
+  --sky-2: #9c6d96;
+  --sky-3: #f2a48f;
+  --water: #1a1450;
+  --tower: #2c2170;
+  --line: #6a58b8;
+  --text: #fff8f3;
+  --text-soft: #eadcff;
+
+  --paper: #fff5f0;
+  --ink: #2a1a4f;
+  --ink-soft: #6a5a8a;
+
+  --rose: #ffa3c4;
+  --champagne: #ffdf9e;
+  --aqua: #8feae2;
+  --coral: #ffab85;
+  --lilac: #d3bcff;
+
+  --light: var(--rose); /* colour of the open district */
+  --font: 'Baloo 2', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Segoe UI', system-ui, sans-serif;
+}
+/* The light of a district */
+.mental { --light: var(--rose); }
+.skin { --light: var(--champagne); }
+.body { --light: var(--aqua); }
+.physical { --light: var(--coral); }
+.days { --light: #c8f08f; }
+.saved { --light: var(--lilac); }
+
+
+/* Rhinestone and bulb colours */
+.g0 { --gem: var(--rose); }
+.g1 { --gem: var(--champagne); }
+.g2 { --gem: var(--aqua); }
+.g3 { --gem: var(--lilac); }
+.g4 { --gem: var(--coral); }

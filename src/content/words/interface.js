@@ -1,0 +1,63 @@
+/* The words on buttons, tabs and headings: [English, Vietnamese, Chinese]. */
+const UI = {
+  siteTitle: [
+    'Bling City: self-care for modern women',
+    'Bling City: chăm sóc bản thân cho phụ nữ hiện đại',
+    'Bling City：现代女性的自我关爱',
+  ],
+  lead: [
+    'Self-care for the woman you are becoming. Read a guide, light a window.',
+    'Chăm sóc người phụ nữ mà bạn đang trở thành. Đọc một bài, thắp sáng một ô cửa.',
+    '关爱正在成长的你。读一篇指南，点亮一扇窗。',
+  ],
+  today: ['Today’s note', 'Lời nhắn hôm nay', '今日寄语'],
+  waiting: [
+    '{all} windows are waiting for your light',
+    '{all} ô cửa đang chờ bạn thắp sáng',
+    '{all} 扇窗在等你点亮',
+  ],
+  glowing: [
+    '{lit} of {all} windows are glowing',
+    '{lit} trong {all} ô cửa đang sáng',
+    '{all} 扇窗中已点亮 {lit} 扇',
+  ],
+  windowsLit: ['{lit} of {all} windows lit', '{lit} trong {all} ô cửa đã sáng', '{all} 扇窗已亮 {lit} 扇'],
+  skyline: ['Bling City skyline', 'Toàn cảnh Bling City', 'Bling City 天际线'],
+  lit: ['{lit}/{all} lit', '{lit}/{all} đã sáng', '已亮 {lit}/{all}'],
+  kept: ['{all} kept', 'đã giữ {all}', '收藏 {all} 篇'],
+  districts: ['Districts', 'Khu phố', '街区'],
+  topics: ['Topics', 'Chủ đề', '主题'],
+  windowLit: ['Window lit', 'Ô cửa đã sáng', '窗已点亮'],
+  windowDark: ['Window dark', 'Ô cửa còn tối', '窗还没亮'],
+  lightWindow: ['Light this window', 'Thắp sáng ô cửa này', '点亮这扇窗'],
+  saved: ['Saved', 'Đã lưu', '已收藏'],
+  save: ['Save', 'Lưu lại', '收藏'],
+  savedBlurb: [
+    'The guides you want to come back to. They stay in this browser only.',
+    'Những bài bạn muốn đọc lại. Chỉ nằm trong trình duyệt này.',
+    '你想再读的指南。只保存在这个浏览器里。',
+  ],
+  savedEmpty: [
+    'Nothing here yet. Open a guide and tap “Save” to keep it close.',
+    'Chưa có gì ở đây. Mở một bài rồi bấm “Lưu lại” để giữ bên mình.',
+    '这里还没有内容。打开一篇指南，点“收藏”把它留在身边。',
+  ],
+  sayIt: ['Say it to yourself', 'Tự nói với mình', '对自己说'],
+  tonight: ['Try it tonight', 'Thử ngay tối nay', '今晚试一试'],
+  help: ['Get help when you need it.', 'Hãy tìm giúp đỡ khi bạn cần.', '需要时请寻求帮助。'],
+  next: ['Next', 'Tiếp theo', '下一篇'],
+  back: ['Back to {place}', 'Quay lại {place}', '返回 {place}'],
+  language: ['Change language', 'Đổi ngôn ngữ', '切换语言'],
+  close: ['Close', 'Đóng', '关闭'],
+  inSentence: ['In this sentence', 'Trong câu này', '在这句话里'],
+  noWord: [
+    'This word is not in the little dictionary yet, but here is the sentence.',
+    'Từ này chưa có trong từ điển nhỏ, nhưng đây là cả câu.',
+    '小词典里还没有这个词，不过这里有整句话。',
+  ],
+  pickHint: [
+    'Select any word to see it in the other two languages.',
+    'Bôi đen một từ bất kỳ để xem nghĩa ở hai ngôn ngữ kia.',
+    '选中任意一个词，就能看到另外两种语言的意思。',
+  ],
+};
