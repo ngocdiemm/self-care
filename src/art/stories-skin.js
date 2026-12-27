@@ -306,14 +306,7 @@ story(
     indoors({
       floor: '#8a86c0',
       rug: '#e0ecff',
-      window: at(
-        0,
-        0,
-        `<rect width="230" height="170" rx="6" fill="#7f9ce0"/><g fill="#fff">${many(
-          Array.from({ length: 24 }, (_, i) => i),
-          (i) => `<circle cx="${10 + ((i * 97) % 212)}" cy="${10 + ((i * 37) % 130)}" r="${2 + (i % 3)}"/>`,
-        )}<path d="M0 170V146Q60 122 120 142 180 124 230 142V170Z"/></g><path fill="none" stroke="#fff6ee" stroke-width="8" d="M0 0H230V170H0ZM115 0V170"/>`,
-      ),
+      window: snowyWindow,
       at: [190, 850],
     }),
   () => [

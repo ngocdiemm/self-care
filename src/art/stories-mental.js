@@ -973,3 +973,354 @@ story(
     badge(655, 60, 'Next stop: me', '#d9508a', 16),
   ],
 );
+
+/* ---- With other people ---- */
+story(
+  'friend-make',
+  'picnic',
+  () => indoors({ window: dayWindow, floor: '#c98d6e' }),
+  () => [
+    at(776, 28, board(170, 62, word(85, 40, 'BOOK CLUB', 25, '#c9407f'), '#fff', '#c98d5e')),
+    stand(690, {
+      face: 'happy',
+      top: ['knit', '#ffd166'],
+      bottom: ['jeans', '#6f8fe0'],
+      l: ['down', at(0, -4, openBook, 0.6)],
+      r: ['up'],
+    }),
+    stand(880, {
+      who: 'woman',
+      skin: '#c98d62',
+      tone: '#2a1c22',
+      hair: 'curls',
+      face: 'happy',
+      top: ['tee', '#8fd0c0'],
+      bottom: ['skirt', '#ff9fc6'],
+      l: ['up'],
+      r: ['hold', openBook],
+    }),
+    stand(1020, {
+      who: 'man',
+      face: 'happy',
+      extra: roundGlasses,
+      top: ['hoodie', '#8fa8ff'],
+      bottom: ['trousers', '#4a4560'],
+      l: ['hold', mug],
+      r: ['down'],
+    }),
+    says(600, 110, 'Hi! Is this|seat free?', 660, 128, 15),
+  ],
+);
+
+story(
+  'friend-drift',
+  'ride',
+  () => park({ path: '' }),
+  () => [
+    '<path fill="#8fe0b8" d="M560 340Q570 296 660 296T770 340ZM930 340Q940 296 1020 296T1130 340Z"/><path fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="3 12" stroke-linecap="round" d="M700 180Q850 80 985 180"/>',
+    stand(
+      664,
+      {
+        face: 'soft',
+        top: ['knit', '#ff9fc6'],
+        bottom: ['jeans', '#7f9fe0'],
+        l: ['down'],
+        r: ['hold', phone],
+      },
+      0.92,
+      312,
+    ),
+    stand(
+      1022,
+      {
+        who: 'sherry',
+        face: 'happy',
+        top: ['hoodie', '#ffb84d'],
+        bottom: ['jeans', '#5f7fc0'],
+        l: ['hold', phone],
+        r: ['up'],
+      },
+      0.92,
+      312,
+    ),
+    heart(842, 130, 2.2),
+    says(842, 190, 'This made me|think of you.', 720, 176, 16),
+    at(1090, 316, suitcase, 0.85),
+  ],
+);
+
+story(
+  'love-yourself-too',
+  'sea',
+  () => indoors({ window: dayWindow, floor: '#6f8fb8', rug: '#fff0d9' }),
+  () => [
+    stand(730, {
+      face: 'happy',
+      hair: 'bun',
+      top: ['tee', '#ffd166'],
+      isShort: true,
+      bottom: ['jeans', '#6f8fe0'],
+      l: ['hip'],
+      r: [
+        'out',
+        '<path stroke="#a8643f" stroke-width="4" stroke-linecap="round" d="M0 0L16 -12"/><circle cx="18" cy="-14" r="4" fill="#ff5f8a"/>',
+      ],
+    }),
+    at(
+      870,
+      BASE,
+      `<path fill="none" stroke="#a8643f" stroke-width="6" stroke-linecap="round" d="M-34 0L0 -190 34 0M0 -190V-10"/>${at(-52, -182, board(104, 104, `<path fill="#8fd6ff" d="M6 6H98V98H6Z"/><circle cx="70" cy="34" r="12" fill="#ffe08a"/><path fill="#ff8fbd" d="M6 98V70Q30 46 52 70 76 52 98 74V98Z"/>`, '#fff', '#fff6ee'))}`,
+    ),
+    stand(1026, {
+      who: 'vilect',
+      face: 'happy',
+      top: ['knit', '#3f7f6f'],
+      bottom: ['trousers', '#4a4560'],
+      l: ['give', mug],
+      r: ['down'],
+    }),
+    at(
+      600,
+      84,
+      `<circle cx="-16" r="28" fill="#ff7fa8" opacity=".85"/><circle cx="20" r="28" fill="#8f7ff0" opacity=".8"/>${word(-26, 5, 'me', 14)}${word(30, 5, 'you', 14)}${word(2, 5, 'us', 13)}`,
+    ),
+    heart(950, 90, 1.4),
+  ],
+);
+
+story(
+  'love-argue',
+  'cinema',
+  () => indoors({ floor: '#8a4f74', rug: '' }),
+  () => [
+    at(838, BASE, sofa3('#5fa8b8')),
+    at(838, 46, stormCloud('#b8a8cc'), 0.6),
+    heart(838, 104, 1.7),
+    sit(
+      760,
+      { face: 'soft', top: ['knit', '#ff9fc6'], bottom: '#8f9cf0', arms: onHeart, tilt: 6 },
+      1,
+      BASE - 46,
+    ),
+    sit(
+      916,
+      {
+        who: 'vilect',
+        face: 'soft',
+        top: ['knit', '#ffd166'],
+        bottom: '#5b5478',
+        arms: holding(mug),
+        tilt: -6,
+      },
+      1,
+      BASE - 46,
+    ),
+    says(630, 128, 'I felt|alone.', 712, 138, 17),
+    says(1050, 128, 'I hear you.', 966, 140, 16),
+    pet(1076),
+  ],
+);
+
+story(
+  'work-colleagues',
+  'office',
+  () => indoors({ window: cityWindow, at: [170], floor: '#8f8ab8', rug: '#dfe6ff', garland: false }),
+  () => [
+    at(560, BASE, table(110, '#8fa8e0')),
+    at(
+      615,
+      BASE - 92,
+      `<rect x="-34" y="-66" width="68" height="66" rx="8" fill="#5b4a72"/><rect x="-24" y="-56" width="48" height="14" rx="3" fill="#8fe0d0"/><path fill="#d9d3ea" d="M-20 -34H20V-28H-20Z"/>${at(0, -10, mug, 0.8)}`,
+    ),
+    stand(748, {
+      face: 'happy',
+      hair: 'pony',
+      top: ['blazer', '#ff7fa8'],
+      bottom: ['trousers', '#4a3f8a'],
+      l: ['down'],
+      r: ['give', mug],
+    }),
+    stand(900, {
+      who: 'woman',
+      skin: '#8a5a3c',
+      tone: '#1f1518',
+      hair: 'curls',
+      face: 'happy',
+      top: ['shirt', '#ffd166'],
+      bottom: ['skirt', '#5b6fc0'],
+      l: ['give'],
+      r: ['down'],
+    }),
+    stand(1030, {
+      who: 'man',
+      face: 'happy',
+      top: ['shirt', '#8fd0c0'],
+      bottom: ['trousers', '#4a4560'],
+      l: ['hold', mug],
+      r: ['up'],
+    }),
+    says(912, 40, 'Thank you for your help!', 792, 98, 16),
+  ],
+);
+
+story(
+  'work-gossip',
+  'office',
+  () => indoors({ window: cityWindow, at: [170], floor: '#7f7aa8', rug: '#dfe6ff', garland: false }),
+  () => [
+    stand(626, {
+      who: 'man',
+      skin: '#f0c9a8',
+      tone: '#8a4a2a',
+      face: 'soft',
+      top: ['shirt', '#c9a7ff'],
+      bottom: ['trousers', '#4a4560'],
+      l: ['hip'],
+      r: ['face'],
+    }),
+    stand(740, {
+      who: 'woman',
+      skin: '#e9b08a',
+      tone: '#7a4030',
+      face: 'wow',
+      top: ['blazer', '#8fa8e0'],
+      bottom: ['skirt', '#5b4a72'],
+      l: ['heart'],
+      r: ['face'],
+    }),
+    at(684, 52, speech(0, 0, 96, 34, word(0, 6, 'psst psst', 16, DARK), -20, 40)),
+    stand(916, {
+      face: 'calm',
+      hair: 'bob',
+      top: ['blazer', '#ff7fa8'],
+      bottom: ['trousers', '#4a3f8a'],
+      l: ['out'],
+      r: ['hold', mug],
+    }),
+    says(1030, 104, 'She has always|been kind to me.', 954, 128, 14),
+    at(1080, BASE, potOf('#ffd166', 40)),
+  ],
+);
+
+story(
+  'family-talk',
+  'family',
+  () => indoors({ floor: '#b0705f', rug: '' }),
+  () => [
+    at(838, BASE, sofa3('#e08f6f')),
+    sit(
+      764,
+      {
+        ...mum,
+        face: 'happy',
+        top: ['knit', '#8fd0c0'],
+        bottom: '#a8708c',
+        arms: holding(at(2, 0, openBook, 1.1)),
+        tilt: 6,
+      },
+      1,
+      BASE - 46,
+    ),
+    sit(
+      910,
+      { face: 'happy', top: ['knit', '#ffd166'], bottom: '#7f9fe0', arms: holding(mug), tilt: -6 },
+      1,
+      BASE - 46,
+    ),
+    says(630, 112, 'We met|in 1985...', 714, 132, 16),
+    heart(838, 80, 1.4),
+    at(1060, BASE, teaTable(posy)),
+  ],
+);
+
+story(
+  'family-ageing',
+  'picnic',
+  () => park({ path: '#f4cba8' }),
+  () => [
+    stand(740, {
+      ...dad,
+      face: 'happy',
+      top: ['knit', '#a9b8ff'],
+      bottom: ['trousers', '#6b5f7a'],
+      l: [
+        'down',
+        '<path fill="none" stroke="#a8643f" stroke-width="6" stroke-linecap="round" d="M0 96V-4Q0 -14 -12 -12"/>',
+      ],
+      r: ['down'],
+    }),
+    stand(838, {
+      face: 'happy',
+      hair: 'pony',
+      top: ['knit', '#ff9fc6'],
+      bottom: ['jeans', '#7f9fe0'],
+      l: ['down'],
+      r: ['down'],
+    }),
+    stand(936, {
+      ...grandma,
+      face: 'happy',
+      top: ['knit', '#c9a7ff'],
+      bottom: ['skirt', '#7f74b0'],
+      l: ['down'],
+      r: ['down', at(0, 2, shoppingBag('#8fe0b8'), 0.8)],
+    }),
+    at(
+      1000,
+      60,
+      board(
+        112,
+        104,
+        `${word(56, 30, 'MEDICINE', 14, '#c9407f')}${many([0, 1, 2], (i) => `${tick(22, 46 + i * 20)}<rect x="36" y="${40 + i * 20}" width="24" height="11" rx="5.500" fill="${['#ff8f9f', '#8fd6ff', '#ffd166'][i]}"/>${lines(68, 46 + i * 20, 28, 1)}`)}`,
+        '#fff',
+        '#8fd0c0',
+      ),
+    ),
+    heart(790, 110, 1.3),
+    heart(886, 110, 1.3),
+    pet(620),
+  ],
+);
+
+story(
+  'family-live',
+  'kitchen',
+  () => indoors({ window: dayWindow, floor: '#c98a7a' }),
+  () => [
+    at(
+      556,
+      40,
+      board(
+        120,
+        126,
+        `${word(60, 30, 'OUR HOME', 15, '#c9407f')}${many(['cooking', 'bills', 'quiet time'], (text, i) => `${tick(22, 52 + i * 25)}<text class="word" style="text-anchor:start" x="35" y="${57 + i * 25}" font-size="14" fill="${DARK}">${text}</text>`)}`,
+        '#fff',
+        '#8fd0c0',
+      ),
+    ),
+    behind(750, {
+      face: 'happy',
+      hair: 'bun',
+      top: ['tee', '#ffd166'],
+      isShort: true,
+      l: ['hold'],
+      r: ['hold', '<path stroke="#a8643f" stroke-width="5" stroke-linecap="round" d="M0 26V-14"/>'],
+    }),
+    behind(880, {
+      ...dad,
+      face: 'happy',
+      top: ['shirt', '#a9b8ff'],
+      l: ['hold'],
+      r: ['hold', '<circle cy="-6" r="19" fill="#fff"/><circle cy="-6" r="12" fill="#dfe6ff"/>'],
+    }),
+    behind(1010, { ...mum, face: 'happy', top: ['knit', '#ff9a76'], l: ['hold', mug], r: ['up'] }),
+    at(660, BASE, table(440, '#ffd3c0')),
+    at(
+      750,
+      BASE - 92,
+      '<path fill="#e8566f" d="M-36 -34H36V-6Q36 0 28 0H-28Q-36 0 -36 -6Z"/><path stroke="#e8566f" stroke-width="7" stroke-linecap="round" d="M-46 -24H46"/>',
+    ),
+    at(940, BASE - 92, plateOf(['#3fae86', '#ff7f5f', '#ffd166', '#8fe0b8'])),
+    pet(620),
+  ],
+);

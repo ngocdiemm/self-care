@@ -6,7 +6,7 @@ const darker = (colour, by = 0.87) => {
   const hex = colour.length === 4 ? colour.replace(/[0-9a-f]/gi, '$&$&') : colour;
   return `#${[1, 3, 5]
     .map((i) =>
-      Math.round(parseInt(hex.slice(i, i + 2), 16) * by)
+      Math.min(255, Math.round(parseInt(hex.slice(i, i + 2), 16) * by))
         .toString(16)
         .padStart(2, '0'),
     )
@@ -66,7 +66,11 @@ const moustache = '<path fill="#8a8592" d="M0 10Q-8 6 -14 14 -6 17 0 13 6 17 14 
 
 /* who: [skin, drawing behind the head, head] */
 const WHO = {
-  natalie: ({ face, hair = 'loose', extra = hairClips }) => [SKIN, HAIRDOS[hair], girlHead(FACES[face], extra)],
+  natalie: ({ face, hair = 'loose', extra = hairClips }) => [
+    SKIN,
+    HAIRDOS[hair],
+    girlHead(FACES[face], extra),
+  ],
   sherry: ({ face, extra = '' }) => [FRIEND_SKIN, friendHair, friendFace(FACES[face]) + extra],
   vilect: ({ face, extra = '' }) => ['#f5c49f', '', boyFace(face === 'happy' ? grin : softSmile) + extra],
   woman: ({ face, skin = '#e9b08a', tone = '#3b2630', hair = 'bob', extra }) => [
@@ -145,6 +149,8 @@ const BOTTOMS = {
     `${bareLegs(skin, shoes)}<path fill="${colour}" d="M34 -122H66Q74 -98 78 -46 50 -38 22 -46 26 -98 34 -122Z"/>`,
   dress: (colour, skin, shoes) =>
     `${bareLegs(skin, shoes)}<path fill="${colour}" d="M35 -124H65Q78 -92 86 -34 50 -24 14 -34 22 -92 35 -124Z"/><path fill="none" stroke="#fff" stroke-width="2.500" stroke-linecap="round" opacity=".5" d="M40 -108Q30 -72 28 -42M58 -104Q64 -72 66 -46"/>`,
+  aodai: (colour, skin, shoes) =>
+    `${legs('#fff', true, shoes)}<path fill="${colour}" d="M34 -122H66Q71 -70 78 -20 50 -12 22 -20 29 -70 34 -122Z"/><g fill="#ffd166"><circle cx="42" cy="-44" r="4"/><circle cx="54" cy="-34" r="5"/><circle cx="62" cy="-50" r="3.500"/><circle cx="50" cy="-58" r="3"/></g>`,
   shorts: (colour, skin, shoes) =>
     `${bareLegs(skin, shoes)}<path fill="${colour}" d="M34 -120H66L75 -78H53L50 -92 47 -78H25Z"/>`,
 };

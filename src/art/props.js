@@ -164,6 +164,10 @@ const greenCross =
 
 /* ---- Rooms and places behind the people. The middle of the picture is x = 838 ---- */
 const dayWindow = `<rect width="230" height="170" rx="6" fill="#bfe6ff"/><circle cx="176" cy="42" r="19" fill="#ffe08a"/><g fill="#fff"><circle cx="48" cy="52" r="15"/><circle cx="68" cy="44" r="19"/><circle cx="90" cy="54" r="14"/></g><path fill="#8fd6a8" d="M0 134Q60 104 120 130 176 104 230 126V170H0Z"/><path fill="none" stroke="#fff6ee" stroke-width="8" d="M0 0H230V170H0ZM115 0V170"/><path fill="#ffd9a0" d="M-34 -14H26Q24 90 4 186H-34ZM264 -14H204Q206 90 226 186H264Z"/><path stroke="#d9a066" stroke-width="5" stroke-linecap="round" d="M-46 -14H276"/>`;
+const snowyWindow = `<rect width="230" height="170" rx="6" fill="#7f9ce0"/><g fill="#fff">${many(
+  Array.from({ length: 24 }, (_, i) => i),
+  (i) => `<circle cx="${10 + ((i * 97) % 212)}" cy="${10 + ((i * 37) % 130)}" r="${2 + (i % 3)}"/>`,
+)}<path d="M0 170V146Q60 122 120 142 180 124 230 142V170Z"/></g><path fill="none" stroke="#fff6ee" stroke-width="8" d="M0 0H230V170H0ZM115 0V170"/>`;
 const tilesHtml = (colour) =>
   `<rect ${FULL} y="60" height="202" fill="${colour}"/><path stroke="#fff" stroke-width="2" opacity=".55" d="${many([60, 100, 140, 180, 220], (y) => `M${-EDGE} ${y}H${1200 + EDGE}`)}${many(
     Array.from({ length: 53 }, (_, i) => i * 40 - 450),
@@ -230,14 +234,9 @@ const beach = (extra = '') =>
   `<rect ${FULL} y="160" height="180" fill="#3f8fd6"/><path stroke="#bfe6ff" stroke-width="3" stroke-linecap="round" opacity=".6" d="M60 190H130M300 210H350M420 182H500M980 188H1050M1120 214H1180M640 206H690M-120 200H-60"/>${at(330, 196, boat, 0.8)}<path fill="#ffdcae" d="M${-EDGE} 340V262Q100 226 500 250T1200 246 1700 250V340Z"/><path fill="none" stroke="#fff" stroke-width="5" opacity=".8" d="M${-EDGE} 260Q100 224 500 248T1200 244 1700 248"/>${at(180, 292, palm, 1.1)}${at(1150, 292, palm, 1.15)}${at(-160, 292, palm)}${at(1420, 292, palm)}${extra}`;
 const night = () => `${skyStars()}${moon(330, 60, 26)}`;
 
-/* ---- The picture of one guide ---- */
-const STORIES = {};
-/** @param {{place: string, back: () => string, cast: () => (string | {html, who, spot})[]}} picture
-    place gives the colours of the sky (theme.css) and what floats in it (places.js). */
-const story = (id, place, back, cast) => (STORIES[id] = { place, back, cast });
-
-const storyHtml = (id) => {
-  const { back, cast } = STORIES[id];
+/* ---- Pictures made of a background and a cast ---- */
+/** back: () => string, cast: () => (string | {html, who, spot})[]. Friends get a speech bubble you can tap. */
+const pictureHtml = (back, cast) => {
   const seen = new Set();
   const people = cast();
   const bubbles = people
@@ -245,3 +244,10 @@ const storyHtml = (id) => {
     .map(({ who, spot: [x, y] }) => talkBubbleHtml(who, x / 12, (Math.max(y, 42) / PLACE_HEIGHT) * 100));
   return `<div class="street"><svg aria-hidden="true" viewBox="0 0 1200 ${PLACE_HEIGHT}">${back()}</svg><div class="actor story"><svg aria-hidden="true" viewBox="0 0 1200 ${PLACE_HEIGHT}">${people.map((one) => one.html || one).join('')}</svg>${bubbles.join('')}</div></div>`;
 };
+
+/* The picture of every guide, by guide id */
+const STORIES = {};
+/** @param {{place: string, back: () => string, cast: () => (string | {html, who, spot})[]}} picture
+    place gives the colours of the sky (theme.css) and what floats in it (places.js). */
+const story = (id, place, back, cast) => (STORIES[id] = { place, back, cast });
+const storyHtml = (id) => pictureHtml(STORIES[id].back, STORIES[id].cast);

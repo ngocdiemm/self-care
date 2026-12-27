@@ -1,0 +1,195 @@
+defineGuides('days', 'Holidays', [
+  {
+    id: 'day-lunar-new-year',
+    title: 'Things to do on Lunar New Year',
+    why: 'Tết is a fresh page: a clean home, a full table and everyone back together.',
+    tips: [
+      ['Clean and let go', 'Sweep the house before the first day. Give away clothes you no longer wear.'],
+      [
+        'Bring home spring',
+        'Choose a peach or apricot branch, or a kumquat tree. Hang something red and gold.',
+      ],
+      ['Cook one family dish', 'Wrap bánh chưng or make spring rolls with your mum. Write her recipe down.'],
+      [
+        'Prepare lucky money',
+        'Put new notes in red envelopes for children and grandparents. A kind wish matters more than the amount.',
+      ],
+      ['Wear your áo dài', 'Take one good photo with the whole family, every single year.'],
+      ['Answer questions with a smile', '“When will you marry?” “When I am ready, auntie. Try this candy!”'],
+    ],
+    say: 'New year, soft heart, fresh start.',
+    tonight: 'Call home and ask what you can bring or cook.',
+  },
+  {
+    id: 'day-christmas',
+    title: 'Things to do on Christmas',
+    why: 'Christmas can be cosy even without snow, a big party or an expensive tree.',
+    tips: [
+      ['Light up one corner', 'A small tree, warm lights and your favourite mug are enough.'],
+      [
+        'Give small and personal',
+        'A letter, a photo in a frame or homemade cookies. Set a budget and keep it.',
+      ],
+      [
+        'See the lights',
+        'Walk through the city in the evening with someone you like. Dress warm and buy something hot.',
+      ],
+      ['Watch one classic film', 'Blanket, popcorn, phone away.'],
+      ['Do something kind', 'Give toys or warm clothes, or invite a friend who is alone.'],
+      [
+        'Alone this year? Plan it',
+        'Choose a nice meal, a call and a film before the day comes. A plan keeps loneliness small.',
+      ],
+    ],
+    say: 'Warm light, slow evening, enough.',
+    tonight: 'Write the names of three people and one small gift idea for each.',
+  },
+  {
+    id: 'day-new-year-eve',
+    title: 'Things to do on New Year’s Eve',
+    why: 'You do not need a perfect party. You only need a gentle goodbye and a small hello.',
+    tips: [
+      ['Look back kindly', 'Write ten good moments of the year. Your photos will help you remember.'],
+      ['Leave something behind', 'Write one thing you are done with, then tear up the paper.'],
+      ['Choose one word', 'Not ten resolutions. One word for the year, like “brave”, “calm” or “healthy”.'],
+      [
+        'Find a place for the fireworks',
+        'A rooftop, a bridge or your window. Go early and keep your bag close.',
+      ],
+      [
+        'Plan the way home',
+        'Book a ride before midnight, share your location, and never go with a drunk driver.',
+      ],
+      ['Sleep in', 'Let the first morning be slow. Nothing has to start at 6 am.'],
+    ],
+    say: 'I am proud of the year I survived and the woman I became.',
+    tonight: 'Scroll through your photos and save ten favourites in one album.',
+  },
+  {
+    id: 'day-valentine',
+    title: 'Things to do on Valentine’s Day',
+    why: 'Love has many forms: a partner, a friend, your family, and you.',
+    tips: [
+      [
+        'Write it by hand',
+        'Three sentences about what you love in them. They will keep it longer than flowers.',
+      ],
+      ['Cook together', 'Pasta, candles, a playlist. It is often nicer than a crowded restaurant.'],
+      ['Repeat your first date', 'Go back to the same street, the same drink, and take the same photo.'],
+      ['Celebrate your friends', 'Send flowers to your best friend or have dinner with the girls.'],
+      ['Date yourself', 'Buy the roses, wear the dress, see the film. Being single is not a waiting room.'],
+      ['Say what you want', 'Do not make them guess. “I would love flowers” is a romantic sentence too.'],
+    ],
+    say: 'I give love, and I am worth receiving it.',
+    tonight: 'Write a short love note, to someone or to yourself.',
+  },
+  {
+    id: 'day-mid-autumn',
+    title: 'Things to do at the Mid-Autumn Festival',
+    why: 'The moon is at its brightest, so go outside, look up and share something sweet.',
+    tips: [
+      ['Share a mooncake', 'Cut it small and drink tea with it. Try one new flavour.'],
+      [
+        'Make a lantern',
+        'A star lantern from paper and bamboo, or any shape you like. Do it with the children in your family.',
+      ],
+      [
+        'Walk on a lantern street',
+        'Go early, wear comfortable shoes and enjoy the drums and the lion dance.',
+      ],
+      ['Take moon photos', 'Hold the phone still, tap on the moon and lower the brightness.'],
+      ['Tell the old stories', 'Hằng and Cuội, the rabbit, or what your parents did as children.'],
+      ['Call the ones far away', 'You are looking at the same moon.'],
+    ],
+    say: 'Under this moon, nobody I love is far.',
+    tonight: 'Step outside tonight and look at the moon for two minutes.',
+  },
+]);
+
+defineGuides('days', 'Little celebrations', [
+  {
+    id: 'day-birthday',
+    title: 'Things to do on your birthday',
+    why: 'It is not about getting older. It is a day to be glad that you are here.',
+    tips: [
+      ['Begin with a treat', 'A good breakfast, nice clothes and no hurry.'],
+      ['Write to your future self', 'One page about this year. Open it on your next birthday.'],
+      ['Tell people your plan', '“Dinner on Friday, come!” Do not wait and hope that someone remembers.'],
+      ['Buy yourself one gift', 'Something you will still like next year.'],
+      ['Thank your mum', 'It is her day too. Call her or bring her flowers.'],
+      [
+        'Feeling sad? That is normal',
+        'Many people do. Keep the day small and be with one person who is easy.',
+      ],
+    ],
+    say: 'I am glad I was born.',
+    tonight: 'Write down one thing you want to do before your next birthday.',
+  },
+  {
+    id: 'day-womens-day',
+    title: 'Things to do on Women’s Day',
+    why: 'On 8 March, and on 20 October in Vietnam, celebrate the women who hold you up, and yourself.',
+    tips: [
+      ['Thank three women', 'Your mother, a teacher, a colleague. Tell them exactly what they gave you.'],
+      ['Bring flowers home', 'For your mum, your grandma, and your own table.'],
+      ['Support a woman’s work', 'Buy from her shop, read her book, share her page.'],
+      ['Book your health check', 'Give your body one appointment this month.'],
+      ['Learn one right you have', 'About pay, leave or safety at work. Knowing it makes you stronger.'],
+      ['Take the evening off', 'No cooking and no cleaning today. Let others do it.'],
+    ],
+    say: 'I stand on the shoulders of strong women.',
+    tonight: 'Send a voice message to a woman who changed your life.',
+  },
+  {
+    id: 'day-girls-night',
+    title: 'Things to do on a girls’ night',
+    why: 'Pyjamas, snacks and honest talk. It is cheaper than a spa and just as good.',
+    tips: [
+      ['Keep it easy', 'Everyone brings one snack. Nobody cleans before and everybody helps after.'],
+      [
+        'Do your skin together',
+        'Face masks, nail polish and a silly photo. Test new products on your arm first.',
+      ],
+      ['Swap clothes', 'Each brings three things she no longer wears. New wardrobe, no money.'],
+      ['Ask better questions', '“What are you proud of this year?” or “What do you need more of?”'],
+      ['Make a playlist', 'Every friend adds five songs. Dance to at least two.'],
+      ['Get home safely', 'Sleep over, or send “I am home” before bed.'],
+    ],
+    say: 'My friends are my favourite medicine.',
+    tonight: 'Send “Pyjama night?” with two dates to your group chat.',
+  },
+  {
+    id: 'day-rainy',
+    title: 'Things to do on a rainy Sunday',
+    why: 'The rain gives you permission to stay in. Take it.',
+    tips: [
+      ['Make something hot', 'Ginger tea, cocoa or a big pot of soup that also feeds you on Monday.'],
+      ['Read by the window', 'Twenty pages and a blanket. The phone can stay in the other room.'],
+      ['Take a long, warm bath', 'Or a slow shower, then lotion and clean pyjamas.'],
+      ['Tidy one drawer', 'Only one. Play music and stop when it is done.'],
+      ['Watch or make something', 'An old film, a drawing, a cake that may fail.'],
+      ['Prepare a soft Monday', 'Choose your clothes, pack your bag and go to bed early.'],
+    ],
+    say: 'Slow days are part of a good life.',
+    tonight: 'Put a book, a blanket and a mug in one cosy place.',
+  },
+  {
+    id: 'day-summer',
+    title: 'Things to do in summer',
+    why: 'Sun, sea and lighter clothes. Plan a little, then leave room for surprises.',
+    tips: [
+      [
+        'Take a small trip',
+        'Two days by the sea or in the mountains is enough. Share your plan with someone.',
+      ],
+      ['Protect your skin', 'SPF 50, a hat, shade at noon, and sunscreen again every two hours.'],
+      ['Try one new thing', 'Paddle board, a pottery class or the night market in the next town.'],
+      ['Wear the swimsuit', 'Every body is a beach body. The sea does not check.'],
+      ['Drink more water', 'Carry a bottle and eat watermelon. Leave the sun if you feel dizzy.'],
+      ['Do nothing for one afternoon', 'A hammock, a book, and no photos to post.'],
+    ],
+    say: 'I let the sun in.',
+    tonight: 'Choose one weekend and one place, and message a friend about it.',
+    care: 'Strong headache, vomiting or confusion after heat is an emergency. Move into the shade, cool the body and call for medical help.',
+  },
+]);

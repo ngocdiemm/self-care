@@ -28,6 +28,7 @@
 .skin { --light: var(--champagne); }
 .body { --light: var(--aqua); }
 .physical { --light: var(--coral); }
+.days { --light: #c8f08f; }
 .saved { --light: var(--lilac); }
 
 /* The sky of a place, see art/places.js */
@@ -41,6 +42,10 @@
 .at-sea { --sky-0: #0d1f55; --sky-1: #1c5ba6; --sky-2: #35aebf; --sky-3: #d6b4f5; }
 .at-park { --sky-0: #2f3ca0; --sky-1: #5a68cf; --sky-2: #f7a0c0; --sky-3: #ffe0a6; }
 .at-kitchen { --sky-0: #2a1c60; --sky-1: #6a3f94; --sky-2: #d0708f; --sky-3: #f5a98c; }
+.at-picnic { --sky-0: #2a3f9c; --sky-1: #4f86d6; --sky-2: #a9c8f5; --sky-3: #ffe3c4; }
+.at-office { --sky-0: #243a78; --sky-1: #4a74b8; --sky-2: #a8a4dc; --sky-3: #ffcfc0; }
+.at-family { --sky-0: #3a1c50; --sky-1: #8a3f6b; --sky-2: #e07f73; --sky-3: #ffc08a; }
+.at-square { --sky-0: #1c1048; --sky-1: #4a1f70; --sky-2: #a8356f; --sky-3: #ff8f7a; }
 
 /* Rhinestone and bulb colours */
 .g0 { --gem: var(--rose); }

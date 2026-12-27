@@ -1,4 +1,4 @@
-/* The skyline: four towers by a river, a bridge of lights and a busy street.
+/* The skyline: five towers by a river, a bridge of lights and a busy street.
    Every guide is a window of its tower, lit when it has been read. */
 const GROUND = 432;
 const STREET = 494;
@@ -26,24 +26,32 @@ const farBuildings = (seed, ground, minHeight, maxHeight, className) => {
 
 /* x, width and height of each tower, columns of windows, and its roof (drawn from the top left corner) */
 const TOWERS = {
-  skin: { x: 556, width: 112, height: 196, columns: 2, roof: 'M0 0a56 46 0 0 1 112 0Z', signY: -58 },
+  skin: { x: 554, width: 94, height: 196, columns: 2, roof: 'M0 0a47 42 0 0 1 94 0Z', signY: -54 },
   mental: {
-    x: 688,
-    width: 154,
+    x: 660,
+    width: 138,
     height: 318,
     columns: 5,
-    roof: 'M22 0V-16H50V-30H72L77 -66L82 -30H104V-16H132V0Z',
+    roof: 'M18 0V-16H44V-30H64L69 -66L74 -30H94V-16H120V0Z',
     signY: -72,
   },
   body: {
-    x: 862,
-    width: 112,
+    x: 810,
+    width: 94,
     height: 236,
     columns: 2,
-    roof: 'M14 0V-14H98V0ZM30 -14V-26H82V-14Z',
+    roof: 'M12 0V-14H82V0ZM26 -14V-26H68V-14Z',
     signY: -36,
   },
-  physical: { x: 994, width: 118, height: 172, columns: 2, roof: 'M0 0V-12L118 -44V0Z', signY: -52 },
+  days: {
+    x: 916,
+    width: 92,
+    height: 194,
+    columns: 2,
+    roof: 'M-9 0Q12 -4 18 -20H74Q80 -4 101 0ZM10 -20Q28 -24 34 -40H58Q64 -24 82 -20Z',
+    signY: -50,
+  },
+  physical: { x: 1020, width: 94, height: 158, columns: 2, roof: 'M0 0V-12L94 -40V0Z', signY: -48 },
 };
 
 const windowsOf = (district, { width, height, columns }) => {
@@ -123,6 +131,16 @@ const balloon = (x, y, scale) =>
     '<path fill="#ff7fb2" d="M0 0Q-42 -34 -42 -62A42 42 0 0 1 42 -62Q42 -34 0 0Z"/><path fill="#ffdf9e" d="M0 0Q-18 -34 -18 -62A18 42 0 0 1 18 -62Q18 -34 0 0Z"/><path fill="none" stroke="#fff6ee" stroke-width="2" d="M-8 -6L-7 14M8 -6L7 14"/><path fill="#a8643f" d="M-10 14H10L8 28H-8Z"/>',
     scale,
   );
+const firework = (x, y, r) =>
+  at(
+    x,
+    y,
+    `<g class="b${Math.round(x) % 3}">${Array.from({ length: 12 }, (_, i) => {
+      const [dx, dy] = [Math.cos((i * Math.PI) / 6), Math.sin((i * Math.PI) / 6)];
+      const colour = ['#ffdf9e', '#ff9fc6', '#8feae2'][i % 3];
+      return `<path stroke="${colour}" stroke-width="4" stroke-linecap="round" d="M${(dx * r * 0.4).toFixed(1)} ${(dy * r * 0.4).toFixed(1)}L${(dx * r * 0.8).toFixed(1)} ${(dy * r * 0.8).toFixed(1)}"/><circle cx="${(dx * r).toFixed(1)}" cy="${(dy * r).toFixed(1)}" r="3.500" fill="${colour}"/>`;
+    }).join('')}</g>`,
+  );
 const disc = (className, y, r) =>
   `<circle class="${className}-glow" cx="506" cy="${y}" r="${r * 2}"/><circle class="${className}" cx="506" cy="${y}" r="${r}"/>`;
 const HEAVENS = {
@@ -136,6 +154,10 @@ const HEAVENS = {
   sea: '<circle class="moon-glow" cx="506" cy="84" r="52"/><path class="moon" d="M514 54A31 31 0 1 0 536 98 27 27 0 0 1 514 54Z"/>',
   park: disc('sun', 96, 30) + balloon(590, 130, 0.55) + balloon(1150, 120, 0.7),
   kitchen: disc('moon', 84, 27),
+  picnic: disc('sun', 110, 34) + balloon(590, 130, 0.55),
+  office: disc('sun', 150, 34),
+  family: disc('moon', 84, 30),
+  square: disc('moon', 80, 30) + firework(420, 130, 46) + firework(612, 70, 34) + firework(1090, 110, 50),
 };
 
 const cityHtml = (place) => `<div class="city"><div class="beam one"></div><div class="beam two"></div>

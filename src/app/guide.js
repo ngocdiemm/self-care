@@ -18,7 +18,7 @@ const showGuide = (guide) => {
     <h1 tabindex="-1">${title}</h1><p class="why">${why}</p>
     <div class="columns"><ul class="tips">${tips.map(([name, text]) => `<li><h2>${name}</h2><p>${text}</p></li>`).join('')}</ul>
       <aside><div class="say">${sparkle()}<small>Say it to yourself</small><q>${say}</q></div>
-        <div class="tonight"><small>Try it tonight</small><p>${tonight}</p></div></aside></div>
+        <div class="tonight"><small>${district.action || 'Try it tonight'}</small><p>${tonight}</p></div></aside></div>
     ${care ? `<p class="care"><b>Get help when you need it.</b> ${care}</p>` : ''}
     <div class="actions">${litButton(guide)}${savedButton(guide)}<a class="button next" href="#${next.id}"><small>Next</small>${next.title}</a></div></main>${storyHtml(id)}`;
   scrollTo(0, 0);

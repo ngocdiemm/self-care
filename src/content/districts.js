@@ -1,9 +1,9 @@
-/* The four districts of the city. Each one is a building in the skyline. */
+/* The five districts of the city. Each one is a building in the skyline. */
 defineDistrict({
   id: 'mental',
   title: 'Mental care',
   sign: 'MIND',
-  blurb: 'Know yourself, protect your peace, and handle the hard days.',
+  blurb: 'Feel good with yourself and with the people in your life.',
 });
 defineDistrict({
   id: 'skin',
@@ -22,4 +22,11 @@ defineDistrict({
   title: 'Physical care',
   sign: 'MOVE',
   blurb: 'Move, eat, sleep and rest, so you have energy for your own life.',
+});
+defineDistrict({
+  id: 'days',
+  title: 'Special days',
+  sign: 'JOY',
+  blurb: 'Things to do on holidays, birthdays and slow Sundays.',
+  action: 'Start with this',
 });

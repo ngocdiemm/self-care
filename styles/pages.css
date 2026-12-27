@@ -1,6 +1,6 @@
 /* District tabs */
 .districts { position: sticky; top: 0; z-index: 2; background: #241a66; border-bottom: 2px solid var(--light); }
-.districts .wrap { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; padding-block: 10px; }
+.districts .wrap { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; padding-block: 10px; }
 .districts button { display: grid; padding: 8px 14px; border: 0; border-radius: 16px; background: none; text-align: left; line-height: 1.2; }
 .districts small { color: var(--text-soft); }
 .districts button:hover { background: var(--tower); }
@@ -68,7 +68,7 @@
 }
 @media (max-width: 640px) {
   .districts .wrap { gap: 2px; width: calc(100% - 12px); }
-  .districts button { padding: 8px 4px; text-align: center; font-size: 15px; }
+  .districts button { padding: 8px 2px; text-align: center; font-size: 14px; }
   .districts small { display: none; }
   .panel-head h2 { font-size: 30px; }
   .groups { width: 100%; }
@@ -79,4 +79,8 @@
   .columns { gap: 10px; }
   .why { font-size: 18px; }
   .next { margin-left: 0; }
+}
+@media (max-width: 360px) {
+  .districts button { font-size: 12px; }
+  .groups button { padding: 8px 2px; font-size: 14px; }
 }

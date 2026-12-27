@@ -1,5 +1,6 @@
-/* Ten places in the city, one for every topic. Each has its sky, its people and what floats in the air.
-   scene: the drawing, actor: [who, x, ground, scale], drift: what floats. The colours are in theme.css. */
+/* The places of the city, one for every topic. Each has its sky, its people and what floats in the air.
+   scene: the drawing, actor: [who, x, ground, scale] or cast: people from cast.js, drift: what floats.
+   The colours are in theme.css. */
 const PLACES = {
   room: { scene: roomHtml, actor: ['study', 628, 326, 1.08], drift: 'glow' },
   sea: { scene: seaHtml, actor: ['recital', 652, 312, 1], drift: 'note' },
@@ -10,21 +11,27 @@ const PLACES = {
   studio: { scene: studioHtml, actor: ['yoga', 690, 302, 1.05], drift: 'glow' },
   park: { scene: parkHtml, actor: ['runners', 664, 322, 1], drift: 'balloon' },
   roof: { scene: roofHtml, actor: ['date', 648, 308, 1], drift: 'glow' },
+  picnic: { scene: picnicHtml, cast: picnicCast, drift: 'petal' },
+  office: { scene: officeHtml, cast: officeCast, drift: 'glow' },
+  family: { scene: familyHtml, cast: familyCast, drift: 'love' },
+  square: { scene: squareHtml, cast: squareCast, drift: 'snow' },
   ride: { scene: rideHtml, actor: ['bike', 700, 318, 1.05], drift: 'petal' },
 };
 
 /* No place is used twice. */
 const PLACE_OF_TAB = {
-  mental: ['room', 'sea', 'kitchen'],
+  mental: ['room', 'picnic', 'sea', 'office', 'family'],
   skin: ['cinema', 'vanity'],
   body: ['winter', 'studio'],
   physical: ['park', 'roof'],
+  days: ['square', 'kitchen'],
   saved: ['ride'],
 };
 const placeOf = (tab, group = 0) => PLACE_OF_TAB[tab][group];
 
 const placeHtml = (place) => {
-  const { scene, actor } = PLACES[place];
+  const { scene, actor, cast } = PLACES[place];
+  if (cast) return pictureHtml(scene, cast);
   const [name, x, y, scale] = actor;
   return `<div class="street"><svg aria-hidden="true" viewBox="0 0 1200 ${PLACE_HEIGHT}">${scene()}</svg>${actorHtml(name, x, y, scale, PLACE_HEIGHT)}</div>`;
 };
