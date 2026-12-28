@@ -8,7 +8,7 @@ Web self-care cho phụ nữ tự tin, hiện đại, bằng tiếng Anh, tiến
 | Money | Money | 4 |
 | Skin care | Everyday skin, Skin worries | 10 |
 | Body care | Fresh and soft, At home in your body, Fashion | 19 |
-| Physical care | Move, Full body, Eat, sleep, rest | 31 |
+| Physical care | Move, Full body, Eat, sleep, rest, Ways of eating | 38 |
 | Special days | Holidays, Little celebrations, Trips (Guangzhou, Japan) | 21 |
 
 Mỗi bài có 4 đến 6 lời khuyên, một câu để tự nói với mình và một việc nhỏ để làm trong tối nay. Bài có thể lưu lại ở tab **Saved**. Ô cửa đã sáng và bài đã lưu chỉ nằm trong trình duyệt.

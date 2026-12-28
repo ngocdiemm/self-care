@@ -15,6 +15,7 @@ const PLACES = {
   square: { scene: squareHtml, cast: squareCast, drift: 'snow' },
   closet: { scene: closetHtml, cast: closetCast, drift: 'glow' },
   gym: { scene: gymHtml, cast: gymCast, drift: 'glow' },
+  dining: { scene: diningHtml, cast: diningCast, drift: 'glow' },
   library: { scene: libraryHtml, cast: libraryCast, drift: 'note' },
   savings: { scene: savingsHtml, cast: savingsCast, drift: 'glow' },
   guangzhou: { scene: pearlRiver, cast: guangzhouCast, drift: 'glow' },
@@ -28,7 +29,7 @@ const PLACE_OF_TAB = {
   money: ['savings'],
   skin: ['cinema', 'vanity'],
   body: ['winter', 'studio', 'closet'],
-  physical: ['park', 'gym', 'roof'],
+  physical: ['park', 'gym', 'roof', 'dining'],
   days: ['square', 'kitchen', 'guangzhou'],
   saved: ['ride'],
 };

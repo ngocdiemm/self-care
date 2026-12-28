@@ -1,6 +1,17 @@
 /* The words inside the pictures: English: [Vietnamese, Chinese]. A | starts a new line in a speech bubble.
    The pictures themselves are drawn with the English words, see word() in art/shapes/lettering.js. */
 const SCENE_WORDS = {
+  /* ways of eating */
+  fasting: ['nhịn ăn', '轻断食'],
+  keto: ['keto', '生酮'],
+  'more plants': ['ăn nhiều rau', '多吃植物'],
+  'What fits my life?': ['Kiểu nào hợp với mình?', '哪种适合我的生活？'],
+  '12 hours: eat': ['12 tiếng: ăn', '12 小时：吃'],
+  '12 hours: rest': ['12 tiếng: nghỉ', '12 小时：休息'],
+  'Where is the rice?': ['Cơm đâu rồi?', '米饭呢？'],
+  'Half sugar, please!': ['Cho mình nửa đường!', '请给我半糖！'],
+  'Meatless Monday': ['Thứ Hai ăn chay', '星期一吃素'],
+  'We eat together.|No counting.': ['Mình ăn cùng nhau.|Không đếm gì cả.', '我们一起吃。|什么都不算。'],
   /* study and money */
   'pictures first': ['hình trước', '先看图'],
   'then the story': ['rồi tới nội dung', '再看内容'],

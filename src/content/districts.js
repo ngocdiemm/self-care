@@ -130,6 +130,7 @@ defineDistrict({
       ],
     },
     { id: 'rest', title: ['Eat, sleep, rest', 'Ăn, ngủ, nghỉ', '吃、睡、休息'] },
+    { id: 'eating', title: ['Ways of eating', 'Các kiểu ăn', '饮食方式'] },
   ],
 });
 defineDistrict({
