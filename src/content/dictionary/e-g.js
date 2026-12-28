@@ -117,6 +117,7 @@ defineWords([
   ['feed', 'nuôi dưỡng; cho ăn; bảng tin', '喂养 (wèiyǎng); 滋养; 动态（社交媒体）'],
   ['feedback', 'phản hồi; góp ý', '反馈 (fǎnkuì); 意见'],
   ['feel', 'cảm thấy; cảm nhận', '感到 (gǎndào); 感觉; 觉得'],
+  ['feel free', 'cứ tự nhiên; cứ thoải mái', '请随意 (qǐng suíyì)'],
   ['feel like', 'cảm thấy như; có hứng', '感觉像 (gǎnjué xiàng); 想要'],
   ['feeling', 'cảm giác; cảm xúc', '感觉 (gǎnjué); 感受; 情绪'],
   ['feet', 'bàn chân; đôi chân', '脚 (jiǎo); 双脚'],

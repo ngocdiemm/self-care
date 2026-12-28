@@ -289,6 +289,7 @@ defineWords([
   ['long', 'dài; lâu', '长 (cháng); 久'],
   ['look', 'nhìn; trông có vẻ; vẻ ngoài; trông', '看 (kàn); 看起来; 外表; 样子'],
   ['look after', 'chăm sóc; trông nom', '照顾 (zhàogù); 照料'],
+  ['look around', 'tham quan; ngắm quanh', '参观 (cānguān); 四处看看'],
   ['look back', 'nhìn lại', '回顾 (huígù); 回头看'],
   ['look for', 'tìm; tìm kiếm', '寻找 (xúnzhǎo); 找'],
   ['look like', 'trông giống; trông như', '看起来像 (kàn qǐlái xiàng)'],

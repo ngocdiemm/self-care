@@ -64,12 +64,33 @@ const camellias = `<path fill="#2f8f86" d="M-52 0Q-60 -30 -32 -34 -22 -54 2 -46 
     `<circle cx="${x}" cy="${y}" r="8" fill="${i % 2 ? '#ff8fbd' : '#f0506e'}"/><circle cx="${x}" cy="${y}" r="3" fill="#ffe08a"/>`,
 )}`;
 
-const flowers = [0, 14, 28, 42, 56]
-  .map(
-    (x, i) =>
-      `<path stroke="#57c9a0" stroke-width="3" d="M${x} 0V-14"/><circle class="g${i % 5}" cx="${x}" cy="-18" r="6"/>`,
-  )
-  .join('');
+/* Tulips: they stand at 0 0, and the petals open 34 above it. */
+const TULIP_COLOURS = ['#ff7fae', '#ffd166', '#ff6b6b', '#c9a7ff', '#fff3ea'];
+
+const tulip = (colour) =>
+  `<path fill="none" stroke="#4fae84" stroke-width="2.6" stroke-linecap="round" d="M0 0V-26"/><path fill="#4fae84" d="M0 0Q-11 -7 -9 -22 -1 -13 0 0ZM0 0Q10 -5 10 -17 2 -11 0 0Z"/><path fill="${darker(colour, 0.84)}" d="M-5 -28Q-5 -40 0 -45 5 -40 5 -28Z"/><path fill="${colour}" d="M0 -24C-9 -24 -11 -33 -8 -43 -3 -40 0 -35 0 -30 0 -35 3 -40 8 -43 11 -33 9 -24 0 -24Z"/>`;
+
+const flowers = many([0, 15, 30, 45, 60], (x) => {
+  const i = x / 15;
+  return at(x, 0, tulip(TULIP_COLOURS[i]), i % 2 ? 0.74 : 0.86);
+});
+
+/** Rows of tulips on a green hill, for the foot of the page. The back row is smaller. */
+const tulipField = (width) => {
+  const random = seededRandom(41);
+  const row = (y, gap, scale) => {
+    let html = '';
+    for (let x = 0, i = 0; x < width; x += gap * (0.8 + random() * 0.4), i++)
+      html += at(
+        x.toFixed(),
+        (y + random() * 6).toFixed(),
+        `<g${i % 3 ? '' : ' class="slow-sway"'}>${tulip(TULIP_COLOURS[Math.floor(random() * 5)])}</g>`,
+        (scale * (0.88 + random() * 0.24)).toFixed(2),
+      );
+    return html;
+  };
+  return `<path fill="#256b66" d="M0 58H${width}V120H0Z"/>${row(62, 26, 0.85)}<path fill="#2f8f76" d="M0 88H${width}V120H0Z"/>${row(94, 38, 1.35)}`;
+};
 
 const roses = `<path fill="#2f8f76" d="M-44 0Q-52 -26 -28 -30 -18 -48 4 -40 28 -48 32 -28 52 -24 44 0Z"/>${many(
   [

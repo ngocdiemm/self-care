@@ -26,6 +26,7 @@ const promenade = () => {
     .map((x, i) => lightString(lamps[i], STREET - 78, x, STREET - 78, 20))
     .join('')}
     ${lamps.map((x) => at(x, STREET + 4, lamp(84))).join('')}
+    ${many([-330, -120, 86, 232, 326, 420, 556, 640, 776, 860, 996, 1080, 1206, 1420], (x) => at(x, STREET + 5, flowers, 0.62))}
     ${[
       [-270, 'pink'],
       [-50, 'gold'],

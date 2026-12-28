@@ -13,6 +13,8 @@ Web self-care cho phụ nữ tự tin, hiện đại, bằng tiếng Anh, tiến
 
 Mỗi bài có 4 đến 6 lời khuyên, một câu để tự nói với mình và một việc nhỏ để làm trong tối nay. Bài có thể lưu lại ở tab **Saved**. Ô cửa đã sáng và bài đã lưu chỉ nằm trong trình duyệt.
 
+Cuối mỗi trang có footer (`src/app/footer.js`): trang do Natalie làm cho Natalie, ai ghé qua là khách tham quan, bên dưới là một luống tulip.
+
 Bấm vào bong bóng trên đầu nhân vật để trò chuyện với Natalie, Vilect, Sherry, Cheryl hoặc chú mèo Meow. Mỗi nhân vật có lời thoại riêng ở từng nhóm bài, ở tab Saved và ở trang nhật ký; khi mở một bài thì họ nói về chính bài đó. Lời thoại soạn sẵn trong `src/content/talk`, không có gì được gửi đi.
 
 ## Nhật ký và đăng nhập

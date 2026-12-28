@@ -14,6 +14,7 @@ const renderPage = (isNew = false) => {
   if (isJournal) showJournal(isNew);
   else if (guide) showGuide(guide);
   else showHome();
+  renderFooter();
 };
 
 const openRoute = () => {
