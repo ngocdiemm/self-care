@@ -12,10 +12,10 @@ const TOWERS = {
     roof: 'M18 0V-16H44V-30H64L69 -66L74 -30H94V-16H120V0Z',
     signY: -72,
   },
-  grow: {
+  money: {
     x: 767,
     width: 92,
-    height: 262,
+    height: 176,
     columns: 2,
     roof: 'M8 0V-12H84V0ZM20 -12L46 -46 72 -12Z',
     signY: -56,

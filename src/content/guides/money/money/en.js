@@ -1,4 +1,4 @@
-defineGuides('grow', 'money', [
+defineGuides('money', 'money', [
   {
     id: 'build-money-calm',
     title: 'How to build calm around money',

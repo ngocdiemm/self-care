@@ -4,30 +4,28 @@ defineDistrict({
   title: ['Mental care', 'Chăm sóc tâm hồn', '心灵呵护'],
   sign: ['MIND', 'TÂM', '心灵'],
   blurb: [
-    'Feel good with yourself and with the people in your life.',
-    'Thấy nhẹ lòng với chính mình và với những người quanh bạn.',
-    '与自己、与身边的人好好相处。',
+    'Feel good with yourself, with the people in your life and at work.',
+    'Thấy nhẹ lòng với chính mình, với những người quanh bạn và với công việc.',
+    '与自己、与身边的人、与工作好好相处。',
   ],
   groups: [
     { id: 'yourself', title: ['Yourself', 'Bản thân', '自己'] },
     { id: 'friendship', title: ['Friendship', 'Tình bạn', '友情'] },
     { id: 'love', title: ['Love', 'Tình yêu', '爱情'] },
+    { id: 'work', title: ['Work', 'Công việc', '工作'] },
     { id: 'family', title: ['Family', 'Gia đình', '家庭'] },
   ],
 });
 defineDistrict({
-  id: 'grow',
-  title: ['Study, work, money', 'Học, làm, tiền bạc', '学习、工作、金钱'],
-  sign: ['GROW', 'HỌC', '成长'],
+  id: 'money',
+  title: ['Money', 'Tiền bạc', '金钱'],
+  sign: ['MONEY', 'TIỀN', '金钱'],
   blurb: [
-    'Study and work with a calmer mind, and look after your own money.',
-    'Học và làm với cái đầu nhẹ hơn, và tự lo được tiền của mình.',
-    '更从容地学习和工作，照顾好自己的钱。',
+    'Look after your own money, calmly and one step at a time.',
+    'Tự lo tiền của mình, bình tĩnh và từng bước một.',
+    '从容地、一步一步地照顾好自己的钱。',
   ],
-  groups: [
-    { id: 'study-work', title: ['Study and work', 'Học tập, công việc', '学习与工作'] },
-    { id: 'money', title: ['Money', 'Tiền bạc', '金钱'] },
-  ],
+  groups: [{ id: 'money', title: ['Money', 'Tiền bạc', '金钱'] }],
 });
 defineDistrict({
   id: 'skin',

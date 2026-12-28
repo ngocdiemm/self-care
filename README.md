@@ -4,8 +4,8 @@ Web self-care cho phụ nữ tự tin, hiện đại, bằng tiếng Anh, tiến
 
 | Chủ đề | Nhóm bài | Số bài |
 | --- | --- | --- |
-| Mental care | Yourself, Friendship, Love, Family | 34 |
-| Study, work, money | Study and work, Money | 17 |
+| Mental care | Yourself, Friendship, Love, Work (gồm cả học tập), Family | 47 |
+| Money | Money | 4 |
 | Skin care | Everyday skin, Skin worries | 10 |
 | Body care | Fresh and soft, At home in your body, Fashion | 19 |
 | Physical care | Move, Full body, Eat, sleep, rest | 31 |

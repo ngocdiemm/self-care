@@ -23,8 +23,9 @@ const navHtml = () => {
   return `<nav class="districts"><div class="wrap" role="tablist" aria-label="${say(UI.districts)}">${tabs.join('')}${saved}</div></nav>`;
 };
 
+/** A district with one group needs no second row of tabs. */
 const groupTabsHtml = (district, open) =>
-  `<div class="groups" role="tablist" aria-label="${say(UI.topics)}">${district.groups.map((group) => tabHtml('group', group.index, group === open, say(group.title))).join('')}</div>`;
+  district.groups.length < 2 ? '' : `<div class="groups" role="tablist" aria-label="${say(UI.topics)}">${district.groups.map((group) => tabHtml('group', group.index, group === open, say(group.title))).join('')}</div>`;
 
 const partTabsHtml = (group, open) =>
   `<div class="parts" role="tablist" aria-label="${say(group.title)}">${group.parts.map((part) => tabHtml('part', part.index, part === open, `<i>${part.index + 1}</i><span>${say(part.title)}</span>`)).join('')}</div>

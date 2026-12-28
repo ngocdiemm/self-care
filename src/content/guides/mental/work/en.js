@@ -1,4 +1,4 @@
-defineGuides('grow', 'study-work', [
+defineGuides('mental', 'work', [
   {
     id: 'be-focused',
     title: 'How to focus deeply at work',

@@ -22,8 +22,8 @@ const PLACES = {
 
 /* No place is used twice. */
 const PLACE_OF_TAB = {
-  mental: ['room', 'picnic', 'sea', 'family'],
-  grow: ['library', 'savings'],
+  mental: ['room', 'picnic', 'sea', 'library', 'family'],
+  money: ['savings'],
   skin: ['cinema', 'vanity'],
   body: ['winter', 'studio', 'closet'],
   physical: ['park', 'gym', 'roof'],
