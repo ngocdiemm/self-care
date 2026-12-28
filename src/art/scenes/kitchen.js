@@ -54,7 +54,7 @@ const kitchenHtml =
     ([x, things]) => at(x, 88, kitchenShelf(things)),
   )}
   ${nextRoom(96, 240, { base: 262, things: [[124, 250, tableForTwo(5, 1, '#ffd3c0'), 1.05]] })}
-  ${at(590, 190, soupPot, 0.8)}${at(430, 190, smallPlant, 1.1)}${at(1010, 190, smallPlant, 1.1)}${at(1250, 190, soupPot, 0.9)}${at(1072, 268, fridge, 0.94)}${at(-30, 272, fridge)}
+  ${at(590, 190, soupPot, 0.8)}${at(430, 190, smallPlant, 1.1)}${at(1020, 191, tulipVase('#fff'), 0.88)}${at(1250, 190, soupPot, 0.9)}${at(1072, 268, fridge, 0.94)}${at(-30, 272, fridge)}
   ${rugAt(790, 322, 300, '#fff0e4')}
   ${lightString(-420, 14, 96, 14, 26)}${lightString(336, 14, 700, 14, 26)}${lightString(980, 14, 1560, 14, 26)}${many([430, 1010, 1400], (x) => at(x, 0, pendantLamp(24), 0.7))}${many([520, 940, 1300, -120], (x) => at(x, -6, pendantLamp(30), 1.35))}
   ${at(-90, 380, pottedPlant, 2.2)}`;

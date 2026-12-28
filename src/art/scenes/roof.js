@@ -19,4 +19,4 @@ const roofHtml =
     [190, 272, tableForTwo(0, 1, '#8f7fe0'), 0.92],
     [20, 262, pottedPlant, 1.3],
   ])}
-  ${rugAt(790, 314, 260, '#ffd9c6')}${at(1010, 312, telescope, 1.1)}${at(390, 322, cat, 1.1)}${many([580, 500, 1130], (x) => at(x, 330, flowers, 1.2))}${at(-40, 386, pottedPlant, 2.2)}${at(1290, 380, pottedPlant, 2.3)}`;
+  ${rugAt(790, 314, 260, '#ffd9c6')}${at(1010, 312, telescope, 1.1)}${at(390, 322, cat, 1.1)}${at(600, 312, `<g transform="rotate(-68)">${tulipBouquet()}</g>`, 0.85)}${at(-40, 386, pottedPlant, 2.2)}${at(1290, 380, pottedPlant, 2.3)}`;

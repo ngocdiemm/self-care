@@ -267,6 +267,7 @@ defineWords([
   ['disappoint', 'làm thất vọng', '让人失望 (ràng rén shīwàng)'],
   ['discharge', 'dịch tiết; khí hư', '分泌物 (fēnmìwù); 白带'],
   ['discipline', 'kỷ luật; tính kỷ luật', '自律 (zìlǜ); 纪律'],
+  ['disclaimer', 'lưu ý; tuyên bố miễn trừ', '免责声明 (miǎnzé shēngmíng)'],
   ['discomfort', 'sự khó chịu', '不适 (búshì); 不舒服'],
   ['discuss', 'thảo luận; bàn bạc', '讨论 (tǎolùn); 商量'],
   ['dish', 'món ăn; cái đĩa', '菜 (cài); 菜肴; 盘子'],

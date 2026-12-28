@@ -39,7 +39,7 @@ const park = ({
     [1080, 226, lamp(170), 2],
     ...life.flatMap((name) => ON_THE_LAWN[name]()),
   ])}
-  ${at(-70, 376, parkTree(trees[0]), 3)}${at(1330, 378, parkTree(trees[1]), 3.1)}${many([80, 230, 1110, 1230], (x, i) => at(x, 330 + (i % 2) * 5, flowers, 1.25))}${extra}`;
+  ${at(-70, 376, parkTree(trees[0]), 3)}${at(1330, 378, parkTree(trees[1]), 3.1)}${many([130, 1120, 1250], (x, i) => at(x, 330 + (i % 2) * 5, tulipsInGrass, 0.9))}${extra}`;
 
 /** A shop at the side of a square. It stands at depth d; its side wall runs away from us. */
 const shop = (d, edge, colour, stripe) => {

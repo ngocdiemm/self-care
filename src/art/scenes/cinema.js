@@ -19,7 +19,7 @@ const cinemaHtml = () => {
   ${byRoomDepth([
     [178, 250, pottedPlant, 1.2],
     [1160, 254, pottedPlant, 1.3],
-    [330, 262, `${table(190, '#a8646f', 60)}${at(20, -60, openBook, 0.9)}${at(120, -72, mug)}`, 1],
+    [330, 262, `${table(190, '#a8646f', 60)}${at(20, -60, openBook, 0.9)}${at(120, -72, mug)}${at(84, -59, tulipVase('#ffd9c6'), 0.75)}`, 1],
   ])}
   ${rugAt(800, 314, 340, '#f3d9c6')}
   ${at(1010, 266, fireplace, 0.98)}${at(900, 14, film)}

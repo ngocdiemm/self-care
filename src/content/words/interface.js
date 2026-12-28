@@ -55,11 +55,16 @@ const UI = {
     'Từ này chưa có trong từ điển nhỏ, nhưng đây là cả câu.',
     '小词典里还没有这个词，不过这里有整句话。',
   ],
-  madeBy: ['Made by Natalie, for Natalie', 'Natalie làm ra, dành cho Natalie', '由 Natalie 制作，写给 Natalie'],
+  hello: ['Hello, I am Natalie', 'Xin chào, mình là Natalie', '你好，我是 Natalie'],
   guests: [
-    'Everyone can see this city, but everything in it was written for Natalie. You are a guest here, so feel free to look around.',
-    'Ai cũng có thể ghé thành phố này, nhưng mọi nội dung ở đây vốn được viết cho Natalie. Bạn là khách, cứ thoải mái tham quan nhé.',
-    '每个人都能看到这座城市，不过这里的内容都是写给 Natalie 的。你是这里的客人，请随意参观。',
+    'This website is made by me and intended only for me. I am happy that you found it by chance. You are welcome here as a guest, so feel free to look around.',
+    'Trang web này do mình làm và chỉ dành cho riêng mình. Mình rất vui vì bạn đã tình cờ thấy nó. Bạn được chào đón ở đây như một vị khách, cứ thoải mái tham quan nhé.',
+    '这个网站是我做的，也只是为我自己做的。你偶然发现了它，我很高兴。欢迎你来做客，请随意参观。',
+  ],
+  disclaimer: [
+    'Disclaimer: please do not assume that the information and lessons here are good or right for everyone.',
+    'Lưu ý: xin đừng cho rằng thông tin và bài học ở đây là tốt hay phù hợp với tất cả mọi người.',
+    '免责声明：请不要认为这里的信息和课程对每个人都好、都适合。',
   ],
   pickHint: [
     'Select any word to see it in the other two languages.',

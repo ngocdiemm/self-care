@@ -19,6 +19,7 @@ const picnicCast = () => [
   ),
   at(764, 326, plateOf(['#e8566f', '#ffd166', '#8fe0b8', '#ff9a4d']), 0.9),
   at(912, 328, birthdayCake, 0.5),
+  at(656, 314, `<g transform="rotate(-72)">${tulipBouquet('#ffe6b8')}</g>`, 0.68),
   pet(1082, 326),
   heart(764, 100, 1.5),
   heart(912, 90, 1.1, '#ffd166'),

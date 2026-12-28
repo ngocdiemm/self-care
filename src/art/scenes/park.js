@@ -66,4 +66,4 @@ const parkHtml =
     [62, 252, picnicPair(), 1.75],
   ])}
   ${at(-150, 372, parkTree('violet'), 3)}${at(1440, 376, parkTree('pink'), 3.1)}
-  ${many([-60, 250, 420, 960, 1130, 1260], (x, i) => at(x, 332 + (i % 2) * 5, flowers, 1.35))}`;
+  ${many([-60, 270, 1000, 1240], (x, i) => at(x, 334 + (i % 2) * 4, tulipsInGrass, 0.9))}`;

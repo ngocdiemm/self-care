@@ -33,5 +33,5 @@ const libraryCast = () => [
   at(800, BASE - 92, laptop, 1.1),
   at(944, BASE - 92, papers),
   at(616, BASE - 92, at(0, -12, mug)),
-  at(1062, BASE - 92, potOf('#ffd166', 16), 0.7),
+  at(1066, BASE - 91, tulipVase(), 0.95),
 ];

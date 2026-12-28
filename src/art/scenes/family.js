@@ -43,7 +43,7 @@ const familyCast = () => [
     BASE - 46,
   ),
   sit(984, { ...mum, face: 'happy', top: ['knit', '#8fd0c0'], bottom: '#a8708c', tilt: -5 }, 0.98, BASE - 46),
-  child(1088, { top: ['tee', '#ffb84d'], bottom: ['skirt', '#ff7fa8'], l: ['up'], r: ['hip'] }, 0.66),
+  child(1088, { top: ['tee', '#ffb84d'], bottom: ['skirt', '#ff7fa8'], l: ['up'], r: ['hold', at(2, 20, tulipBouquet(), 0.8)] }, 0.66),
   stand(604, {
     ...dad,
     face: 'happy',

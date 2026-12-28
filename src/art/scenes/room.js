@@ -37,6 +37,6 @@ const roomHtml = () =>
   ${at(300, 262, bookcase, 0.94)}${at(-400, 262, bookcase, 0.94)}
   <g class="fairy">${lightString(546, 12, 840, 12, 20)}${lightString(840, 12, 1140, 12, 20)}${lightString(290, 12, 546, 12, 26)}${lightString(552, 14, 540, 246, 0)}${lightString(1134, 14, 1146, 246, 0)}${lightString(540, 250, 1146, 250, 8)}</g>
   ${rugAt(150, 288, 130, '#6f86c9')}${readingCorner}${at(52, 280, `<path fill="none" stroke="#c98d5e" stroke-width="6" d="M0 0V-170M-20 0H20"/><path fill="#ffd9a0" d="M-34 -170L-20 -214H20L34 -170Z"/><circle cy="-176" r="80" fill="#ffd9a0" opacity=".14"/>`, 0.8)}
-  ${rugAt(800, 318, 340, '#a56c72')}${at(1010, 284, armchair, 0.86)}${at(534, 276, pottedPlant, 0.9)}${at(1190, 280, pottedPlant, 0.95)}
+  ${rugAt(800, 318, 340, '#a56c72')}${at(1010, 284, armchair, 0.86)}${at(572, 296, tulipVase(), 1.2)}${at(1190, 280, pottedPlant, 0.95)}
 
   ${at(1320, 380, pottedPlant, 2.3)}`;

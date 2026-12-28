@@ -22,7 +22,7 @@ const vanityHtml = () => {
     [210, 272, bed('#cdb4ff'), 0.92],
     [172, 252, pottedPlant, 1.1],
     [540, 252, pottedPlant, 1.25],
-    [1080, 250, `${table(120, '#ffc3da', 70)}${at(6, -70, counterBottles, 0.8)}`, 1.05],
+    [1080, 250, `${table(120, '#ffc3da', 70)}${at(34, -69, tulipVase('#e4d6ff'), 1.05)}`, 1.05],
     [1190, 254, pottedPlant, 1.3],
   ])}${rugAt(775, 312, 260, '#fff0f6')}${at(-140, 380, pottedPlant, 2.2)}${at(1290, 376, pottedPlant, 2.3)}`;
 };

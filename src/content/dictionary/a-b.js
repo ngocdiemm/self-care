@@ -319,6 +319,7 @@ defineWords([
   ['buy', 'mua', '买 (mǎi); 购买'],
   ['by', 'bởi; bằng; trước (thời điểm)', '被 (bèi); 通过; 在……之前'],
   ['by accident', 'vô tình; tình cờ', '偶然 (ǒurán); 不小心'],
+  ['by chance', 'tình cờ; ngẫu nhiên', '偶然 (ǒurán); 碰巧'],
   ['by themselves', 'tự chúng; một mình họ', '他们自己 (tāmen zìjǐ); 自动地'],
   ['bye', 'tạm biệt; tạm biệt nhé', '再见 (zàijiàn)'],
   ['ao dai', 'áo dài', '奥黛 (àodài)'],

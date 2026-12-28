@@ -1,12 +1,12 @@
 /* The foot of every page */
-#footer { overflow: hidden; padding-top: 32px; background: var(--water); }
-#footer .wrap { display: flex; align-items: center; gap: 20px; }
-#footer .wrap svg { flex: none; width: 72px; height: 72px; border-radius: 50%; }
+#footer { padding: 32px 0 36px; background: var(--water); }
+#footer .wrap { display: flex; align-items: flex-start; gap: 20px; }
+#footer svg { flex: none; width: 72px; height: 72px; border-radius: 50%; }
 #footer h2 { font-size: 22px; }
-#footer p { max-width: 62ch; margin-top: 4px; color: var(--text-soft); text-wrap: pretty; }
-#footer .field { display: block; position: relative; left: 50%; margin: 12px 0 0 -1300px; }
+#footer p { max-width: 68ch; margin-top: 6px; color: var(--text-soft); text-wrap: pretty; }
+#footer .disclaimer { font-size: 16px; }
 
 @media (max-width: 640px) {
-  #footer .wrap { align-items: flex-start; gap: 14px; }
-  #footer .wrap svg { width: 56px; height: 56px; }
+  #footer .wrap { gap: 14px; }
+  #footer svg { width: 56px; height: 56px; }
 }

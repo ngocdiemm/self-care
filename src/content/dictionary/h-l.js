@@ -140,6 +140,7 @@ defineWords([
   ['instead', 'thay vào đó; thay vì', '而是 (érshì); 代替'],
   ['instead of', 'thay vì', '而不是 (ér bú shì); 代替'],
   ['insult', 'sự xúc phạm; xúc phạm', '侮辱 (wǔrǔ); 辱骂'],
+  ['intended', 'dành cho; có chủ đích', '为…准备的 (wèi … zhǔnbèi de); 打算的'],
   ['interest', 'sự quan tâm; hứng thú; tiền lãi', '兴趣 (xìngqù); 关注; 利息'],
   ['internet', 'mạng; internet', '网络 (wǎngluò); 互联网'],
   ['interruptions', 'sự gián đoạn; việc bị ngắt quãng', '打扰 (dǎrǎo); 中断'],
