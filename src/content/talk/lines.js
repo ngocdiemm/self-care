@@ -5,6 +5,7 @@ const TALK = {
   you: ['You', 'Bạn', '你'],
   read: ['A guide for this', 'Bài đọc cho chuyện này', '适合你的指南'],
   heavy: ['It is too heavy for me', 'Chuyện này quá sức mình', '这对我来说太沉重了'],
+  mood: ['I want to tell you how I feel', 'Mình muốn kể tâm trạng của mình', '我想说说我的心情'],
   stay: ['Just stay with me', 'Chỉ cần ngồi với mình thôi', '陪着我就好'],
   helps: ['That helps a little', 'Mình thấy đỡ hơn chút', '这让我好一点了'],
   again: ['Talk about something else', 'Nói chuyện khác', '聊点别的'],

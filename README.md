@@ -4,8 +4,8 @@ Web self-care cho phụ nữ tự tin, hiện đại, bằng tiếng Anh, tiến
 
 | Chủ đề | Nhóm bài | Số bài |
 | --- | --- | --- |
-| Mental care | Yourself, Friendship, Love, Work, Family | 40 |
-| Study and money | Study and research, Money | 11 |
+| Mental care | Yourself, Friendship, Love, Family | 34 |
+| Study, work, money | Study and work, Money | 17 |
 | Skin care | Everyday skin, Skin worries | 10 |
 | Body care | Fresh and soft, At home in your body, Fashion | 19 |
 | Physical care | Move, Full body, Eat, sleep, rest | 31 |
@@ -13,7 +13,7 @@ Web self-care cho phụ nữ tự tin, hiện đại, bằng tiếng Anh, tiến
 
 Mỗi bài có 4 đến 6 lời khuyên, một câu để tự nói với mình và một việc nhỏ để làm trong tối nay. Bài có thể lưu lại ở tab **Saved**. Ô cửa đã sáng và bài đã lưu chỉ nằm trong trình duyệt.
 
-Bấm vào bong bóng trên đầu nhân vật để trò chuyện với Natalie, Vilect, Sherry, Cheryl hoặc chú mèo Meow. Lời thoại soạn sẵn trong `src/content/talk`, không có gì được gửi đi.
+Bấm vào bong bóng trên đầu nhân vật để trò chuyện với Natalie, Vilect, Sherry, Cheryl hoặc chú mèo Meow. Mỗi nhân vật có lời thoại riêng ở từng nhóm bài, ở tab Saved và ở trang nhật ký; khi mở một bài thì họ nói về chính bài đó. Lời thoại soạn sẵn trong `src/content/talk`, không có gì được gửi đi.
 
 ## Nhật ký và đăng nhập
 
@@ -41,6 +41,10 @@ Nội dung là lời khuyên chung, không thay cho bác sĩ hay chuyên gia tâ
 
 Mở file `index.html`. Không cần cài gì và không cần mạng.
 
+## Đưa lên mạng
+
+GitHub Pages lấy thẳng từ nhánh `main`: mỗi lần push lên `main`, https://ngocdiemm.github.io/self-care/ tự cập nhật sau khoảng một phút.
+
 ## Cấu trúc code
 
 ```
@@ -51,7 +55,8 @@ src/core                  ngôn ngữ, danh sách bài, từ điển, dữ liệ
 src/content
   districts.js            sáu chủ đề và các nhóm bài
   guides/<chủ đề>/<nhóm>  en.js, vi.js, zh.js: bài đọc
-  talk                    nhân vật, tâm trạng, lời thoại
+  talk                    nhân vật, tâm trạng, lời thoại chung
+  talk/chats              lời thoại theo từng nhóm bài: defineChats(<id nhóm>, {<nhân vật>: ...})
   words                   chữ trên nút bấm và chữ trong hình
   dictionary              từ điển, chia theo chữ cái
 src/art
@@ -81,6 +86,8 @@ Nhóm `full-body` chia thành sáu bước theo thứ tự một buổi tập (`
 2. Thêm một `story` cùng `id` trong `src/art/stories`.
 3. Thêm từ mới vào `src/content/dictionary` theo dạng `[tiếng Anh, tiếng Việt, tiếng Trung (pinyin)]`.
 4. Tăng số `?v=` ở mọi link trong `index.html` để trình duyệt tải file mới.
+
+Thêm một nhóm bài mới thì thêm cả `defineChats` cho nhóm đó, đủ năm nhân vật.
 
 Không đổi `id` của bài đã có, vì ô cửa sổ và bài đã lưu được nhớ theo `id`.
 

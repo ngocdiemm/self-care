@@ -6,7 +6,7 @@ document.addEventListener('click', ({ target }) => {
   else if (hit('step')) {
     const step = JSON.parse(hit('step').dataset.step);
     showStep(...step);
-    if (step[0] === 'pet' || step[0] === 'glad') burst($('.friend svg'));
+    if (['pet', 'glad', 'thanks'].includes(step[0])) burst($('.friend svg'));
   } else if (hit('close') || target.id === 'talk' || target.closest('.read')) $('#talk').close();
 });
 

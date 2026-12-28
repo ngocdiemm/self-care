@@ -5,12 +5,12 @@ const PLACES = {
   kitchen: { scene: kitchenHtml, actor: ['cooking', 566, 324, 1], drift: 'love' },
   cinema: { scene: cinemaHtml, actor: ['film', 598, 246, 0.92], drift: 'glow' },
   vanity: { scene: vanityHtml, actor: ['mirror', 640, 308, 1.02], drift: 'bubble' },
-  winter: { scene: winterHtml, actor: ['cafe', 610, 318, 1.02], drift: 'snow' },
+  winter: { scene: winterHtml, actor: ['cafe', 686, 317, 1.03], drift: 'snow' },
   studio: { scene: studioHtml, actor: ['yoga', 690, 302, 1.05], drift: 'glow' },
   park: { scene: parkHtml, actor: ['runners', 664, 322, 1], drift: 'balloon' },
   roof: { scene: roofHtml, actor: ['date', 648, 308, 1], drift: 'glow' },
   picnic: { scene: picnicHtml, cast: picnicCast, drift: 'petal' },
-  office: { scene: officeHtml, cast: officeCast, drift: 'glow' },
+  office: { drift: 'glow' }, // only the sky of the guides about work
   family: { scene: familyHtml, cast: familyCast, drift: 'love' },
   square: { scene: squareHtml, cast: squareCast, drift: 'snow' },
   closet: { scene: closetHtml, cast: closetCast, drift: 'glow' },
@@ -22,7 +22,7 @@ const PLACES = {
 
 /* No place is used twice. */
 const PLACE_OF_TAB = {
-  mental: ['room', 'picnic', 'sea', 'office', 'family'],
+  mental: ['room', 'picnic', 'sea', 'family'],
   grow: ['library', 'savings'],
   skin: ['cinema', 'vanity'],
   body: ['winter', 'studio', 'closet'],

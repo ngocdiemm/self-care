@@ -12,21 +12,20 @@ defineDistrict({
     { id: 'yourself', title: ['Yourself', 'Bản thân', '自己'] },
     { id: 'friendship', title: ['Friendship', 'Tình bạn', '友情'] },
     { id: 'love', title: ['Love', 'Tình yêu', '爱情'] },
-    { id: 'work', title: ['Work', 'Công việc', '工作'] },
     { id: 'family', title: ['Family', 'Gia đình', '家庭'] },
   ],
 });
 defineDistrict({
   id: 'grow',
-  title: ['Study and money', 'Học tập, tiền bạc', '学习与金钱'],
+  title: ['Study, work, money', 'Học, làm, tiền bạc', '学习、工作、金钱'],
   sign: ['GROW', 'HỌC', '成长'],
   blurb: [
-    'Study with a calmer mind and look after your own money.',
-    'Học với cái đầu nhẹ hơn và tự lo được tiền của mình.',
-    '更从容地学习，照顾好自己的钱。',
+    'Study and work with a calmer mind, and look after your own money.',
+    'Học và làm với cái đầu nhẹ hơn, và tự lo được tiền của mình.',
+    '更从容地学习和工作，照顾好自己的钱。',
   ],
   groups: [
-    { id: 'study', title: ['Study and research', 'Học tập, nghiên cứu', '学习与研究'] },
+    { id: 'study-work', title: ['Study and work', 'Học tập, công việc', '学习与工作'] },
     { id: 'money', title: ['Money', 'Tiền bạc', '金钱'] },
   ],
 });

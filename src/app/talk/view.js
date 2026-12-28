@@ -20,6 +20,7 @@ const renderTalk = () => {
   const [name, ...details] = talk.step;
   const { you, text, face, note, guide, extra = '', answers, run } = steps[name](...details);
   const friend = FRIENDS[talk.who];
+  if (Array.isArray(text)) textIndex().set(plain(say(text)), text); // lines about a guide are made here, let the dictionary find them
   clearTimeout(talk.timer);
   const box = $('#talk');
   box.setAttribute('aria-label', `${say(TALK.invite)} ${friend.name}`);
@@ -51,6 +52,7 @@ const showStep = (...step) => {
 
 const openTalk = (who) => {
   talk.who = who;
+  talk.told.clear();
   if (!$('#talk').open) $('#talk').showModal();
   showStep('start');
 };
