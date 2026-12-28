@@ -24,7 +24,8 @@
 .button.saved, .button.next { border-color: var(--text); background: rgb(29 21 82 / .45); }
 [aria-pressed='true'] .heart { fill: currentColor; }
 .next { margin-left: auto; }
-.next small { opacity: .8; }
+.next svg { flex: none; width: 22px; fill: none; stroke: currentColor; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s; }
+.next:hover svg { transform: translateX(4px); }
 
 /* A guide with six tips spreads over three columns, so there is less to scroll. */
 @media (min-width: 1021px) {

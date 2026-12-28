@@ -1,5 +1,6 @@
 /* One guide on one screen: a few tips, a sentence to keep, one small action and a picture. */
 const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5L4 12 11 19"/></svg>';
+const nextArrow = () => `<svg viewBox="0 0 24 24" role="img" aria-label="${say(UI.next)}"><path d="M4 12H19.5M13 5L20 12 13 19"/></svg>`;
 
 const tipHtml = ([name, text]) => `<li><h2>${name}</h2><p>${text}</p></li>`;
 
@@ -24,5 +25,5 @@ const showGuide = (guide) => {
       <aside><div class="say">${sparkle()}<small>${say(UI.sayIt)}</small><q>${sentence}</q></div>
         <div class="tonight"><small>${say(district.action || UI.tonight)}</small><p>${tonight}</p></div></aside></div>
     ${care ? `<p class="care"><b>${say(UI.help)}</b> <span>${care}</span></p>` : ''}
-    <div class="actions">${MARKS.lit(guide)}${MARKS.saved(guide)}<a class="button next" href="#${next.id}"><small>${say(UI.next)}</small>${textOf(next).title}</a></div></main>${demo ? '' : storyHtml(id)}`;
+    <div class="actions">${MARKS.lit(guide)}${MARKS.saved(guide)}<a class="button next" href="#${next.id}">${textOf(next).title}${nextArrow()}</a></div></main>${demo ? '' : storyHtml(id)}`;
 };
