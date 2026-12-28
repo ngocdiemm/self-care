@@ -17,6 +17,8 @@ const PLACES = {
   gym: { scene: gymHtml, cast: gymCast, drift: 'glow' },
   library: { scene: libraryHtml, cast: libraryCast, drift: 'note' },
   savings: { scene: savingsHtml, cast: savingsCast, drift: 'glow' },
+  guangzhou: { scene: pearlRiver, cast: guangzhouCast, drift: 'glow' },
+  japan: { scene: shrine, cast: japanCast, drift: 'petal' },
   ride: { scene: rideHtml, actor: ['bike', 700, 318, 1.05], drift: 'petal' },
 };
 
@@ -27,11 +29,12 @@ const PLACE_OF_TAB = {
   skin: ['cinema', 'vanity'],
   body: ['winter', 'studio', 'closet'],
   physical: ['park', 'gym', 'roof'],
-  days: ['square', 'kitchen'],
+  days: ['square', 'kitchen', 'guangzhou'],
   saved: ['ride'],
 };
 
-const placeOf = (tab, group = 0) => PLACE_OF_TAB[tab][group];
+/** A trip has its own place, with the same id as the part. */
+const placeOf = (tab, group = 0, part) => (PLACES[part] ? part : PLACE_OF_TAB[tab][group]);
 
 /** part: the open step of a group with parts, the gym shows the exercises of that step. */
 const placeHtml = (place, part) => {

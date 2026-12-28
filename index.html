@@ -7,30 +7,31 @@
 <meta name="description" content="Short, kind guides to mental care, work, study, money, skin care, body care and physical care, in a city that lights up as you read.">
 <meta name="theme-color" content="#1d1552">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='5' fill='%2310243f'/%3E%3Cpath d='M10 2Q11 9 18 10 11 11 10 18 9 11 2 10 9 9 10 2Z' fill='%23ffdf9e'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/fonts/fonts.css?v=33">
-<link rel="stylesheet" href="styles/base/theme.css?v=33">
-<link rel="stylesheet" href="styles/base/skies.css?v=33">
-<link rel="stylesheet" href="styles/base/base.css?v=33">
-<link rel="stylesheet" href="styles/city/hero.css?v=33">
-<link rel="stylesheet" href="styles/city/buildings.css?v=33">
-<link rel="stylesheet" href="styles/city/lights.css?v=33">
-<link rel="stylesheet" href="styles/city/street.css?v=33">
-<link rel="stylesheet" href="styles/city/traffic.css?v=33">
-<link rel="stylesheet" href="styles/city/people.css?v=33">
-<link rel="stylesheet" href="styles/city/park.css?v=33">
-<link rel="stylesheet" href="styles/city/air.css?v=33">
-<link rel="stylesheet" href="styles/city/evening.css?v=33">
-<link rel="stylesheet" href="styles/city/small-screens.css?v=33">
-<link rel="stylesheet" href="styles/pages/tabs.css?v=33">
-<link rel="stylesheet" href="styles/pages/cards.css?v=33">
-<link rel="stylesheet" href="styles/pages/guide.css?v=33">
-<link rel="stylesheet" href="styles/talk/bubbles.css?v=33">
-<link rel="stylesheet" href="styles/talk/box.css?v=33">
-<link rel="stylesheet" href="styles/talk/extras.css?v=33">
-<link rel="stylesheet" href="styles/language/switcher.css?v=33">
-<link rel="stylesheet" href="styles/journal/account.css?v=33">
-<link rel="stylesheet" href="styles/journal/journal.css?v=33">
-<link rel="stylesheet" href="styles/dictionary/popup.css?v=33">
+<link rel="stylesheet" href="assets/fonts/fonts.css?v=34">
+<link rel="stylesheet" href="styles/base/theme.css?v=34">
+<link rel="stylesheet" href="styles/base/skies.css?v=34">
+<link rel="stylesheet" href="styles/base/base.css?v=34">
+<link rel="stylesheet" href="styles/city/hero.css?v=34">
+<link rel="stylesheet" href="styles/city/buildings.css?v=34">
+<link rel="stylesheet" href="styles/city/lights.css?v=34">
+<link rel="stylesheet" href="styles/city/street.css?v=34">
+<link rel="stylesheet" href="styles/city/traffic.css?v=34">
+<link rel="stylesheet" href="styles/city/people.css?v=34">
+<link rel="stylesheet" href="styles/city/park.css?v=34">
+<link rel="stylesheet" href="styles/city/air.css?v=34">
+<link rel="stylesheet" href="styles/city/evening.css?v=34">
+<link rel="stylesheet" href="styles/city/small-screens.css?v=34">
+<link rel="stylesheet" href="styles/pages/tabs.css?v=34">
+<link rel="stylesheet" href="styles/pages/cards.css?v=34">
+<link rel="stylesheet" href="styles/pages/guide.css?v=34">
+<link rel="stylesheet" href="styles/talk/bubbles.css?v=34">
+<link rel="stylesheet" href="styles/talk/box.css?v=34">
+<link rel="stylesheet" href="styles/talk/extras.css?v=34">
+<link rel="stylesheet" href="styles/talk/circle.css?v=34">
+<link rel="stylesheet" href="styles/language/switcher.css?v=34">
+<link rel="stylesheet" href="styles/journal/account.css?v=34">
+<link rel="stylesheet" href="styles/journal/journal.css?v=34">
+<link rel="stylesheet" href="styles/dictionary/popup.css?v=34">
 </head>
 <body>
 <svg class="paints" width="0" height="0" aria-hidden="true"><defs>
@@ -50,194 +51,208 @@
 <dialog id="talk"></dialog>
 <dialog id="sign-in"></dialog>
 <noscript>Bling City needs JavaScript to turn on the lights.</noscript>
-<script src="src/core/dom.js?v=33"></script>
-<script src="src/core/language.js?v=33"></script>
-<script src="src/core/registry.js?v=33"></script>
-<script src="src/core/memory.js?v=33"></script>
-<script src="src/core/dictionary.js?v=33"></script>
-<script src="src/config/account.js?v=33"></script>
-<script src="src/content/words/interface.js?v=33"></script>
-<script src="src/content/words/journal.js?v=33"></script>
-<script src="src/content/words/scenes.js?v=33"></script>
-<script src="src/art/shapes/basics.js?v=33"></script>
-<script src="src/art/shapes/marks.js?v=33"></script>
-<script src="src/art/shapes/lettering.js?v=33"></script>
-<script src="src/art/shapes/lights.js?v=33"></script>
-<script src="src/art/shapes/nature.js?v=33"></script>
-<script src="src/art/shapes/animals.js?v=33"></script>
-<script src="src/art/characters/colours.js?v=33"></script>
-<script src="src/art/characters/faces.js?v=33"></script>
-<script src="src/art/characters/hair.js?v=33"></script>
-<script src="src/art/characters/headwear.js?v=33"></script>
-<script src="src/art/characters/heads.js?v=33"></script>
-<script src="src/art/characters/family.js?v=33"></script>
-<script src="src/art/characters/clothes.js?v=33"></script>
-<script src="src/art/characters/arms.js?v=33"></script>
-<script src="src/art/characters/poses.js?v=33"></script>
-<script src="src/art/characters/athlete.js?v=33"></script>
-<script src="src/art/characters/exercises.js?v=33"></script>
-<script src="src/art/props/hand.js?v=33"></script>
-<script src="src/art/props/beauty.js?v=33"></script>
-<script src="src/art/props/food.js?v=33"></script>
-<script src="src/art/props/furniture.js?v=33"></script>
-<script src="src/art/props/signs.js?v=33"></script>
-<script src="src/art/props/things.js?v=33"></script>
-<script src="src/art/props/home.js?v=33"></script>
-<script src="src/art/city/ground.js?v=33"></script>
-<script src="src/art/city/towers.js?v=33"></script>
-<script src="src/art/city/river.js?v=33"></script>
-<script src="src/art/city/traffic.js?v=33"></script>
-<script src="src/art/city/heavens.js?v=33"></script>
-<script src="src/art/city/skyline.js?v=33"></script>
-<script src="src/art/scenes/depth.js?v=33"></script>
-<script src="src/art/scenes/crowd.js?v=33"></script>
-<script src="src/art/scenes/rooms.js?v=33"></script>
-<script src="src/art/scenes/outdoors.js?v=33"></script>
-<script src="src/art/scenes/moving.js?v=33"></script>
-<script src="src/art/scenes/room.js?v=33"></script>
-<script src="src/art/scenes/sea.js?v=33"></script>
-<script src="src/art/scenes/kitchen.js?v=33"></script>
-<script src="src/art/scenes/cinema.js?v=33"></script>
-<script src="src/art/scenes/vanity.js?v=33"></script>
-<script src="src/art/scenes/winter.js?v=33"></script>
-<script src="src/art/scenes/studio.js?v=33"></script>
-<script src="src/art/scenes/park-life.js?v=33"></script>
-<script src="src/art/scenes/park.js?v=33"></script>
-<script src="src/art/scenes/roof.js?v=33"></script>
-<script src="src/art/scenes/ride.js?v=33"></script>
-<script src="src/art/scenes/picnic.js?v=33"></script>
-<script src="src/art/scenes/family.js?v=33"></script>
-<script src="src/art/scenes/square.js?v=33"></script>
-<script src="src/art/scenes/pictures.js?v=33"></script>
-<script src="src/art/scenes/closet.js?v=33"></script>
-<script src="src/art/scenes/gym.js?v=33"></script>
-<script src="src/art/scenes/library.js?v=33"></script>
-<script src="src/art/scenes/savings.js?v=33"></script>
-<script src="src/art/scenes/places.js?v=33"></script>
-<script src="src/art/scenes/air.js?v=33"></script>
-<script src="src/art/stories/story.js?v=33"></script>
-<script src="src/art/stories/mental/yourself-be.js?v=33"></script>
-<script src="src/art/stories/mental/yourself-build.js?v=33"></script>
-<script src="src/art/stories/mental/yourself-deal.js?v=33"></script>
-<script src="src/art/stories/mental/friendship.js?v=33"></script>
-<script src="src/art/stories/mental/love.js?v=33"></script>
-<script src="src/art/stories/mental/work-study.js?v=33"></script>
-<script src="src/art/stories/mental/work.js?v=33"></script>
-<script src="src/art/stories/mental/family.js?v=33"></script>
-<script src="src/art/stories/money/money.js?v=33"></script>
-<script src="src/art/stories/skin/everyday.js?v=33"></script>
-<script src="src/art/stories/skin/worries.js?v=33"></script>
-<script src="src/art/stories/body/fresh.js?v=33"></script>
-<script src="src/art/stories/body/at-home.js?v=33"></script>
-<script src="src/art/stories/body/fashion.js?v=33"></script>
-<script src="src/art/stories/physical/move.js?v=33"></script>
-<script src="src/art/stories/physical/full-body.js?v=33"></script>
-<script src="src/art/stories/physical/rest.js?v=33"></script>
-<script src="src/art/stories/days/holidays.js?v=33"></script>
-<script src="src/art/stories/days/celebrations.js?v=33"></script>
-<script src="src/content/districts.js?v=33"></script>
-<script src="src/content/guides/mental/yourself/en.js?v=33"></script>
-<script src="src/content/guides/mental/yourself/vi.js?v=33"></script>
-<script src="src/content/guides/mental/yourself/zh.js?v=33"></script>
-<script src="src/content/guides/mental/friendship/en.js?v=33"></script>
-<script src="src/content/guides/mental/friendship/vi.js?v=33"></script>
-<script src="src/content/guides/mental/friendship/zh.js?v=33"></script>
-<script src="src/content/guides/mental/love/en.js?v=33"></script>
-<script src="src/content/guides/mental/love/vi.js?v=33"></script>
-<script src="src/content/guides/mental/love/zh.js?v=33"></script>
-<script src="src/content/guides/mental/work/en.js?v=33"></script>
-<script src="src/content/guides/mental/work/vi.js?v=33"></script>
-<script src="src/content/guides/mental/work/zh.js?v=33"></script>
-<script src="src/content/guides/mental/family/en.js?v=33"></script>
-<script src="src/content/guides/mental/family/vi.js?v=33"></script>
-<script src="src/content/guides/mental/family/zh.js?v=33"></script>
-<script src="src/content/guides/money/money/en.js?v=33"></script>
-<script src="src/content/guides/money/money/vi.js?v=33"></script>
-<script src="src/content/guides/money/money/zh.js?v=33"></script>
-<script src="src/content/guides/skin/everyday/en.js?v=33"></script>
-<script src="src/content/guides/skin/everyday/vi.js?v=33"></script>
-<script src="src/content/guides/skin/everyday/zh.js?v=33"></script>
-<script src="src/content/guides/skin/worries/en.js?v=33"></script>
-<script src="src/content/guides/skin/worries/vi.js?v=33"></script>
-<script src="src/content/guides/skin/worries/zh.js?v=33"></script>
-<script src="src/content/guides/body/fresh/en.js?v=33"></script>
-<script src="src/content/guides/body/fresh/vi.js?v=33"></script>
-<script src="src/content/guides/body/fresh/zh.js?v=33"></script>
-<script src="src/content/guides/body/at-home/en.js?v=33"></script>
-<script src="src/content/guides/body/at-home/vi.js?v=33"></script>
-<script src="src/content/guides/body/at-home/zh.js?v=33"></script>
-<script src="src/content/guides/body/fashion/en.js?v=33"></script>
-<script src="src/content/guides/body/fashion/vi.js?v=33"></script>
-<script src="src/content/guides/body/fashion/zh.js?v=33"></script>
-<script src="src/content/guides/physical/move/en.js?v=33"></script>
-<script src="src/content/guides/physical/move/vi.js?v=33"></script>
-<script src="src/content/guides/physical/move/zh.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/warm-up/en.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/warm-up/vi.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/warm-up/zh.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/legs/en.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/legs/vi.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/legs/zh.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/glutes/en.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/glutes/vi.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/glutes/zh.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/arms/en.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/arms/vi.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/arms/zh.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/belly/en.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/belly/vi.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/belly/zh.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/cool-down/en.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/cool-down/vi.js?v=33"></script>
-<script src="src/content/guides/physical/full-body/cool-down/zh.js?v=33"></script>
-<script src="src/content/guides/physical/rest/en.js?v=33"></script>
-<script src="src/content/guides/physical/rest/vi.js?v=33"></script>
-<script src="src/content/guides/physical/rest/zh.js?v=33"></script>
-<script src="src/content/guides/days/holidays/en.js?v=33"></script>
-<script src="src/content/guides/days/holidays/vi.js?v=33"></script>
-<script src="src/content/guides/days/holidays/zh.js?v=33"></script>
-<script src="src/content/guides/days/celebrations/en.js?v=33"></script>
-<script src="src/content/guides/days/celebrations/vi.js?v=33"></script>
-<script src="src/content/guides/days/celebrations/zh.js?v=33"></script>
-<script src="src/content/dictionary/a-b.js?v=33"></script>
-<script src="src/content/dictionary/c-d.js?v=33"></script>
-<script src="src/content/dictionary/e-g.js?v=33"></script>
-<script src="src/content/dictionary/h-l.js?v=33"></script>
-<script src="src/content/dictionary/m-q.js?v=33"></script>
-<script src="src/content/dictionary/r-s.js?v=33"></script>
-<script src="src/content/dictionary/t-z.js?v=33"></script>
-<script src="src/content/talk/friends.js?v=33"></script>
-<script src="src/content/talk/moods.js?v=33"></script>
-<script src="src/content/talk/lines.js?v=33"></script>
-<script src="src/content/talk/chats/chats.js?v=33"></script>
-<script src="src/content/talk/chats/mental.js?v=33"></script>
-<script src="src/content/talk/chats/work.js?v=33"></script>
-<script src="src/content/talk/chats/money.js?v=33"></script>
-<script src="src/content/talk/chats/skin.js?v=33"></script>
-<script src="src/content/talk/chats/body.js?v=33"></script>
-<script src="src/content/talk/chats/physical.js?v=33"></script>
-<script src="src/content/talk/chats/days.js?v=33"></script>
-<script src="src/content/talk/chats/pages.js?v=33"></script>
-<script src="src/app/language/switcher.js?v=33"></script>
-<script src="src/app/dictionary/words.js?v=33"></script>
-<script src="src/app/dictionary/sentences.js?v=33"></script>
-<script src="src/app/dictionary/popup.js?v=33"></script>
-<script src="src/app/talk/steps.js?v=33"></script>
-<script src="src/app/talk/breathing.js?v=33"></script>
-<script src="src/app/talk/view.js?v=33"></script>
-<script src="src/app/talk/events.js?v=33"></script>
-<script src="src/app/home/hero.js?v=33"></script>
-<script src="src/app/home/tabs.js?v=33"></script>
-<script src="src/app/home/cards.js?v=33"></script>
-<script src="src/app/home/home.js?v=33"></script>
-<script src="src/app/guide/marks.js?v=33"></script>
-<script src="src/app/guide/guide.js?v=33"></script>
-<script src="src/app/account/vault.js?v=33"></script>
-<script src="src/app/account/account.js?v=33"></script>
-<script src="src/app/journal/notes.js?v=33"></script>
-<script src="src/app/journal/journal.js?v=33"></script>
-<script src="src/app/journal/view.js?v=33"></script>
-<script src="src/app/journal/events.js?v=33"></script>
-<script src="src/app/main.js?v=33"></script>
+<script src="src/core/dom.js?v=34"></script>
+<script src="src/core/language.js?v=34"></script>
+<script src="src/core/registry.js?v=34"></script>
+<script src="src/core/memory.js?v=34"></script>
+<script src="src/core/dictionary.js?v=34"></script>
+<script src="src/config/account.js?v=34"></script>
+<script src="src/content/words/interface.js?v=34"></script>
+<script src="src/content/words/journal.js?v=34"></script>
+<script src="src/content/words/scenes.js?v=34"></script>
+<script src="src/art/shapes/basics.js?v=34"></script>
+<script src="src/art/shapes/marks.js?v=34"></script>
+<script src="src/art/shapes/lettering.js?v=34"></script>
+<script src="src/art/shapes/lights.js?v=34"></script>
+<script src="src/art/shapes/nature.js?v=34"></script>
+<script src="src/art/shapes/animals.js?v=34"></script>
+<script src="src/art/characters/colours.js?v=34"></script>
+<script src="src/art/characters/faces.js?v=34"></script>
+<script src="src/art/characters/hair.js?v=34"></script>
+<script src="src/art/characters/headwear.js?v=34"></script>
+<script src="src/art/characters/heads.js?v=34"></script>
+<script src="src/art/characters/family.js?v=34"></script>
+<script src="src/art/characters/clothes.js?v=34"></script>
+<script src="src/art/characters/arms.js?v=34"></script>
+<script src="src/art/characters/poses.js?v=34"></script>
+<script src="src/art/characters/athlete.js?v=34"></script>
+<script src="src/art/characters/exercises.js?v=34"></script>
+<script src="src/art/props/hand.js?v=34"></script>
+<script src="src/art/props/beauty.js?v=34"></script>
+<script src="src/art/props/food.js?v=34"></script>
+<script src="src/art/props/furniture.js?v=34"></script>
+<script src="src/art/props/signs.js?v=34"></script>
+<script src="src/art/props/things.js?v=34"></script>
+<script src="src/art/props/home.js?v=34"></script>
+<script src="src/art/city/ground.js?v=34"></script>
+<script src="src/art/city/towers.js?v=34"></script>
+<script src="src/art/city/river.js?v=34"></script>
+<script src="src/art/city/traffic.js?v=34"></script>
+<script src="src/art/city/heavens.js?v=34"></script>
+<script src="src/art/city/skyline.js?v=34"></script>
+<script src="src/art/scenes/depth.js?v=34"></script>
+<script src="src/art/scenes/crowd.js?v=34"></script>
+<script src="src/art/scenes/rooms.js?v=34"></script>
+<script src="src/art/scenes/outdoors.js?v=34"></script>
+<script src="src/art/scenes/moving.js?v=34"></script>
+<script src="src/art/scenes/room.js?v=34"></script>
+<script src="src/art/scenes/sea.js?v=34"></script>
+<script src="src/art/scenes/kitchen.js?v=34"></script>
+<script src="src/art/scenes/cinema.js?v=34"></script>
+<script src="src/art/scenes/vanity.js?v=34"></script>
+<script src="src/art/scenes/winter.js?v=34"></script>
+<script src="src/art/scenes/studio.js?v=34"></script>
+<script src="src/art/scenes/park-life.js?v=34"></script>
+<script src="src/art/scenes/park.js?v=34"></script>
+<script src="src/art/scenes/roof.js?v=34"></script>
+<script src="src/art/scenes/ride.js?v=34"></script>
+<script src="src/art/scenes/picnic.js?v=34"></script>
+<script src="src/art/scenes/family.js?v=34"></script>
+<script src="src/art/scenes/square.js?v=34"></script>
+<script src="src/art/scenes/pictures.js?v=34"></script>
+<script src="src/art/scenes/closet.js?v=34"></script>
+<script src="src/art/scenes/gym.js?v=34"></script>
+<script src="src/art/scenes/library.js?v=34"></script>
+<script src="src/art/scenes/savings.js?v=34"></script>
+<script src="src/art/scenes/trips.js?v=34"></script>
+<script src="src/art/scenes/places.js?v=34"></script>
+<script src="src/art/scenes/air.js?v=34"></script>
+<script src="src/art/stories/story.js?v=34"></script>
+<script src="src/art/stories/mental/yourself-be.js?v=34"></script>
+<script src="src/art/stories/mental/yourself-build.js?v=34"></script>
+<script src="src/art/stories/mental/yourself-deal.js?v=34"></script>
+<script src="src/art/stories/mental/friendship.js?v=34"></script>
+<script src="src/art/stories/mental/love.js?v=34"></script>
+<script src="src/art/stories/mental/work-study.js?v=34"></script>
+<script src="src/art/stories/mental/work.js?v=34"></script>
+<script src="src/art/stories/mental/family.js?v=34"></script>
+<script src="src/art/stories/money/money.js?v=34"></script>
+<script src="src/art/stories/skin/everyday.js?v=34"></script>
+<script src="src/art/stories/skin/worries.js?v=34"></script>
+<script src="src/art/stories/body/fresh.js?v=34"></script>
+<script src="src/art/stories/body/at-home.js?v=34"></script>
+<script src="src/art/stories/body/fashion.js?v=34"></script>
+<script src="src/art/stories/physical/move.js?v=34"></script>
+<script src="src/art/stories/physical/full-body.js?v=34"></script>
+<script src="src/art/stories/physical/rest.js?v=34"></script>
+<script src="src/art/stories/days/holidays.js?v=34"></script>
+<script src="src/art/stories/days/celebrations.js?v=34"></script>
+<script src="src/art/stories/days/trips.js?v=34"></script>
+<script src="src/content/districts.js?v=34"></script>
+<script src="src/content/guides/mental/yourself/en.js?v=34"></script>
+<script src="src/content/guides/mental/yourself/vi.js?v=34"></script>
+<script src="src/content/guides/mental/yourself/zh.js?v=34"></script>
+<script src="src/content/guides/mental/friendship/en.js?v=34"></script>
+<script src="src/content/guides/mental/friendship/vi.js?v=34"></script>
+<script src="src/content/guides/mental/friendship/zh.js?v=34"></script>
+<script src="src/content/guides/mental/love/en.js?v=34"></script>
+<script src="src/content/guides/mental/love/vi.js?v=34"></script>
+<script src="src/content/guides/mental/love/zh.js?v=34"></script>
+<script src="src/content/guides/mental/work/en.js?v=34"></script>
+<script src="src/content/guides/mental/work/vi.js?v=34"></script>
+<script src="src/content/guides/mental/work/zh.js?v=34"></script>
+<script src="src/content/guides/mental/family/en.js?v=34"></script>
+<script src="src/content/guides/mental/family/vi.js?v=34"></script>
+<script src="src/content/guides/mental/family/zh.js?v=34"></script>
+<script src="src/content/guides/money/money/en.js?v=34"></script>
+<script src="src/content/guides/money/money/vi.js?v=34"></script>
+<script src="src/content/guides/money/money/zh.js?v=34"></script>
+<script src="src/content/guides/skin/everyday/en.js?v=34"></script>
+<script src="src/content/guides/skin/everyday/vi.js?v=34"></script>
+<script src="src/content/guides/skin/everyday/zh.js?v=34"></script>
+<script src="src/content/guides/skin/worries/en.js?v=34"></script>
+<script src="src/content/guides/skin/worries/vi.js?v=34"></script>
+<script src="src/content/guides/skin/worries/zh.js?v=34"></script>
+<script src="src/content/guides/body/fresh/en.js?v=34"></script>
+<script src="src/content/guides/body/fresh/vi.js?v=34"></script>
+<script src="src/content/guides/body/fresh/zh.js?v=34"></script>
+<script src="src/content/guides/body/at-home/en.js?v=34"></script>
+<script src="src/content/guides/body/at-home/vi.js?v=34"></script>
+<script src="src/content/guides/body/at-home/zh.js?v=34"></script>
+<script src="src/content/guides/body/fashion/en.js?v=34"></script>
+<script src="src/content/guides/body/fashion/vi.js?v=34"></script>
+<script src="src/content/guides/body/fashion/zh.js?v=34"></script>
+<script src="src/content/guides/physical/move/en.js?v=34"></script>
+<script src="src/content/guides/physical/move/vi.js?v=34"></script>
+<script src="src/content/guides/physical/move/zh.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/warm-up/en.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/warm-up/vi.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/warm-up/zh.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/legs/en.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/legs/vi.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/legs/zh.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/glutes/en.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/glutes/vi.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/glutes/zh.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/arms/en.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/arms/vi.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/arms/zh.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/belly/en.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/belly/vi.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/belly/zh.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/cool-down/en.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/cool-down/vi.js?v=34"></script>
+<script src="src/content/guides/physical/full-body/cool-down/zh.js?v=34"></script>
+<script src="src/content/guides/physical/rest/en.js?v=34"></script>
+<script src="src/content/guides/physical/rest/vi.js?v=34"></script>
+<script src="src/content/guides/physical/rest/zh.js?v=34"></script>
+<script src="src/content/guides/days/holidays/en.js?v=34"></script>
+<script src="src/content/guides/days/holidays/vi.js?v=34"></script>
+<script src="src/content/guides/days/holidays/zh.js?v=34"></script>
+<script src="src/content/guides/days/celebrations/en.js?v=34"></script>
+<script src="src/content/guides/days/celebrations/vi.js?v=34"></script>
+<script src="src/content/guides/days/celebrations/zh.js?v=34"></script>
+<script src="src/content/guides/days/trips/guangzhou/en.js?v=34"></script>
+<script src="src/content/guides/days/trips/guangzhou/vi.js?v=34"></script>
+<script src="src/content/guides/days/trips/guangzhou/zh.js?v=34"></script>
+<script src="src/content/guides/days/trips/japan/en.js?v=34"></script>
+<script src="src/content/guides/days/trips/japan/vi.js?v=34"></script>
+<script src="src/content/guides/days/trips/japan/zh.js?v=34"></script>
+<script src="src/content/dictionary/a-b.js?v=34"></script>
+<script src="src/content/dictionary/c-d.js?v=34"></script>
+<script src="src/content/dictionary/e-g.js?v=34"></script>
+<script src="src/content/dictionary/h-l.js?v=34"></script>
+<script src="src/content/dictionary/m-q.js?v=34"></script>
+<script src="src/content/dictionary/r-s.js?v=34"></script>
+<script src="src/content/dictionary/t-z.js?v=34"></script>
+<script src="src/content/talk/friends.js?v=34"></script>
+<script src="src/content/talk/moods.js?v=34"></script>
+<script src="src/content/talk/lines.js?v=34"></script>
+<script src="src/content/talk/chats/chats.js?v=34"></script>
+<script src="src/content/talk/chats/mental.js?v=34"></script>
+<script src="src/content/talk/chats/work.js?v=34"></script>
+<script src="src/content/talk/chats/money.js?v=34"></script>
+<script src="src/content/talk/chats/skin.js?v=34"></script>
+<script src="src/content/talk/chats/body.js?v=34"></script>
+<script src="src/content/talk/chats/physical.js?v=34"></script>
+<script src="src/content/talk/chats/days.js?v=34"></script>
+<script src="src/content/talk/chats/trips.js?v=34"></script>
+<script src="src/content/talk/chats/pages.js?v=34"></script>
+<script src="src/content/talk/circles/circles.js?v=34"></script>
+<script src="src/content/talk/circles/mental.js?v=34"></script>
+<script src="src/content/talk/circles/care.js?v=34"></script>
+<script src="src/content/talk/circles/days.js?v=34"></script>
+<script src="src/app/language/switcher.js?v=34"></script>
+<script src="src/app/dictionary/words.js?v=34"></script>
+<script src="src/app/dictionary/sentences.js?v=34"></script>
+<script src="src/app/dictionary/popup.js?v=34"></script>
+<script src="src/app/talk/steps.js?v=34"></script>
+<script src="src/app/talk/breathing.js?v=34"></script>
+<script src="src/app/talk/view.js?v=34"></script>
+<script src="src/app/talk/events.js?v=34"></script>
+<script src="src/app/home/hero.js?v=34"></script>
+<script src="src/app/home/tabs.js?v=34"></script>
+<script src="src/app/home/circle.js?v=34"></script>
+<script src="src/app/home/cards.js?v=34"></script>
+<script src="src/app/home/home.js?v=34"></script>
+<script src="src/app/guide/marks.js?v=34"></script>
+<script src="src/app/guide/guide.js?v=34"></script>
+<script src="src/app/account/vault.js?v=34"></script>
+<script src="src/app/account/account.js?v=34"></script>
+<script src="src/app/journal/notes.js?v=34"></script>
+<script src="src/app/journal/journal.js?v=34"></script>
+<script src="src/app/journal/view.js?v=34"></script>
+<script src="src/app/journal/events.js?v=34"></script>
+<script src="src/app/main.js?v=34"></script>
 </body>
 </html>

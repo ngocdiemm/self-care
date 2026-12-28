@@ -137,13 +137,37 @@ defineDistrict({
   title: ['Special days', 'Ngày đặc biệt', '特别的日子'],
   sign: ['JOY', 'VUI', '快乐'],
   blurb: [
-    'Things to do on holidays, birthdays and slow Sundays.',
-    'Những điều nên làm vào ngày lễ, sinh nhật và Chủ nhật thong thả.',
-    '节日、生日和悠闲的星期天可以做的事。',
+    'Things to do on holidays, birthdays, slow Sundays and trips.',
+    'Những điều nên làm vào ngày lễ, sinh nhật, Chủ nhật thong thả và khi đi xa.',
+    '节日、生日、悠闲的星期天和旅行时可以做的事。',
   ],
   action: ['Start with this', 'Bắt đầu từ đây', '从这件事开始'],
   groups: [
     { id: 'holidays', title: ['Holidays', 'Ngày lễ', '节日'] },
     { id: 'celebrations', title: ['Little celebrations', 'Niềm vui nhỏ', '小小庆祝'] },
+    {
+      id: 'trips',
+      title: ['Trips', 'Du lịch', '旅行'],
+      parts: [
+        {
+          id: 'guangzhou',
+          title: ['Guangzhou', 'Quảng Châu', '广州'],
+          hint: [
+            'Morning tea, old streets and a river full of lights.',
+            'Trà sáng, phố cổ và dòng sông đầy ánh đèn.',
+            '早茶、老街，还有灯光满满的江面。',
+          ],
+        },
+        {
+          id: 'japan',
+          title: ['Japan', 'Nhật Bản', '日本'],
+          hint: [
+            'Quiet trains, warm noodles and hot springs.',
+            'Những chuyến tàu yên tĩnh, tô mì ấm và suối nước nóng.',
+            '安静的列车、热乎的面条和温泉。',
+          ],
+        },
+      ],
+    },
   ],
 });

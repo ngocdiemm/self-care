@@ -16,7 +16,10 @@ const districtHtml = (district) => {
   const group = openGroup(district);
   const part = openPart(group);
   const head = headHtml(district.title, district.blurb, groupTabsHtml(district, group));
-  return head + (part ? partTabsHtml(group, part) + cardsHtml(part.guides, true) : cardsHtml(group.guides));
+  const cards = part
+    ? partTabsHtml(group, part) + cardsHtml(part.guides, group.isExercise)
+    : cardsHtml(group.guides);
+  return head + cards + circleHtml(topicOf(group, part));
 };
 
 const savedHtml = () => {

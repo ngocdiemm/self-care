@@ -1,0 +1,27 @@
+/* The friends talk to each other, under the guides of a topic. */
+.circle { max-width: 860px; margin: 26px auto 18px; padding: 18px 22px 20px; border-radius: 28px; background: rgb(29 21 82 / .72); }
+.circle h3 { font-size: 24px; line-height: 1.2; }
+.circle h3 small { display: block; color: var(--light); font-size: 16px; font-weight: 600; }
+.circle ol { display: grid; gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; }
+.circle li { display: flex; align-items: end; gap: 10px; max-width: 84%; animation: arrive .35s ease-out; }
+.circle li > button { flex: none; width: 52px; height: 52px; padding: 0; border: 0; border-radius: 50%; background: none; }
+.circle li > button svg { display: block; width: 100%; border-radius: 50%; }
+.circle li > button:hover { box-shadow: 0 0 0 3px var(--light); }
+.circle li > div { padding: 8px 16px 10px; border-radius: 20px 20px 20px 4px; background: var(--paper); color: var(--ink); line-height: 1.35; }
+.circle li b { color: var(--ink-soft); font-size: 15px; }
+.circle .right { flex-direction: row-reverse; justify-self: end; }
+.circle .right > div { border-radius: 20px 20px 4px 20px; background: #ffe3ee; }
+.circle .mine { justify-self: end; padding: 8px 16px; border-radius: 18px 18px 4px 18px; background: #5b3fa8; color: #fff; }
+.choices { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
+.choices .ask { width: 100%; font-weight: 600; }
+.choices button { min-height: 44px; padding: 7px 18px; border: 2px solid var(--light); border-radius: 99px; background: none; color: var(--text); font-weight: 700; line-height: 1.2; text-align: left; }
+.choices button:hover { background: var(--light); color: var(--ink); }
+.circle-guides { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.circle-guides .read { color: var(--ink); }
+
+@media (max-width: 640px) {
+  .circle { padding: 14px 12px 16px; border-radius: 22px; }
+  .circle li { max-width: 94%; gap: 8px; }
+  .circle li > button { width: 40px; height: 40px; }
+  .circle-guides { grid-template-columns: 1fr; gap: 0; }
+}

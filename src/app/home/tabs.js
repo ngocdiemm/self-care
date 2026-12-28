@@ -1,4 +1,4 @@
-/* Rows of tabs: the districts, the groups of the open district, and the steps of a group that has parts. */
+/* Rows of tabs: the districts, the groups of the open district, and the parts of a group: steps in order, or places. */
 const SAVED = 'saved';
 const home = { tab: 'mental', groups: {}, parts: {} };
 const openGroup = (district) => district.groups[home.groups[district.id] || 0];
@@ -28,5 +28,5 @@ const groupTabsHtml = (district, open) =>
   district.groups.length < 2 ? '' : `<div class="groups" role="tablist" aria-label="${say(UI.topics)}">${district.groups.map((group) => tabHtml('group', group.index, group === open, say(group.title))).join('')}</div>`;
 
 const partTabsHtml = (group, open) =>
-  `<div class="parts" role="tablist" aria-label="${say(group.title)}">${group.parts.map((part) => tabHtml('part', part.index, part === open, `<i>${part.index + 1}</i><span>${say(part.title)}</span>`)).join('')}</div>
+  `<div class="parts" role="tablist" aria-label="${say(group.title)}">${group.parts.map((part) => tabHtml('part', part.index, part === open, `${group.isExercise ? `<i>${part.index + 1}</i>` : ''}<span>${say(part.title)}</span>`)).join('')}</div>
   <p class="part-hint">${say(open.hint)}</p>`;

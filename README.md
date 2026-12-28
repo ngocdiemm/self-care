@@ -9,7 +9,7 @@ Web self-care cho phụ nữ tự tin, hiện đại, bằng tiếng Anh, tiến
 | Skin care | Everyday skin, Skin worries | 10 |
 | Body care | Fresh and soft, At home in your body, Fashion | 19 |
 | Physical care | Move, Full body, Eat, sleep, rest | 31 |
-| Special days | Holidays, Little celebrations | 10 |
+| Special days | Holidays, Little celebrations, Trips (Guangzhou, Japan) | 21 |
 
 Mỗi bài có 4 đến 6 lời khuyên, một câu để tự nói với mình và một việc nhỏ để làm trong tối nay. Bài có thể lưu lại ở tab **Saved**. Ô cửa đã sáng và bài đã lưu chỉ nằm trong trình duyệt.
 
@@ -57,6 +57,7 @@ src/content
   guides/<chủ đề>/<nhóm>  en.js, vi.js, zh.js: bài đọc
   talk                    nhân vật, tâm trạng, lời thoại chung
   talk/chats              lời thoại theo từng nhóm bài: defineChats(<id nhóm>, {<nhân vật>: ...})
+  talk/circles            cả nhóm nói chuyện với nhau dưới mỗi mục: defineCircle(<id nhóm hoặc phần>, ...)
   words                   chữ trên nút bấm và chữ trong hình
   dictionary              từ điển, chia theo chữ cái
 src/art
@@ -87,7 +88,7 @@ Nhóm `full-body` chia thành sáu bước theo thứ tự một buổi tập (`
 3. Thêm từ mới vào `src/content/dictionary` theo dạng `[tiếng Anh, tiếng Việt, tiếng Trung (pinyin)]`.
 4. Tăng số `?v=` ở mọi link trong `index.html` để trình duyệt tải file mới.
 
-Thêm một nhóm bài mới thì thêm cả `defineChats` cho nhóm đó, đủ năm nhân vật.
+Thêm một nhóm bài mới thì thêm cả `defineChats` cho nhóm đó, đủ năm nhân vật, và một `defineCircle` để cả nhóm trò chuyện với nhau. Trong Trips, mỗi nơi đến (`guangzhou`, `japan`) có lời thoại và khung cảnh riêng.
 
 Không đổi `id` của bài đã có, vì ô cửa sổ và bài đã lưu được nhớ theo `id`.
 

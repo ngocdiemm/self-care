@@ -10,11 +10,11 @@ const showGuide = (guide) => {
   /* an exercise is shown first, so that you can move along while you read */
   const demo = group.isExercise ? `<div class="demo">${storyHtml(id)}</div>` : '';
   const step = part
-    ? `<p class="step"><i>${part.index + 1}</i>${say(part.title)}<small>${part.guides.indexOf(guide) + 1}/${part.guides.length}</small></p>`
+    ? `<p class="step">${group.isExercise ? `<i>${part.index + 1}</i>` : ''}${say(part.title)}<small>${part.guides.indexOf(guide) + 1}/${part.guides.length}</small></p>`
     : '';
   const next = GUIDES[(index + 1) % GUIDES.length];
   const { place } = STORIES[id];
-  const back = fill(UI.back, { place: `${say(district.title)}, ${say(group.title)}` });
+  const back = fill(UI.back, { place: `${say(district.title)}, ${say((group.isExercise ? group : part || group).title)}` });
   document.title = `${title} | Bling City`;
   $('#page').className = `reading ${district.id} at-${place}`;
   $('#page').innerHTML =

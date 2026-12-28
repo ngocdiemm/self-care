@@ -220,6 +220,26 @@ const SCENE_WORDS = {
   'start slowly': ['bắt đầu từ từ', '慢慢开始'],
   'ticket for one': ['vé một người', '单人票'],
   'warm, not hot': ['ấm, đừng nóng', '温水，不要烫'],
+
+  /* trips */
+  TEA: ['TRÀ', '茶'],
+  SWEETS: ['CHÈ', '糖水'],
+  NOODLES: ['MÌ', '面'],
+  PAY: ['TRẢ', '支付'],
+  'passport, phone,|power bank': ['hộ chiếu, điện thoại,|sạc dự phòng', '护照、手机、|充电宝'],
+  'old streets': ['phố cổ', '老街'],
+  tea: ['trà', '茶'],
+  river: ['sông', '江边'],
+  'one more photo!': ['thêm một tấm nữa!', '再来一张！'],
+  '1 book rooms': ['1 đặt phòng', '1 订房'],
+  '2 train card': ['2 thẻ tàu', '2 交通卡'],
+  '3 some cash': ['3 ít tiền mặt', '3 一点现金'],
+  TOKYO: ['TOKYO', '东京'],
+  KYOTO: ['KYOTO', '京都'],
+  OSAKA: ['OSAKA', '大阪'],
+  'quiet voices,|kind steps': ['nói khẽ,|đi nhẹ', '轻声说，|慢慢走'],
+  'wash first': ['tắm sạch trước', '先洗干净'],
+  spring: ['mùa xuân', '春天'],
 };
 
 /** The words of a picture in the open language. Names, numbers and brands stay as they are. */

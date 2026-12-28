@@ -8,13 +8,18 @@ const ENDINGS = [
   [TALK.bye, ['bye']],
 ];
 
-/** The topic of the open page: a group of guides, the saved guides or the journal. */
+/** What the friends talk about in a group: each trip is a topic of its own, the steps of an exercise are not. */
+const topicOf = (group, part) => (part && CHATS[part.id] ? part.id : group.id);
+
+/** The topic of the open page: a group of guides, a trip, the saved guides or the journal. */
 const topicOfPage = () => {
   const { guide, isJournal } = routeOf();
   if (isJournal) return 'journal';
-  if (guide) return guide.group.id;
+  if (guide) return topicOf(guide.group, guide.part);
   const district = DISTRICTS.find(({ id }) => id === home.tab);
-  return district ? openGroup(district).id : SAVED;
+  if (!district) return SAVED;
+  const group = openGroup(district);
+  return topicOf(group, openPart(group));
 };
 
 /** The same thing in every language, made from the words of a guide. */
