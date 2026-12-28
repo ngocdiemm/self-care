@@ -57,9 +57,9 @@ const UI = {
   ],
   hello: ['Hello, I am Natalie', 'Xin chào, mình là Natalie', '你好，我是 Natalie'],
   guests: [
-    'This website is made by me and intended only for me. I am happy that you found it by chance. You are welcome here as a guest, so feel free to look around.',
-    'Trang web này do mình làm và chỉ dành cho riêng mình. Mình rất vui vì bạn đã tình cờ thấy nó. Bạn được chào đón ở đây như một vị khách, cứ thoải mái tham quan nhé.',
-    '这个网站是我做的，也只是为我自己做的。你偶然发现了它，我很高兴。欢迎你来做客，请随意参观。',
+    'This website is made by me and intended only for me and my three friends: Sherry, Cheryl and Vilect. I am happy that you found it by chance. You are welcome here as a guest, so feel free to look around.',
+    'Trang web này do mình làm, chỉ dành cho mình và ba người bạn của mình: Sherry, Cheryl và Vilect. Mình rất vui vì bạn đã tình cờ thấy nó. Bạn được chào đón ở đây như một vị khách, cứ thoải mái tham quan nhé.',
+    '这个网站是我做的，只为我自己和我的三个朋友：Sherry、Cheryl 和 Vilect。你偶然发现了它，我很高兴。欢迎你来做客，请随意参观。',
   ],
   disclaimer: [
     'Disclaimer: Please do not assume that the information and lessons here are good or right for everyone.',
