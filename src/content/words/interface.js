@@ -62,8 +62,8 @@ const UI = {
     '这个网站是我做的，也只是为我自己做的。你偶然发现了它，我很高兴。欢迎你来做客，请随意参观。',
   ],
   disclaimer: [
-    'Disclaimer: please do not assume that the information and lessons here are good or right for everyone.',
-    'Lưu ý: xin đừng cho rằng thông tin và bài học ở đây là tốt hay phù hợp với tất cả mọi người.',
+    'Disclaimer: Please do not assume that the information and lessons here are good or right for everyone.',
+    'Lưu ý: Xin đừng cho rằng thông tin và bài học ở đây là tốt hay phù hợp với tất cả mọi người.',
     '免责声明：请不要认为这里的信息和课程对每个人都好、都适合。',
   ],
   pickHint: [

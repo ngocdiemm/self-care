@@ -46,6 +46,7 @@ defineWords([
   ['cervical cancer', 'ung thư cổ tử cung', '宫颈癌 (gōngjǐng ái); 宫颈'],
   ['cervical screening', 'tầm soát ung thư cổ tử cung', '宫颈筛查 (gōngjǐng shāichá)'],
   ['chair', 'ghế', '椅子 (yǐzi)'],
+  ['chance', 'cơ hội; sự tình cờ', '机会 (jīhuì); 偶然'],
   ['change', 'thay đổi; sự thay đổi; biến đổi; đổi', '改变 (gǎibiàn); 变化; 更换; 换; 换掉; 换个'],
   ['change the subject', 'đổi chủ đề; chuyển chủ đề', '换个话题 (huàn gè huàtí)'],
   ['chapter', 'chương; giai đoạn', '章节 (zhāngjié); 篇章'],
