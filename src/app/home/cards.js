@@ -19,7 +19,7 @@ const districtHtml = (district) => {
   const cards = part
     ? partTabsHtml(group, part) + cardsHtml(part.guides, group.isExercise)
     : cardsHtml(group.guides);
-  return head + cards + circleHtml(topicOf(group, part));
+  return head + cards;
 };
 
 const savedHtml = () => {
