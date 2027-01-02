@@ -1,6 +1,6 @@
 /* Rows of tabs: the districts, the groups of the open district, and the parts of a group: steps in order, or places. */
 const SAVED = 'saved';
-const home = { tab: 'mental', groups: {}, parts: {} };
+const home = { tab: 'mental', groups: {}, parts: {}, pages: {} };
 const openGroup = (district) => district.groups[home.groups[district.id] || 0];
 const openPart = (group) => group.parts?.[home.parts[group.id] || 0];
 

@@ -15,6 +15,8 @@ Mỗi bài có 4 đến 6 lời khuyên, một câu để tự nói với mình 
 
 Cuối mỗi trang có footer (`src/app/footer.js`): lời chào của Natalie, lời mời khách tham quan và một lưu ý. Tulip vẽ ở `src/art/shapes/tulips.js`: mọc trong cỏ, cắm bình hoặc thành bó.
 
+Nhóm nào có hơn 10 bài thì chia trang, mỗi trang 2 hàng 5 cột trên màn hình rộng (`PAGE_SIZE` trong `src/app/home/cards.js`).
+
 Bấm vào bong bóng trên đầu nhân vật để trò chuyện với Natalie, Vilect, Sherry, Cheryl hoặc chú mèo Meow. Mỗi nhân vật có lời thoại riêng ở từng nhóm bài, ở tab Saved và ở trang nhật ký; khi mở một bài thì họ nói về chính bài đó. Lời thoại soạn sẵn trong `src/content/talk`, không có gì được gửi đi.
 
 ## Nhật ký và đăng nhập

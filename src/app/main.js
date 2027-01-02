@@ -24,6 +24,8 @@ const openRoute = () => {
     home.tab = guide.district.id;
     home.groups[home.tab] = guide.group.index;
     if (guide.part) home.parts[guide.group.id] = guide.part.index;
+    const list = guide.part || guide.group;
+    home.pages[list.id] = pageOf(list.guides, guide); // the way back leads to the page with this guide
   } else if (tab) home.tab = tab;
   renderPage(true);
   if (tab) $('.districts').scrollIntoView();
@@ -45,11 +47,24 @@ const selectTab = ({ group, tab }) => {
   $(`[data-group="${group}"][data-tab="${tab}"]`).focus({ preventScroll: true });
 };
 
+const turnPage = ({ list, page }, name) => {
+  const top = scrollY;
+  home.pages[list] = Number(page);
+  showHome();
+  scrollTo(0, top);
+  const cards = $('.cards');
+  if (cards.getBoundingClientRect().top < $('.districts').offsetHeight) cards.scrollIntoView();
+  const same = $$('.pager button').find((button) => button.ariaLabel === name && !button.disabled);
+  (same || $('.pager [aria-current]')).focus({ preventScroll: true });
+};
+
 document.addEventListener('click', (event) => {
+  const turn = event.target.closest('[data-page]');
   const tab = event.target.closest('[role="tab"]');
   const toggle = event.target.closest('[data-toggle]');
   const link = event.target.closest('a[href^="#"]');
   if (tab) selectTab(tab.dataset);
+  if (turn) turnPage(turn.dataset, turn.ariaLabel);
   if (toggle) toggleMark(toggle);
   if (link && !event.defaultPrevented && link.getAttribute('href') === location.hash) openRoute(); // same page again
 });

@@ -14,7 +14,20 @@
 .empty { max-width: 62em; margin-top: 18px; padding: 8px 16px; border-radius: 16px; background: rgb(29 21 82 / .62); font-size: 16px; }
 .empty { font-size: 18px; }
 
+/* Long lists turn pages. The last page keeps the height of a full one, so the picture below does not jump. */
+.cards { scroll-margin-top: 100px; }
+.paged { grid-template-rows: repeat(2, 1fr); }
+.paged .card { min-height: 148px; } /* room for three lines */
+.pager { display: flex; justify-content: center; gap: 8px; margin-top: 18px; }
+.pager button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 2px solid rgb(255 255 255 / .3); border-radius: 50%; background: rgb(29 21 82 / .6); font-weight: 700; line-height: 1; }
+.pager button:hover:enabled { border-color: var(--light); }
+.pager [aria-current] { border-color: var(--light); background: var(--light); color: var(--ink); }
+.pager :disabled { opacity: .35; cursor: default; }
+.pager svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+
 @media (max-width: 1020px) {
+  .paged { grid-template-rows: none; }
+  .paged .card { min-height: 118px; }
   .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
