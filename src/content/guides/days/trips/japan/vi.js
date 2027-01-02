@@ -1,27 +1,27 @@
 translateGuides('vi', {
   'trip-jp-plan': {
     title: 'Cách chuẩn bị cho chuyến đi Nhật',
-    why: 'Du lịch Nhật khá dễ, vì mọi thứ đâu vào đó và mọi người hay giúp đỡ. Vài chuẩn bị nhỏ sẽ làm chuyến đi nhẹ nhàng hơn nữa.',
+    why: 'Vài chuẩn bị nhỏ giúp chuyến đi Nhật của bạn nhẹ nhàng và dễ dàng.',
     tips: [
       [
         'Đặt phòng sớm',
-        'Mùa hoa anh đào, cuối tháng 4 đầu tháng 5 và tháng 11, phòng tốt hết rất nhanh. Đặt phòng trước, tính chi tiết sau.',
-      ],
-      [
-        'Có một thẻ đi tàu',
-        'Thẻ như Suica hoặc ICOCA giúp bạn chạm là lên tàu, xe buýt và trả tiền ở nhiều cửa hàng nhỏ. Một số điện thoại cũng cài được thẻ này.',
-      ],
-      [
-        'Mang theo ít tiền mặt',
-        'Hầu hết nơi nào cũng nhận thẻ, nhưng quán nhỏ, chùa và xe buýt có thể cần tiền xu. Máy rút tiền trong cửa hàng tiện lợi nhận nhiều thẻ nước ngoài.',
+        'Mùa hoa anh đào, cuối tháng 4, đầu tháng 5 và tháng 11, phòng tốt hết rất nhanh. Đặt phòng trước, tính chi tiết sau.',
       ],
       [
         'Đọc quy định mới nhất',
         'Nhập cảnh, mua hàng miễn thuế và thuế du lịch đã thay đổi trong năm 2026. Hãy xem trang chính thức ngay trước khi bay.',
       ],
       [
-        'Hành lý nhẹ, đi bộ nhiều',
-        'Có ngày bạn đi tới mười lăm ngàn bước. Mang đôi giày đã quen chân, và tất không thủng, vì bạn sẽ phải cởi giày.',
+        'Mang giày êm và tất lành',
+        'Có ngày bạn đi tới mười lăm ngàn bước, nên hãy mang đôi giày đã quen chân. Mang tất không thủng, vì bạn sẽ phải cởi giày.',
+      ],
+      [
+        'Mang theo ít tiền mặt',
+        'Hầu hết nơi nào cũng nhận thẻ, nhưng quán nhỏ, chùa và xe buýt có thể cần tiền xu. Máy rút tiền trong cửa hàng tiện lợi nhận nhiều thẻ nước ngoài.',
+      ],
+      [
+        'Lấy một thẻ đi tàu',
+        'Dùng thẻ như Suica hoặc ICOCA để đi tàu, xe buýt và trả tiền ở nhiều cửa hàng nhỏ. Một số điện thoại cũng cài được thẻ này.',
       ],
     ],
     say: 'Mình đi thật nhẹ, cả trong túi lẫn trong đầu.',
@@ -29,27 +29,28 @@ translateGuides('vi', {
   },
   'trip-jp-route': {
     title: 'Cách lên kế hoạch tuần đầu ở Nhật',
-    why: 'Nhiều người cố đi sáu thành phố trong bảy ngày, rồi chỉ nhớ các nhà ga. Hai hoặc ba nơi là nhiều rồi.',
+    why: 'Bạn đi kỹ hai hoặc ba nơi, không mất cả tuần ở nhà ga.',
     tips: [
+      ['Chọn hai hoặc ba nơi', 'Đừng cố đi sáu thành phố trong bảy ngày. Bắt đầu với Tokyo và Kyoto.'],
       [
-        'Ba ngày ở Tokyo',
+        'Ở Tokyo ba ngày',
         'Buổi sáng ghé một khu, buổi tối ghé một khu. Thử Asakusa lúc sớm, và Shibuya khi đèn đã sáng.',
       ],
       [
-        'Ba ngày ở Kyoto',
-        'Tới Fushimi Inari lúc bình minh, trước khi đông người. Dành một buổi chiều cho một khu vườn, không làm gì khác.',
+        'Ở Kyoto ba ngày',
+        'Tới Fushimi Inari lúc bình minh, trước khi đông người. Dành một buổi chiều chỉ để ngắm một khu vườn.',
       ],
       [
-        'Một ngày ở Osaka hoặc Nara',
-        'Osaka để ăn và vui nhộn, Nara để ngắm nai và cây cổ thụ. Cả hai cách Kyoto chưa tới một tiếng.',
+        'Thêm một ngày ở gần đó',
+        'Chọn Osaka để ăn uống vui chơi, hoặc Nara để ngắm nai và cây cổ thụ. Cả hai cách Kyoto chưa tới một tiếng.',
       ],
       [
         'So giá vé tàu',
-        'Vé tàu trọn gói không phải lúc nào cũng rẻ hơn. Hãy cộng tiền vé lẻ trước, rồi mới quyết định.',
+        'Cộng tiền các vé lẻ lại. Rồi so với vé tàu trọn gói, vì vé này không phải lúc nào cũng rẻ hơn.',
       ],
       [
         'Gửi vali đi trước',
-        'Khách sạn có thể gửi hành lý sang khách sạn tiếp theo, thường là hôm sau tới. Vali lớn trên tàu cao tốc có thể cần chỗ ngồi đặc biệt.',
+        'Nhờ khách sạn gửi vali sang khách sạn tiếp theo, thường hôm sau là tới. Vali lớn trên tàu cao tốc có thể cần chỗ ngồi đặc biệt.',
       ],
     ],
     say: 'Mình xem ít hơn, và cảm nhận nhiều hơn.',
@@ -57,55 +58,52 @@ translateGuides('vi', {
   },
   'trip-jp-eat': {
     title: 'Cách ăn ngon ở Nhật',
-    why: 'Bạn không cần nhà hàng nổi tiếng. Có những bữa ngon nhất lại rẻ, ngồi ăn ở quầy, một mình mà vui.',
+    why: 'Bạn có thể ăn ngon ở Nhật mà không tốn nhiều tiền, kể cả khi đi một mình.',
     tips: [
       [
-        'Tìm máy bán vé',
-        'Ở nhiều quán mì, bạn mua vé ở cửa rồi đưa cho đầu bếp. Máy có hình ảnh nên rất dễ chọn.',
+        'Mua bữa sáng ở cửa hàng tiện lợi',
+        'Thử cơm nắm, sandwich trứng và trà nóng. Ăn gần cửa hàng, đừng vừa đi vừa ăn.',
       ],
       [
-        'Ăn một mình không có gì phải ngại',
-        'Ghế ở quầy sinh ra cho một người. Nhiều người vẫn ăn như vậy, và không ai nhìn bạn đâu.',
+        'Mua vé ở quán mì',
+        'Nhiều quán mì có máy bán vé ở cửa, có máy còn in hình món ăn. Mua vé rồi đưa cho đầu bếp.',
       ],
       [
-        'Để ý đôi đũa',
+        'Ngồi ở quầy nếu đi một mình',
+        'Ghế ở quầy dành cho một người. Nhiều người vẫn ăn một mình, nên bạn không cần ngại.',
+      ],
+      [
+        'Dùng đũa cho đúng phép',
         'Đừng cắm đũa đứng trong bát cơm, và đừng chuyền thức ăn từ đũa sang đũa. Cả hai đều gợi nhớ tới đám tang.',
       ],
       [
-        'Không cần tiền boa',
-        'Phục vụ tốt đã nằm trong giá. Một nụ cười và câu “gochisosama” khi ra về là đủ.',
-      ],
-      [
-        'Yêu cửa hàng tiện lợi',
-        'Cơm nắm, sandwich trứng và trà nóng là bữa sáng ngon. Ăn gần cửa hàng, đừng vừa đi vừa ăn.',
+        'Nói cảm ơn, không cần tiền boa',
+        'Phục vụ tốt đã nằm trong giá. Khi ra về, hãy mỉm cười và nói “gochisosama”.',
       ],
     ],
     say: 'Bàn một người vẫn là một bàn đầy đủ.',
-    tonight: 'Tập nói “gochisosama”, cảm ơn vì bữa ăn.',
+    tonight: 'Tập nói “gochisosama”, nghĩa là cảm ơn vì bữa ăn.',
   },
   'trip-jp-manners': {
     title: 'Cách làm một vị khách tử tế ở Nhật',
-    why: 'Bạn sẽ có lúc làm sai, và mọi người sẽ bỏ qua. Điều họ để ý là bạn có cố gắng.',
+    why: 'Bạn biết mình nên làm gì, và mọi người thấy bạn có cố gắng.',
     tips: [
-      [
-        'Giữ yên lặng trên tàu',
-        'Để điện thoại ở chế độ im lặng và đừng nghe gọi. Khi đông người, đeo ba lô ra phía trước.',
-      ],
-      [
-        'Tự mang rác của mình',
-        'Ngoài đường có rất ít thùng rác. Mang theo một túi nhỏ, rồi đổ ở khách sạn.',
-      ],
-      [
-        'Hỏi trước khi chụp ảnh',
-        'Ở Kyoto, một số hẻm riêng tại Gion không cho khách vào, và chụp ảnh ở đó có thể bị phạt. Đừng bao giờ đi theo hay chạm vào geiko hoặc maiko.',
-      ],
-      [
-        'Cởi giày, mang dép',
-        'Nếu sàn nhà cao lên một bậc, hãy cởi giày. Dép nhà vệ sinh thì để lại trong nhà vệ sinh.',
-      ],
       [
         'Học ba từ',
         '“Sumimasen” là xin lỗi, “arigato gozaimasu” là cảm ơn, “onegaishimasu” là làm ơn. Bạn sẽ dùng chúng cả ngày.',
+      ],
+      [
+        'Giữ yên lặng trên tàu',
+        'Để điện thoại ở chế độ im lặng và đừng nghe gọi. Khi tàu đông, đeo ba lô ra phía trước.',
+      ],
+      ['Tự mang rác của mình', 'Ngoài đường có rất ít thùng rác. Mang theo một túi nhỏ, rồi đổ ở khách sạn.'],
+      [
+        'Hỏi trước khi chụp ảnh',
+        'Ở Gion, Kyoto, một số hẻm riêng không cho khách vào, và chụp ảnh ở đó có thể bị phạt. Đừng bao giờ đi theo hay chạm vào geiko hoặc maiko.',
+      ],
+      [
+        'Cởi giày khi vào nhà',
+        'Hãy cởi giày khi thấy sàn nhà cao lên một bậc. Dép nhà vệ sinh chỉ dùng trong nhà vệ sinh.',
       ],
     ],
     say: 'Mình là khách, và mình được chào đón.',
@@ -113,27 +111,28 @@ translateGuides('vi', {
   },
   'trip-jp-onsen': {
     title: 'Cách tận hưởng lần tắm onsen đầu tiên',
-    why: 'Suối nước nóng có thể làm bạn ngại, vì ai cũng khỏa thân. Năm phút sau bạn thấy chẳng ai để ý, và đó là một bài học dễ thương.',
+    why: 'Bạn biết phải làm gì, nên lần đầu tắm suối nước nóng sẽ bớt ngại.',
     tips: [
       [
-        'Tắm sạch trước',
-        'Ngồi xuống chỗ vòi sen và tắm kỹ bằng xà bông. Bồn nước chỉ để ngâm ấm, không phải để tắm rửa.',
+        'Kiểm tra xem bạn có nên ngâm không',
+        'Đừng ngâm khi đang sốt, có vết thương hở hoặc vừa uống rượu bia. Nếu bạn đang mang thai hoặc có bệnh tim, hãy hỏi bác sĩ trước.',
       ],
       [
-        'Không đồ bơi, khăn nhỏ',
-        'Hầu hết bồn tắm chia riêng nữ và nam, và không được mặc đồ bơi. Khăn nhỏ thì để ngoài nước, chẳng hạn đặt trên đầu.',
+        'Thuê bồn riêng nếu bạn ngại',
+        'Nhiều nhà trọ cho thuê bồn riêng theo giờ. Cách này cũng hợp nếu bạn có hình xăm, vì một số nơi không cho vào.',
       ],
       [
-        'Ngại? Hãy thuê bồn riêng',
-        'Nhiều nhà trọ cho thuê bồn riêng theo giờ. Đây cũng là lựa chọn tốt nếu bạn có hình xăm, vì một số nơi không cho vào.',
+        'Cởi hết quần áo',
+        'Hầu hết bồn tắm chia riêng nữ và nam, và không được mặc đồ bơi. Chỉ mang theo một chiếc khăn nhỏ.',
       ],
       [
-        'Ngắn và chậm',
-        'Ngâm năm tới mười phút, rồi ra ngoài uống nước. Đừng ngâm sau khi uống rượu bia, và dừng lại nếu thấy chóng mặt.',
+        'Tắm sạch bằng xà bông trước',
+        'Ngồi xuống chỗ vòi sen và tắm thật kỹ. Bồn nước chỉ để ngâm ấm, không phải để tắm rửa.',
       ],
+      ['Vào bồn ngâm', 'Ngâm năm tới mười phút. Để khăn nhỏ ngoài nước, chẳng hạn đặt trên đầu.'],
       [
-        'Biết khi nào nên đợi',
-        'Đừng ngâm khi đang sốt hoặc có vết thương hở. Nếu bạn đang mang thai hoặc có bệnh tim, hãy hỏi bác sĩ trước.',
+        'Ra ngoài và uống nước',
+        'Bước ra từ từ rồi nghỉ một chút. Nếu thấy chóng mặt khi đang ngâm, hãy dừng lại ngay.',
       ],
     ],
     say: 'Cơ thể này đã đưa mình tới đây. Giờ nó được nghỉ.',
@@ -141,24 +140,26 @@ translateGuides('vi', {
   },
   'trip-jp-seasons': {
     title: 'Cách chọn mùa đi Nhật',
-    why: 'Không có mùa nào sai, mỗi lần là một nước Nhật khác. Hãy chọn thời tiết bạn thích, đừng chọn tấm ảnh nổi tiếng nhất.',
+    why: 'Bạn đi vào lúc thời tiết mình thích và biết trước sẽ gặp những gì.',
     tips: [
+      ['Viết ra những tháng bạn rảnh', 'Sau đó đọc về từng mùa ở dưới. Gạch bỏ mùa bạn không thích.'],
       [
-        'Mùa xuân ngắm hoa',
-        'Ở Tokyo và Kyoto, anh đào thường nở từ cuối tháng 3 đến đầu tháng 4. Đẹp, đông và đắt.',
+        'Chọn mùa xuân để ngắm anh đào',
+        'Ở Tokyo và Kyoto, hoa thường nở từ cuối tháng 3 đến đầu tháng 4. Cảnh rất đẹp, nhưng đông và đắt.',
       ],
       [
-        'Mùa hè đi lễ hội',
+        'Chọn mùa hè để đi lễ hội',
         'Tháng 7 và tháng 8 có pháo hoa và áo yukata, nhưng trời rất nóng. Nghỉ buổi trưa và uống nhiều nước.',
       ],
       [
-        'Mùa thu ngắm lá đỏ',
+        'Chọn mùa thu để ngắm lá đỏ',
         'Ở Kyoto, lá thường đẹp nhất từ giữa tháng 11 đến đầu tháng 12. Hãy đi từ sáng sớm.',
       ],
       [
-        'Mùa đông tìm bình yên',
-        'Trời trong, dễ thấy núi Phú Sĩ hơn, và miền bắc có tuyết dày. Ngâm suối nóng giữa trời tuyết thì khó mà quên.',
+        'Chọn mùa đông để ngắm tuyết',
+        'Trời trong và dễ thấy núi Phú Sĩ hơn. Lên miền bắc nếu thích tuyết dày, hoặc thử ngâm suối nóng.',
       ],
+      ['Chốt một mùa', 'Chọn thời tiết bạn thích nhất. Đừng chọn chỉ vì một tấm ảnh nổi tiếng.'],
     ],
     say: 'Mùa của mình sẽ tới, và mình sẽ có mặt.',
     tonight: 'Viết ra tháng làm bạn mỉm cười.',

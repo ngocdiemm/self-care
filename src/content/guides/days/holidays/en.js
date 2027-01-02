@@ -2,23 +2,26 @@ defineGuides('days', 'holidays', [
   {
     id: 'day-lunar-new-year',
     title: 'Things to do on Lunar New Year',
-    why: 'The new year is a fresh page: a clean home, a full table and everyone back together.',
+    why: 'You start the new year with a clean home and a good meal with family.',
     tips: [
-      ['Clean and let go', 'Sweep the house before the first day. Give away clothes you no longer wear.'],
+      ['Clean the house', 'Sweep every room before the first day. Give away clothes you no longer wear.'],
       [
-        'Bring home spring',
-        'Choose fresh flowers or a branch full of blossoms. Hang something red and gold.',
+        'Decorate with flowers',
+        'Buy fresh flowers or a branch full of blossoms. Hang up something red and gold.',
       ],
-      ['Cook one family dish', 'Make a favourite dish with your mum. Write her recipe down.'],
       [
         'Prepare lucky money',
         'Put new notes in red envelopes for children and grandparents. A kind wish matters more than the amount.',
       ],
+      ['Cook one family dish', 'Make a favourite dish with your mum. Write her recipe down.'],
       [
-        'Wear an ao dai or a qipao',
-        'Choose the one that makes you feel lovely. Take one good photo with the whole family, every single year.',
+        'Wear an ao dai or qipao',
+        'Choose the one you feel lovely in. Take one good photo with the whole family, every year.',
       ],
-      ['Answer questions with a smile', '“When will you marry?” “When I am ready, auntie. Try this candy!”'],
+      [
+        'Answer hard questions with a smile',
+        'If they ask about marriage, say: “When I am ready, auntie. Try this candy!”',
+      ],
     ],
     say: 'New year, soft heart, fresh start.',
     tonight: 'Call home and ask what you can bring or cook.',
@@ -26,23 +29,23 @@ defineGuides('days', 'holidays', [
   {
     id: 'day-christmas',
     title: 'Things to do on Christmas',
-    why: 'Christmas can be cosy even without snow, a big party or an expensive tree.',
+    why: 'You get a cosy Christmas without snow, a big party or an expensive tree.',
     tips: [
-      ['Light up one corner', 'A small tree, warm lights and your favourite mug are enough.'],
       [
-        'Give small and personal',
-        'A letter, a photo in a frame or homemade cookies. Set a budget and keep it.',
+        'Set a budget and prepare gifts',
+        'Give a letter, a photo in a frame or homemade cookies. Do not spend more than your budget.',
+      ],
+      ['Decorate one corner', 'Put a small tree and warm lights in one corner. Add your favourite mug.'],
+      ['Do one kind thing', 'Give away toys or warm clothes. You can also invite a friend who is alone.'],
+      [
+        'Make a plan if you’re alone',
+        'Before the day comes, choose a nice meal, a film and a friend to call. A plan helps you feel less lonely.',
       ],
       [
-        'See the lights',
-        'Walk through the city in the evening with someone you like. Dress warm and buy something hot.',
+        'Walk and see the lights',
+        'Go out in the evening with someone you like. Dress warm and buy a hot drink or snack.',
       ],
-      ['Watch one classic film', 'Blanket, popcorn, phone away.'],
-      ['Do something kind', 'Give toys or warm clothes, or invite a friend who is alone.'],
-      [
-        'Alone this year? Plan it',
-        'Choose a nice meal, a call and a film before the day comes. A plan keeps loneliness small.',
-      ],
+      ['Watch one classic film', 'Get a blanket and popcorn. Put your phone away until the film ends.'],
     ],
     say: 'Warm light, slow evening, enough.',
     tonight: 'Write the names of three people and one small gift idea for each.',
@@ -50,20 +53,29 @@ defineGuides('days', 'holidays', [
   {
     id: 'day-new-year-eve',
     title: 'Things to do on New Year’s Eve',
-    why: 'You do not need a perfect party. You only need a gentle goodbye and a small hello.',
+    why: 'You end the year calmly, get home safely and start the new one rested.',
     tips: [
-      ['Look back kindly', 'Write ten good moments of the year. Your photos will help you remember.'],
-      ['Leave something behind', 'Write one thing you are done with, then tear up the paper.'],
-      ['Choose one word', 'Not ten resolutions. One word for the year, like “brave”, “calm” or “healthy”.'],
       [
-        'Find a place for the fireworks',
-        'A rooftop, a bridge or your window. Go early and keep your bag close.',
+        'Write ten good moments',
+        'Think about the past year and write a list. Look at your photos to help you remember.',
       ],
       [
-        'Plan the way home',
-        'Book a ride before midnight, share your location, and never go with a drunk driver.',
+        'Write one thing to stop',
+        'Choose one thing you do not want next year. Write it on paper, then tear the paper up.',
       ],
-      ['Sleep in', 'Let the first morning be slow. Nothing has to start at 6 am.'],
+      [
+        'Choose one word',
+        'Pick one word for the new year, like “brave”, “calm” or “healthy”. You do not need ten resolutions.',
+      ],
+      [
+        'Plan your way home',
+        'Book a ride before midnight and share your location with a friend. Never go with a drunk driver.',
+      ],
+      [
+        'Go early to see the fireworks',
+        'Choose a rooftop, a bridge or your own window. Keep your bag close to you.',
+      ],
+      ['Sleep late the next morning', 'Turn off your alarm. Do not plan anything for 6 am.'],
     ],
     say: 'I am proud of the year I survived and the woman I became.',
     tonight: 'Scroll through your photos and save ten favourites in one album.',
@@ -71,17 +83,29 @@ defineGuides('days', 'holidays', [
   {
     id: 'day-valentine',
     title: 'Things to do on Valentine’s Day',
-    why: 'Love has many forms: a partner, a friend, your family, and you.',
+    why: 'You show love to a partner, a friend, your family or yourself.',
     tips: [
       [
-        'Write it by hand',
-        'Three sentences about what you love in them. They will keep it longer than flowers.',
+        'Say what you would like',
+        'Tell your partner before the day, so they do not have to guess. Say: “I would love flowers.”',
       ],
-      ['Cook together', 'Pasta, candles, a playlist. It is often nicer than a crowded restaurant.'],
-      ['Repeat your first date', 'Go back to the same street, the same drink, and take the same photo.'],
-      ['Celebrate your friends', 'Send flowers to your best friend or have dinner with the girls.'],
-      ['Date yourself', 'Buy the roses, wear the dress, see the film. Being single is not a waiting room.'],
-      ['Say what you want', 'Do not make them guess. “I would love flowers” is a romantic sentence too.'],
+      [
+        'Write a card by hand',
+        'Write three sentences about what you love in them. They may keep it longer than flowers.',
+      ],
+      [
+        'Cook dinner together',
+        'Make pasta, light candles and play music. It is often nicer than a crowded restaurant.',
+      ],
+      [
+        'Repeat your first date',
+        'Go back to the same street and order the same drink. Take the same photo again.',
+      ],
+      ['Do something for your friends', 'Send flowers to your best friend. Or have dinner with the girls.'],
+      [
+        'Take yourself out',
+        'If you are single, buy yourself roses. Wear a dress you love and go to see a film.',
+      ],
     ],
     say: 'I give love, and I am worth receiving it.',
     tonight: 'Write a short love note, to someone or to yourself.',
@@ -89,20 +113,26 @@ defineGuides('days', 'holidays', [
   {
     id: 'day-mid-autumn',
     title: 'Things to do at the Mid-Autumn Festival',
-    why: 'The moon is at its brightest, so go outside, look up and share something sweet.',
+    why: 'You enjoy the bright moon and something sweet with people you love.',
     tips: [
-      ['Share a mooncake', 'Cut it small and drink tea with it. Try one new flavour.'],
       [
         'Make a lantern',
-        'A star lantern from paper and bamboo, or any shape you like. Do it with the children in your family.',
+        'Use paper and bamboo to make a star, or any shape you like. Ask the children in your family to help.',
       ],
       [
-        'Walk on a lantern street',
-        'Go early, wear comfortable shoes and enjoy the drums and the lion dance.',
+        'Call someone far away',
+        'Call before dinner and ask how they are. Tell them to look at the moon tonight too.',
       ],
-      ['Take moon photos', 'Hold the phone still, tap on the moon and lower the brightness.'],
-      ['Tell the old stories', 'The rabbit on the moon, or what your parents did as children.'],
-      ['Call the ones far away', 'You are looking at the same moon.'],
+      ['Share a mooncake', 'Cut it into small pieces and drink tea with it. Try one new flavour.'],
+      [
+        'Tell an old story',
+        'Talk about the rabbit on the moon. Or ask your parents what they did as children.',
+      ],
+      [
+        'Visit a lantern street',
+        'Go early and wear comfortable shoes. Watch the lion dance and listen to the drums.',
+      ],
+      ['Take a photo of the moon', 'Hold your phone still and tap on the moon. Then lower the brightness.'],
     ],
     say: 'Under this moon, nobody I love is far.',
     tonight: 'Step outside tonight and look at the moon for two minutes.',

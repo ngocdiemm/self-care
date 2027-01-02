@@ -2,16 +2,25 @@ defineGuides('days', 'celebrations', [
   {
     id: 'day-birthday',
     title: 'Things to do on your birthday',
-    why: 'It is not about getting older. It is a day to be glad that you are here.',
+    why: 'You have a happy birthday without waiting for others to plan it.',
     tips: [
-      ['Begin with a treat', 'A good breakfast, nice clothes and no hurry.'],
-      ['Write to your future self', 'One page about this year. Open it on your next birthday.'],
-      ['Tell people your plan', '“Dinner on Friday, come!” Do not wait and hope that someone remembers.'],
-      ['Buy yourself one gift', 'Something you will still like next year.'],
-      ['Thank your mum', 'It is her day too. Call her or bring her flowers.'],
       [
-        'Feeling sad? That is normal',
-        'Many people do. Keep the day small and be with one person who is easy.',
+        'Invite people early',
+        'Do not wait for people to remember. Send a message: “Dinner on Friday, come!”',
+      ],
+      [
+        'Eat a good breakfast',
+        'Wear nice clothes and eat slowly. Keep the morning free, so you do not have to hurry.',
+      ],
+      ['Thank your mum', 'It is her day too. Call her or bring her flowers.'],
+      ['Buy yourself one gift', 'Choose something you will still like next year.'],
+      [
+        'Make it small if you’re sad',
+        'Many people feel sad on their birthday, and it is normal. Spend time with one person who is easy to be with.',
+      ],
+      [
+        'Write to your future self',
+        'In the evening, write one page about this year. Open it on your next birthday.',
       ],
     ],
     say: 'I am glad I was born.',
@@ -20,14 +29,17 @@ defineGuides('days', 'celebrations', [
   {
     id: 'day-womens-day',
     title: 'Things to do on Women’s Day',
-    why: 'On 8 March, or on any day you like, celebrate the women who hold you up, and yourself.',
+    why: 'On 8 March, or any day, you thank the women who help you, and yourself.',
     tips: [
-      ['Thank three women', 'Your mother, a teacher, a colleague. Tell them exactly what they gave you.'],
-      ['Bring flowers home', 'For your mum, your grandma, and your own table.'],
-      ['Support a woman’s work', 'Buy from her shop, read her book, share her page.'],
-      ['Book your health check', 'Give your body one appointment this month.'],
-      ['Learn one right you have', 'About pay, leave or safety at work. Knowing it makes you stronger.'],
-      ['Take the evening off', 'No cooking and no cleaning today. Let others do it.'],
+      [
+        'Thank three women',
+        'Choose your mother, a teacher or a colleague, for example. Tell each one exactly what she gave you.',
+      ],
+      ['Buy flowers', 'Give some to your mum and your grandma. Keep a few for your own table.'],
+      ['Support one woman’s work', 'Buy from her shop or read her book. You can also share her page.'],
+      ['Book a health check', 'Call or go online today. Choose a day this month.'],
+      ['Learn one of your rights', 'Read about pay, leave or safety at work.'],
+      ['Rest this evening', 'Do not cook or clean tonight. Ask someone else to do it.'],
     ],
     say: 'I stand on the shoulders of strong women.',
     tonight: 'Send a voice message to a woman who changed your life.',
@@ -35,17 +47,26 @@ defineGuides('days', 'celebrations', [
   {
     id: 'day-girls-night',
     title: 'Things to do on a girls’ night',
-    why: 'Pyjamas, snacks and honest talk. It is cheaper than a spa and just as good.',
+    why: 'You have a fun, honest evening with friends, and it costs less than a spa.',
     tips: [
-      ['Keep it easy', 'Everyone brings one snack. Nobody cleans before and everybody helps after.'],
       [
-        'Do your skin together',
-        'Face masks, nail polish and a silly photo. Test new products on your arm first.',
+        'Ask everyone to bring one snack',
+        'Do not clean before they come. Everybody helps you clean up after.',
       ],
-      ['Swap clothes', 'Each brings three things she no longer wears. New wardrobe, no money.'],
-      ['Ask better questions', '“What are you proud of this year?” or “What do you need more of?”'],
-      ['Make a playlist', 'Every friend adds five songs. Dance to at least two.'],
-      ['Get home safely', 'Sleep over, or send “I am home” before bed.'],
+      [
+        'Swap clothes',
+        'Each friend brings three things she no longer wears. Try them on and choose something new for free.',
+      ],
+      ['Make a playlist together', 'Every friend adds five songs. Dance to at least two.'],
+      [
+        'Do your skin and nails',
+        'Test new products on your arm first. Then put on face masks and nail polish, and take a silly photo.',
+      ],
+      [
+        'Ask one deeper question',
+        'Try this: “What are you proud of this year?” Or ask: “What do you need more of?”',
+      ],
+      ['Get home safely', 'Sleep at your friend’s home. Or go home and send “I am home” before bed.'],
     ],
     say: 'My friends are my favourite medicine.',
     tonight: 'Send “Pyjama night?” with two dates to your group chat.',
@@ -53,14 +74,20 @@ defineGuides('days', 'celebrations', [
   {
     id: 'day-rainy',
     title: 'Things to do on a rainy Sunday',
-    why: 'The rain gives you permission to stay in. Take it.',
+    why: 'You rest at home and feel ready for Monday.',
     tips: [
-      ['Make something hot', 'Ginger tea, cocoa or a big pot of soup that also feeds you on Monday.'],
-      ['Read by the window', 'Twenty pages and a blanket. The phone can stay in the other room.'],
-      ['Take a long, warm bath', 'Or a slow shower, then lotion and clean pyjamas.'],
-      ['Tidy one drawer', 'Only one. Play music and stop when it is done.'],
-      ['Watch or make something', 'An old film, a drawing, a cake that may fail.'],
-      ['Prepare a soft Monday', 'Choose your clothes, pack your bag and go to bed early.'],
+      [
+        'Make something hot',
+        'Make ginger tea or cocoa. Or cook a big pot of soup, so you can eat it on Monday too.',
+      ],
+      ['Read twenty pages', 'Sit by the window with a blanket. Leave your phone in the other room.'],
+      ['Tidy one drawer', 'Play music while you do it. Stop when this one drawer is done.'],
+      [
+        'Watch or make something',
+        'Watch an old film, draw or bake a cake. It is fine if the cake goes wrong.',
+      ],
+      ['Take a warm bath or shower', 'Take your time. Then put on lotion and clean pyjamas.'],
+      ['Prepare for Monday', 'Choose your clothes and pack your bag. Then go to bed early.'],
     ],
     say: 'Slow days are part of a good life.',
     tonight: 'Put a book, a blanket and a mug in one cosy place.',
@@ -68,20 +95,27 @@ defineGuides('days', 'celebrations', [
   {
     id: 'day-summer',
     title: 'Things to do in summer',
-    why: 'Sun, sea and lighter clothes. Plan a little, then leave room for surprises.',
+    why: 'You enjoy the sun and the sea, and stay safe in the heat.',
     tips: [
       [
-        'Take a small trip',
-        'Two days by the sea or in the mountains is enough. Share your plan with someone.',
+        'Plan a small trip',
+        'Two days by the sea or in the mountains is enough. Tell someone where you are going.',
       ],
-      ['Protect your skin', 'SPF 50, a hat, shade at noon, and sunscreen again every two hours.'],
-      ['Try one new thing', 'Paddle board, a pottery class or the night market in the next town.'],
-      ['Wear the swimsuit', 'Every body is a beach body. The sea does not check.'],
+      [
+        'Protect your skin',
+        'Use SPF 50, wear a hat and stay in the shade at noon. Put on sunscreen again every two hours.',
+      ],
       ['Drink more water', 'Carry a bottle and eat watermelon. Leave the sun if you feel dizzy.'],
-      ['Do nothing for one afternoon', 'A hammock, a book, and no photos to post.'],
+      ['Wear your swimsuit', 'Put it on and go into the sea. Every body is fine for the beach.'],
+      [
+        'Try one new thing',
+        'Try a paddle board or a pottery class. Or visit the night market in the next town.',
+      ],
+      ['Rest for one afternoon', 'Lie in a hammock with a book. Do not take photos to post.'],
     ],
     say: 'I let the sun in.',
     tonight: 'Choose one weekend and one place, and message a friend about it.',
-    care: 'Strong headache, vomiting or confusion after heat is an emergency. Move into the shade, cool the body and call for medical help.',
+    care:
+      'Strong headache, vomiting or confusion after heat is an emergency. Move into the shade, cool the body and call for medical help.',
   },
 ]);

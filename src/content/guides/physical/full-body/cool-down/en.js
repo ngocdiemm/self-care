@@ -5,16 +5,17 @@ defineGuides(
     {
       id: 'fb-cool-down',
       title: 'How to cool down',
-      why: 'Two quiet minutes tell your body that the work is done. This one is called child’s pose.',
+      why: 'Two quiet minutes tell your body that the workout is over.',
       tips: [
+        ['Kneel on the mat', 'Sit back on your heels.'],
+        ['Reach your hands forward', 'Rest your head on the mat. This is called child’s pose.'],
+        ['Breathe slowly ten times', 'Then bring your hands back and sit up.'],
         [
-          'Do it',
-          'Kneel, sit back on your heels and reach your hands forward. Rest your head on the mat and breathe slowly.',
+          'Check how it feels',
+          'Feel a soft stretch along your back, sides and hips. A stretch is a pull, never a sharp pain. Do not push into pain.',
         ],
-        ['Feel it here', 'A soft stretch along your back, your sides and your hips.'],
-        ['Common mistake', 'Pushing into pain. A stretch is a pull, never a sharp feeling.'],
         [
-          'Easier or harder',
+          'Choose your version',
           'Easier: put a pillow between your bottom and your heels. More: walk both hands to one side, then to the other.',
         ],
       ],

@@ -1,95 +1,81 @@
 translateGuides('vi', {
   'family-talk': {
     title: 'Cách trò chuyện với ba mẹ',
-    why: 'Ba mẹ lớn lên trong một thế giới khác. Hai bên sẽ không đồng ý với nhau mọi chuyện, nhưng vẫn có thể thấy gần gũi.',
+    why: 'Bạn vẫn có thể gần gũi với ba mẹ, kể cả khi hai bên không đồng ý.',
     tips: [
+      ['Bắt đầu bằng một câu hỏi dễ', 'Hỏi về một món ăn, một bài hát hoặc ba mẹ đã gặp nhau thế nào.'],
       [
-        'Bắt đầu từ chuyện nhỏ',
-        'Hỏi về một món ăn, một bài hát hay chuyện ba mẹ gặp nhau thế nào. Những câu chuyện dễ mở đường cho những chuyện khó.',
+        'Kể về cuộc sống hằng ngày',
+        'Hãy nói “Con làm việc trên mạng, nên ở nhà trông con hay bận.” Ba mẹ thường lo về những gì mình không thấy.',
       ],
       [
-        'Giải thích thế giới của bạn',
-        '“Con làm việc trên mạng, nên ở nhà trông con vẫn bận.” Ba mẹ thường lo về những điều họ không nhìn thấy.',
-      ],
-      [
-        'Tìm tình thương sau lời nói',
-        '“Con ăn cơm chưa?” hay “Con gầy quá” có thể là cách ba mẹ nói “Ba mẹ thương con”.',
+        'Lắng nghe sự quan tâm',
+        '“Con ăn cơm chưa?” có thể nghĩa là “Ba mẹ thương con.” Hãy trả lời ấm áp, như “Dạ con ăn canh rồi. Còn ba mẹ?”',
       ],
       [
         'Giữ bình tĩnh khi bất đồng',
-        '“Con hiểu vì sao ba mẹ lo. Con sẽ suy nghĩ thêm.” Bạn không cần phải thắng hay nhượng bộ ngay hôm nay.',
+        'Hãy nói “Con hiểu vì sao ba mẹ lo. Con sẽ suy nghĩ thêm.” Bạn không cần quyết định ngay hôm nay.',
       ],
     ],
-    say: 'Mình và ba mẹ nói những ngôn ngữ yêu thương khác nhau.',
+    say: 'Mình và ba mẹ thể hiện tình thương theo những cách khác nhau.',
     tonight: 'Gọi về nhà và hỏi một câu về hồi ba mẹ còn trẻ.',
   },
   'build-boundaries': {
     title: 'Cách xây dựng ranh giới lành mạnh',
-    why: 'Ranh giới không phải là bức tường. Nó là một cánh cửa, và bạn quyết định khi nào nó mở.',
+    why: 'Giới hạn rõ ràng bảo vệ thời gian và sức lực của bạn, và bạn là người quyết định.',
     tips: [
+      ['Tìm điều làm bạn bực', 'Nhớ lại một lần bạn đồng ý rồi sau đó thấy bực. Chỗ đó cần một giới hạn.'],
       [
-        'Lần theo sự ấm ức',
-        'Nếu bạn đồng ý rồi sau đó thấy bực, nghĩa là có một giới hạn bạn chưa nói ra. Hãy bắt đầu từ đó.',
+        'Chọn một giới hạn nhỏ',
+        'Bắt đầu với điều dễ, như không trả lời tin nhắn sau chín giờ tối hoặc không cho mượn chiếc váy bạn thích nhất.',
       ],
       [
-        'Từ chối trong một câu',
-        '“Cảm ơn bạn đã rủ, nhưng lần này mình không được rồi.” Không kể dài dòng, không bịa lý do.',
+        'Từ chối bằng một câu',
+        'Hãy nói “Cảm ơn bạn đã hỏi, nhưng lần này mình không làm được.” Đừng bịa lý do.',
       ],
       [
-        'Chuẩn bị cho chút khó chịu',
-        'Những người từng thích việc bạn luôn đồng ý có thể sẽ phàn nàn. Điều đó không có nghĩa là bạn sai.',
-      ],
-      [
-        'Bắt đầu từ điều dễ',
-        'Không trả lời tin nhắn sau chín giờ tối. Không cho mượn chiếc váy bạn thích nhất. Những giới hạn nhỏ luyện cho bạn những giới hạn lớn.',
+        'Bình tĩnh nếu họ phàn nàn',
+        'Giữ giới hạn của bạn và nói lại đúng câu đó. Họ phàn nàn không có nghĩa là bạn sai.',
       ],
     ],
-    say: 'Mỗi lời từ chối bảo vệ một lời đồng ý quan trọng hơn.',
-    tonight: 'Chọn một giới hạn nhỏ và nói với một người trong tuần này.',
+    say: 'Khi nói không, mình giữ thời gian cho điều quan trọng.',
+    tonight: 'Chọn một giới hạn nhỏ để nói với một người trong tuần này.',
   },
   'deal-family-pressure': {
     title: 'Cách đối diện với áp lực gia đình',
-    why: '“Chừng nào con lấy chồng?” có thể xuất phát từ tình thương mà vẫn thấy nặng nề. Bạn có thể tôn trọng gia đình và vẫn giữ cuộc sống của riêng mình.',
+    why: 'Bạn có thể tôn trọng gia đình mà vẫn tự chọn cuộc sống của mình.',
     tips: [
       [
-        'Nghe nỗi lo phía sau',
-        'Nhiều ba mẹ hỏi vì họ lo cho bạn. “Con biết ba mẹ muốn con được bình an” có thể làm câu chuyện dịu lại.',
-      ],
-      [
         'Chuẩn bị một câu trả lời',
-        '“Có tin gì con sẽ báo ngay. Vườn nhà mình dạo này sao rồi?” Lần nào cũng nói kèm một nụ cười.',
+        'Khi bị hỏi “Bao giờ con lấy chồng?”, hãy tập nói “Khi nào có tin con sẽ báo. Vườn nhà mình dạo này sao rồi ạ?”',
       ],
+      ['Mỉm cười khi nói', 'Lần nào được hỏi cũng dùng đúng câu đó.'],
+      ['Cho họ thấy bạn hiểu', 'Nhiều ba mẹ hỏi vì họ lo. Hãy nói “Con biết ba mẹ muốn con được an toàn.”'],
+      ['Cho họ thấy cuộc sống của bạn', 'Kể cho họ nghe về công việc, tiền tiết kiệm và bạn bè của bạn.'],
       [
-        'Cho xem bằng chứng, không phải lời hứa',
-        'Cho ba mẹ thấy cuộc sống bình yên của bạn: công việc, tiền tiết kiệm, bạn bè. Nó trả lời được nhiều hơn một cuộc cãi vã.',
-      ],
-      [
-        'Chọn đúng lúc',
-        'Đừng bàn chuyện lớn giữa bàn ăn đông người. Hãy nói với một người, ở chỗ riêng tư, khi không ai mệt.',
+        'Nói riêng với một người',
+        'Với chuyện lớn, chọn lúc không ai mệt. Tránh nói giữa bữa cơm đông người.',
       ],
     ],
     say: 'Mình có thể thương gia đình mà vẫn tự chọn cho mình.',
-    tonight: 'Viết câu trả lời một câu của bạn và tập nói thành tiếng.',
+    tonight: 'Viết câu trả lời ngắn của bạn và tập nói thành tiếng.',
   },
   'family-ageing': {
     title: 'Cách chăm sóc ba mẹ khi về già',
-    why: 'Rồi một ngày, vai trò bắt đầu đổi chỗ. Bạn có thể chăm sóc ba mẹ bằng tình thương mà vẫn chăm sóc chính mình.',
+    why: 'Bạn có thể chăm ba mẹ bằng tình thương mà vẫn chăm sóc chính mình.',
     tips: [
+      ['Hỏi trước khi giúp', 'Hãy nói “Con đi khám cùng ba mẹ nhé?” Để ba mẹ tự quyết định.'],
       [
-        'Hỏi trước khi giúp',
-        '“Con đi khám cùng ba mẹ thì có đỡ hơn không?” Ba mẹ vẫn là người lớn, và lòng tự trọng rất quan trọng.',
+        'Lập một danh sách sức khỏe',
+        'Ghi lại thuốc, bác sĩ, giấy tờ và số điện thoại. Giữ một bản ở nhà và một bản trong điện thoại.',
       ],
       [
-        'Lập danh sách đơn giản',
-        'Ghi lại thuốc men, bác sĩ, giấy tờ và số điện thoại. Giữ một bản ở nhà và một bản trong điện thoại.',
+        'Chia việc với người thân',
+        'Nói chuyện với anh chị em và họ hàng. Quyết định ai làm gì, vì một người không thể lo hết.',
       ],
       [
-        'Chia sẻ công việc',
-        'Bàn với anh chị em và họ hàng xem ai làm việc gì. Một người không thể gánh hết được.',
-      ],
-      [
-        'Tận hưởng thời gian bên ba mẹ ngay bây giờ',
-        'Chụp ảnh, nấu ăn cùng nhau, ghi lại những câu chuyện của ba mẹ. Không phải lần về thăm nào cũng phải nói chuyện sức khỏe.',
+        'Tận hưởng thời gian bên nhau',
+        'Có những lần về thăm, đừng nói chuyện sức khỏe. Hãy chụp ảnh, nấu ăn cùng nhau và ghi âm chuyện ba mẹ kể.',
       ],
     ],
     say: 'Mình là một người con gái tốt, ngay cả khi mình nghỉ ngơi.',
@@ -98,21 +84,12 @@ translateGuides('vi', {
   },
   'family-live': {
     title: 'Cách sống chung với gia đình khi đã trưởng thành',
-    why: 'Sống cùng gia đình có thể ấm áp, tiết kiệm, và hơi chật chội một chút. Những thói quen tốt giữ cho tình thương ở lại.',
+    why: 'Quy tắc rõ ràng và thói quen tốt giúp việc sống chung với gia đình dễ chịu và ấm áp hơn.',
     tips: [
-      [
-        'Thống nhất những điều cơ bản',
-        'Nói chuyện về hóa đơn, dọn dẹp, khách khứa và giờ yên tĩnh. Quy tắc rõ ràng ngăn được những cơn giận âm thầm.',
-      ],
-      [
-        'Tự giác làm phần của mình',
-        'Nấu ăn vào thứ Ba, trả một hóa đơn, đi đổ rác. Điều đó cho thấy ở nhà này bạn đã là người lớn.',
-      ],
-      [
-        'Tạo một góc riêng',
-        'Một cánh cửa đóng, tai nghe hoặc một tiếng ở quán cà phê. Cần không gian riêng không phải là thiếu tình thương.',
-      ],
-      ['Dành thời gian vui bên nhau', 'Mỗi tuần một bữa cơm không điện thoại, không chuyện cãi vã cũ.'],
+      ['Thống nhất quy tắc trong nhà', 'Nói về hóa đơn, dọn dẹp, khách đến chơi và giờ yên tĩnh.'],
+      ['Tự làm phần việc của mình', 'Nấu cơm mỗi thứ Ba, trả một hóa đơn, hoặc đi đổ rác.'],
+      ['Dành chút thời gian một mình', 'Đóng cửa phòng, đeo tai nghe, hoặc ra quán cà phê một tiếng.'],
+      ['Ăn cùng nhau mỗi tuần một bữa', 'Cất điện thoại đi. Đừng nhắc lại chuyện cãi nhau cũ.'],
     ],
     say: 'Mình có thể sống ở nhà mà vẫn có cuộc sống riêng.',
     tonight: 'Làm một việc nhà mà thường ngày người khác vẫn làm.',

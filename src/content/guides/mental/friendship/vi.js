@@ -1,47 +1,33 @@
 translateGuides('vi', {
   'be-a-good-friend': {
     title: 'Cách làm một người bạn tốt',
-    why: 'Tình bạn bền chặt bảo vệ sức khỏe và trái tim bạn. Nó lớn lên từ những quan tâm nhỏ mà đều đặn.',
+    why: 'Quan tâm nhỏ mà đều đặn giúp tình bạn bền chặt, và tình bạn tốt bảo vệ sức khỏe của bạn.',
     tips: [
-      [
-        'Hỏi trước, rồi lắng nghe',
-        'Trước khi khuyên, hãy hỏi “Bạn muốn nghe góp ý, hay muốn mình ngồi nghe thôi?”',
-      ],
-      [
-        'Nhớ những điều nhỏ',
-        'Ghi lại buổi phỏng vấn, kỳ thi, ngày sinh nhật của bạn mình. Một câu ngắn “Hôm đó sao rồi?” cũng rất ý nghĩa.',
-      ],
-      [
-        'Ăn mừng thật to',
-        'Hãy thật lòng vui khi điều tốt đến với bạn ấy. Ánh sáng của bạn ấy không làm ánh sáng của bạn nhỏ đi.',
-      ],
-      [
-        'Nói điều khó một cách nhẹ nhàng',
-        'Nếu có chuyện làm bạn tổn thương, hãy nói với bạn ấy, đừng nói với cả thế giới. Bạn tốt thì có thể hàn gắn với nhau.',
-      ],
+      ['Hỏi bạn ấy cần gì', 'Trước khi khuyên, hãy hỏi “Bạn muốn nghe góp ý, hay muốn mình lắng nghe thôi?”'],
+      ['Ghi lại ngày quan trọng của bạn ấy', 'Lưu buổi phỏng vấn, kỳ thi và sinh nhật của bạn ấy vào lịch.'],
+      ['Nhắn tin sau đó', 'Hỏi “Hôm nay sao rồi?” Một dòng ngắn là đủ.'],
+      ['Chúc mừng tin vui của bạn ấy', 'Gọi cho bạn ấy hoặc nói “Mình mừng cho bạn quá!”'],
+      ['Nói với bạn ấy nếu bạn buồn', 'Nói riêng với bạn ấy, thật nhẹ nhàng. Đừng kể với mọi người khác.'],
     ],
     say: 'Mình trao đi kiểu tình bạn mà mình mong được nhận.',
-    tonight: 'Gửi cho một người bạn một tin nhắn chỉ để nói vì sao bạn trân trọng bạn ấy.',
+    tonight: 'Gửi cho một người bạn một tin nhắn nói vì sao bạn trân trọng bạn ấy.',
   },
   'friend-make': {
     title: 'Cách kết bạn khi đã trưởng thành',
-    why: 'Ra trường rồi, bạn bè không còn tự nhiên xuất hiện nữa. Không phải chỉ mình bạn như vậy đâu. Người lớn kết bạn bằng cách gặp đi gặp lại cùng những người ấy.',
+    why: 'Người lớn kết bạn bằng cách gặp đi gặp lại những người quen mặt.',
     tips: [
       [
-        'Quay lại cùng một nơi',
-        'Tham gia một lớp học, câu lạc bộ hoặc một khung giờ tập gym và đi đều trong hai tháng. Những gương mặt quen sẽ dần thành bạn.',
+        'Tham gia một hoạt động hằng tuần',
+        'Chọn một lớp học, câu lạc bộ hoặc một khung giờ ở phòng tập. Đi đều trong hai tháng.',
+      ],
+      ['Nói một câu nhỏ', 'Thử nói “Túi của bạn xinh quá” hoặc “Bạn mới đến đây lần đầu à?”'],
+      [
+        'Rủ một người đi cà phê',
+        'Nói rõ thời gian. Hãy nói “Lát nữa mình đi uống cà phê. Bạn đi cùng không?”',
       ],
       [
-        'Mở lời bằng một câu nhỏ',
-        '“Túi của bạn xinh quá” hay “Bạn mới đến đây lần đầu à?” là đủ rồi. Bạn không cần phải thú vị, chỉ cần thật sự quan tâm.',
-      ],
-      [
-        'Rủ một điều thật nhỏ',
-        '“Lát nữa mình đi uống cà phê. Bạn đi cùng không?” Giờ giấc và địa điểm rõ ràng hiệu quả hơn câu “hôm nào gặp nhau nhé”.',
-      ],
-      [
-        'Nhắn lại một lần',
-        'Hôm sau, hãy gửi một tin nhắn ngắn. Hầu hết mọi người đều vui, và cũng ngại ngùng y như bạn.',
+        'Nhắn tin vào hôm sau',
+        'Nhắn một lần thôi, như “Hôm qua nói chuyện vui ghê.” Phần lớn mọi người đều vui, và cũng ngại như bạn.',
       ],
     ],
     say: 'Ngoài kia có người đang mong có một người bạn như mình.',
@@ -49,23 +35,20 @@ translateGuides('vi', {
   },
   'friend-drift': {
     title: 'Cách đối diện với một tình bạn đang xa dần',
-    why: 'Người ta chuyển nhà, kết hôn, đổi việc và trưởng thành. Một tình bạn có thể lặng đi mà chẳng ai làm gì sai cả.',
+    why: 'Bạn có thể chủ động liên lạc với người bạn đã ít nói chuyện, và ổn với mọi kết quả.',
     tips: [
+      ['Gửi một tấm ảnh hay câu đùa cũ', 'Viết “Cái này làm mình nhớ đến bạn.” Đừng đòi bạn ấy trả lời.'],
       [
-        'Chủ động liên lạc trước',
-        'Gửi một tấm ảnh hay một câu đùa cũ, không ép phải trả lời: “Thấy cái này mình nhớ đến bạn.”',
+        'Hỏi thăm bạn ấy',
+        'Hãy nói “Mình nhớ tụi mình ghê. Bạn ổn không?” Tránh nói “Bạn chẳng bao giờ gọi cho mình.”',
       ],
       [
-        'Hỏi han, đừng trách móc',
-        '“Mình nhớ tụi mình ngày trước. Bạn ổn không?” sẽ mở ra một cánh cửa. “Bạn chẳng bao giờ gọi cho mình” thì đóng nó lại.',
+        'Gặp thưa hơn nếu cần',
+        'Nếu gặp hằng tuần khó quá, thử gặp hai lần một năm. Ít thời gian hơn không phải lúc nào cũng là ít thương hơn.',
       ],
       [
-        'Để tình bạn đổi hình dạng',
-        'Bạn gặp mỗi tuần có thể thành bạn gặp mỗi năm hai lần. Ít thời gian hơn không phải lúc nào cũng là ít thương hơn.',
-      ],
-      [
-        'Để nó nghỉ ngơi nếu cần',
-        'Nếu suốt một thời gian dài chỉ có mình bạn cố gắng, bạn có thể dừng lại. Hãy biết ơn những gì đã có, và cho phép mình buồn một chút.',
+        'Dừng lại nếu chỉ mình bạn cố',
+        'Nếu chuyện này kéo dài lâu, bạn có thể ngừng nhắn. Hãy biết ơn, và cho phép mình buồn một chút.',
       ],
     ],
     say: 'Mình có thể nhớ một người mà vẫn ổn.',
@@ -73,20 +56,14 @@ translateGuides('vi', {
   },
   'deal-loneliness': {
     title: 'Cách vượt qua cảm giác cô đơn',
-    why: 'Thấy cô đơn không có nghĩa là bạn có gì không ổn. Đó là một tín hiệu, giống như cơn đói, báo rằng bạn cần sự kết nối.',
+    why: 'Tiếp xúc nhỏ mà đều đặn với mọi người có thể giúp bạn bớt cô đơn.',
     tips: [
+      ['Chào một người hôm nay', 'Ngẩng lên và nói chuyện một phút với hàng xóm hoặc bạn pha cà phê.'],
+      ['Nhắn cho một người bạn cũ', 'Chọn một người bạn đang nhớ. Viết “Mình thấy cái này và nghĩ đến bạn.”'],
+      ['Rủ một người trong tuần này', 'Hỏi “Thứ Bảy đi cà phê không?” Nhiều người cũng đang chờ được rủ.'],
       [
-        'Đến nơi có những gương mặt quen',
-        'Tình bạn cần nhiều lần gặp gỡ nho nhỏ. Một lớp học hằng tuần hiệu quả hơn một bữa tiệc lớn.',
-      ],
-      ['Hãy là người rủ trước', 'Nhiều người cũng đang chờ một lời rủ. “Thứ Bảy đi cà phê không?” là đủ.'],
-      [
-        'Đánh thức tình bạn cũ',
-        'Nhắn cho một người bạn nhớ: “Mình thấy cái này nên nghĩ đến bạn.” Hầu hết mọi người đều vui khi nhận được.',
-      ],
-      [
-        'Tính cả những lần chạm nhỏ',
-        'Vài câu chuyện với hàng xóm hay bạn pha cà phê giúp ích nhiều hơn bạn nghĩ. Hãy ngẩng lên và chào một tiếng.',
+        'Tham gia một lớp hằng tuần',
+        'Đi đều mỗi tuần để gặp lại những người đó nhiều lần. Cách này hiệu quả hơn một bữa tiệc lớn.',
       ],
     ],
     say: 'Ngoài kia có người đang mong gặp một người bạn như mình.',
@@ -94,24 +71,19 @@ translateGuides('vi', {
   },
   'deal-toxic-people': {
     title: 'Cách ứng xử với người độc hại',
-    why: 'Bạn không thể thay đổi cách người khác cư xử. Bạn có thể thay đổi việc họ chạm được đến bạn bao nhiêu.',
+    why: 'Bạn không thay đổi được họ, nhưng bạn bảo vệ được thời gian, bí mật và năng lượng của mình.',
     tips: [
       [
-        'Tin vào điều lặp lại',
-        'Ai cũng có ngày tệ. Nhưng nếu lần nào gặp xong bạn cũng thấy mình nhỏ bé, đó là một thông tin.',
+        'Để ý cảm giác sau khi gặp',
+        'Ai cũng có ngày không vui. Nhưng nếu lần nào gặp xong bạn cũng thấy mình nhỏ bé, hãy coi trọng điều đó.',
       ],
       [
-        'Chia sẻ ít lại',
-        'Hãy dành kế hoạch, bí mật và điểm yếu của bạn cho những người biết nâng niu chúng. Ngắn gọn, lịch sự và nhạt nhẽo là đủ.',
+        'Kể với họ ít hơn',
+        'Dự định, bí mật và điểm yếu, chỉ kể với người biết giữ gìn. Trả lời ngắn và lịch sự.',
       ],
-      [
-        'Đặt giới hạn và hệ quả',
-        '“Nếu bạn quát, mình sẽ rời đi.” Rồi hãy rời đi thật. Giới hạn mà không có hành động thì chỉ là điều ước.',
-      ],
-      [
-        'Đừng chịu đựng một mình',
-        'Kể cho một người bạn, chị em gái hoặc quản lý nghe chuyện đang xảy ra. Đôi mắt người ngoài giúp bạn tin vào mắt mình hơn.',
-      ],
+      ['Nói ra giới hạn của bạn', 'Nói rõ bạn sẽ làm gì, như “Nếu bạn hét lên, mình sẽ đi.”'],
+      ['Làm đúng điều đã nói', 'Nếu họ hét lên, hãy rời đi thật.'],
+      ['Kể với người bạn tin', 'Nói với bạn bè, chị em hoặc quản lý về chuyện đang xảy ra.'],
     ],
     say: 'Sự bình yên là lý do đủ tốt để rời khỏi căn phòng.',
     tonight: 'Viết ra ai cho bạn năng lượng và ai lấy nó đi.',

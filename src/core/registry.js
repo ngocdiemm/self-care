@@ -18,6 +18,7 @@ const defineDistrict = (district) =>
 
 /**
  * The guides of one group, in English. Their order here is the order on the page.
+ * The tips are steps, in the order to do them: [what to do, how].
  * @param {{id, title, why, tips: [string, string][], say, tonight, care?}[]} guides
  * Guide ids are saved in the browser: never change them once the site is online.
  */

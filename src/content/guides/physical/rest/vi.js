@@ -1,45 +1,45 @@
 translateGuides('vi', {
   'rest-sleep': {
     title: 'Cách ngủ ngon hơn',
-    why: 'Giấc ngủ là liệu pháp làm đẹp và bồi bổ trí não rẻ nhất bạn từng tìm được. Hầu hết người lớn cần bảy đến chín tiếng.',
+    why: 'Ngủ ngon là cách rất rẻ để chăm sóc nhan sắc và đầu óc của bạn.',
     tips: [
+      ['Dậy cùng một giờ', 'Chọn một giờ và giữ mỗi ngày. Cuối tuần cũng vậy nhé.'],
       [
-        'Giữ một giờ thức dậy',
-        'Dậy vào khoảng cùng một giờ, cả cuối tuần cũng vậy. Đồng hồ sinh học thích sự đều đặn.',
-      ],
-      ['Để buổi tối dịu lại', 'Một tiếng trước khi ngủ, giảm bớt đèn và cất điện thoại đi.'],
-      [
-        'Để ý cà phê',
-        'Caffeine có thể ở lại trong cơ thể nhiều tiếng. Hãy cố uống ly cuối trước đầu giờ chiều.',
+        'Uống ly cà phê cuối thật sớm',
+        'Uống xong trước đầu giờ chiều. Caffeine có thể ở lại trong cơ thể nhiều tiếng.',
       ],
       [
-        'Rời giường nếu vẫn thức',
-        'Sau khoảng hai mươi phút, hãy dậy và làm gì đó yên tĩnh. Quay lại khi bạn thấy buồn ngủ.',
+        'Dành bảy đến chín tiếng để ngủ',
+        'Hầu hết người lớn cần chừng đó. Muốn dậy lúc bảy giờ sáng, hãy ngủ trong khoảng mười giờ tới nửa đêm.',
+      ],
+      ['Giảm bớt đèn', 'Làm việc này một tiếng trước khi ngủ. Cất luôn điện thoại đi.'],
+      [
+        'Rời giường nếu không ngủ được',
+        'Sau khoảng hai mươi phút, làm gì đó yên tĩnh, như đọc sách. Buồn ngủ thì quay lại giường.',
       ],
     ],
     say: 'Tối nay thành phố cứ sáng đèn mà không cần mình.',
-    tonight: 'Chọn một giờ tắt đèn, và bắt đầu chuẩn bị trước đó ba mươi phút.',
+    tonight: 'Chọn một giờ tắt đèn, và chuẩn bị đi ngủ trước đó ba mươi phút.',
     care: 'Nếu bạn ngủ kém hầu hết các đêm trong một tháng trở lên, hãy hỏi bác sĩ. Có những cách điều trị mất ngủ rất tốt.',
   },
   'rest-eat': {
     title: 'Cách ăn uống lành mạnh mà không cần ăn kiêng',
-    why: 'Chế độ ăn kiêng khắt khe rất khó giữ. Một đĩa ăn đơn giản mà bạn thích sẽ dễ theo được nhiều năm hơn.',
+    why: 'Bạn ăn tốt được lâu dài, vì bữa ăn đơn giản dễ giữ hơn ăn kiêng khắt khe.',
     tips: [
+      ['Lấy rau quả đầy nửa đĩa', 'Dùng rau và trái cây. Ví dụ: thật nhiều rau xanh và vài lát cà chua.'],
       [
-        'Xây một đĩa ăn cân bằng',
-        'Một nửa là rau và trái cây, một phần tư là chất đạm, một phần tư là ngũ cốc nguyên hạt hoặc tinh bột khác.',
+        'Thêm đạm và tinh bột',
+        'Một phần tư là chất đạm, như trứng hoặc cá. Một phần tư còn lại là ngũ cốc nguyên hạt hoặc tinh bột khác.',
+      ],
+      ['Ăn đúng giờ', 'Cố gắng đừng bỏ bữa. Bỏ bữa thì buổi tối bạn dễ vừa mệt vừa đói.'],
+      ['Để món ăn vặt trong túi', 'Chọn món đơn giản, như một trái chuối hoặc ít hạt.'],
+      [
+        'Mỗi ngày thêm một món tốt',
+        'Chọn thêm một món rau, một trái cây hoặc một ly nước. Bạn chưa cần bỏ món nào cả.',
       ],
       [
-        'Ăn đều đặn',
-        'Bỏ bữa thường dẫn đến một buổi tối vừa mệt vừa đói. Hãy để sẵn món ăn vặt đơn giản trong túi.',
-      ],
-      [
-        'Thêm vào trước khi bớt đi',
-        'Thêm một món rau, một loại trái cây, một ly nước. Những điều tốt sẽ lặng lẽ chiếm nhiều chỗ hơn.',
-      ],
-      [
-        'Không món nào là tội lỗi',
-        'Hãy ngồi xuống thưởng thức miếng bánh cùng bạn bè, rồi thôi không nghĩ nữa. Cảm giác tội lỗi chẳng có vitamin nào.',
+        'Ăn bánh cùng bạn bè',
+        'Ngồi xuống và ăn chậm rãi. Bạn không làm gì sai, nên đừng tự phạt mình sau đó.',
       ],
     ],
     say: 'Mình cho mình ăn như cho một người mình thương.',
@@ -47,44 +47,37 @@ translateGuides('vi', {
   },
   'rest-water': {
     title: 'Cách uống đủ nước',
-    why: 'Chỉ thiếu nước nhẹ thôi cũng có thể làm bạn đau đầu và khó tập trung hơn.',
+    why: 'Uống đủ nước có thể giúp bạn bớt đau đầu và dễ tập trung hơn.',
     tips: [
+      ['Uống một ly khi thức dậy', 'Để sẵn ly nước cạnh giường từ tối hôm trước.'],
+      ['Uống một ly trong mỗi bữa', 'Cách này rất dễ nhớ. Bạn không cần đếm cả ngày.'],
       [
-        'Kiểm tra bằng màu sắc',
-        'Nước tiểu vàng nhạt thường có nghĩa là bạn uống đủ. Vàng đậm nghĩa là đến lúc uống một ly rồi.',
+        'Thêm vị bạn thích',
+        'Cho chanh, bạc hà hoặc dưa leo vào một chiếc bình xinh. Có thể bạn sẽ uống nhiều hơn.',
       ],
-      ['Uống theo thói quen', 'Một ly khi thức dậy và một ly trong mỗi bữa ăn. Bạn không cần đếm cả ngày.'],
+      ['Xem màu nước tiểu', 'Vàng nhạt thường có nghĩa là bạn uống đủ. Nếu vàng đậm, hãy uống một ly ngay.'],
       [
-        'Làm cho đẹp mắt',
-        'Một chiếc bình xinh, chanh, bạc hà hoặc dưa leo. Bạn sẽ uống nhiều hơn khi thấy như đang tự thưởng.',
-      ],
-      [
-        'Điều chỉnh theo ngày',
-        'Trời nóng, tập thể dục, sốt và cho con bú đều khiến bạn cần nhiều nước hơn. Trà, canh và trái cây cũng tính.',
+        'Uống thêm khi cần',
+        'Trời nóng, tập thể dục, sốt hoặc cho con bú thì bạn cần nhiều nước hơn. Trà, canh và trái cây cũng tính.',
       ],
     ],
-    say: 'Mình rót đầy trước khi cạn.',
+    say: 'Mình uống nước trước khi khát và mệt.',
     tonight: 'Đổ đầy một bình nước và đặt cạnh giường.',
   },
   'rest-energy': {
     title: 'Cách giữ gìn năng lượng',
-    why: 'Bạn không thể làm mọi thứ hết công suất mỗi ngày. Hãy dành những giờ tốt nhất cho điều quan trọng.',
+    why: 'Bạn dành những giờ khỏe nhất cho việc quan trọng nhất.',
     tips: [
+      ['Ghi lại mức năng lượng', 'Làm trong một tuần. Ghi lúc nào bạn tỉnh táo và lúc nào uể oải.'],
+      ['Làm việc khó lúc tỉnh táo', 'Nếu chín giờ sáng bạn khỏe nhất, hãy làm việc khó nhất vào giờ đó.'],
+      ['Chỉ lên lịch một phần ngày', 'Chừa lại chút giờ trống, vì lúc nào cũng có việc phát sinh.'],
       [
-        'Tìm những giờ tốt nhất',
-        'Trong một tuần, hãy ghi lại lúc nào bạn tỉnh táo và lúc nào bạn uể oải. Xếp việc khó vào những giờ tỉnh táo.',
+        'Nghỉ mà không cầm điện thoại',
+        'Nhìn ra cửa sổ, đi bộ hoặc hít thở. Lướt điện thoại xong thường vẫn mệt y như cũ.',
       ],
       [
-        'Nghỉ cho ra nghỉ',
-        'Nhìn ra cửa sổ, đi bộ hoặc hít thở. Lướt điện thoại thường khiến bạn vẫn mệt y như trước.',
-      ],
-      [
-        'Chừa lại khoảng trống',
-        'Chỉ lên kế hoạch cho một phần trong ngày. Cuộc sống sẽ tự lấp đầy phần còn lại.',
-      ],
-      [
-        'Khép lại ngày làm việc',
-        'Viết ra việc đầu tiên của ngày mai, gập laptop lại và nói “Xong”. Não bạn thích một cái kết rõ ràng.',
+        'Kết thúc ngày làm việc rõ ràng',
+        'Viết ra việc đầu tiên của ngày mai. Rồi gập laptop lại và nói “Xong”.',
       ],
     ],
     say: 'Năng lượng của mình đáng giá hơn danh sách việc cần làm.',
@@ -93,23 +86,27 @@ translateGuides('vi', {
   },
   'rest-checkups': {
     title: 'Cách duy trì việc khám sức khỏe định kỳ',
-    why: 'Nhiều phụ nữ lo lịch khám cho mọi người khác trước. Lịch khám của bạn cũng cần có chỗ trên lịch.',
+    why: 'Bạn biết mình cần khám những gì và đi khám đúng hẹn.',
     tips: [
       [
-        'Có một trang sức khỏe',
-        'Ghi nhóm máu, dị ứng, thuốc đang dùng, vắc-xin và tiền sử bệnh gia đình vào cùng một chỗ.',
+        'Viết một trang sức khỏe',
+        'Ghi nhóm máu, dị ứng, thuốc đang dùng, vắc-xin và bệnh trong gia đình. Để tất cả ở một chỗ.',
       ],
       [
-        'Biết những mục cơ bản',
-        'Huyết áp, răng, mắt, tầm soát ung thư cổ tử cung, khám ngực. Hãy hỏi bác sĩ bạn cần làm từng mục bao lâu một lần.',
+        'Liệt kê các mục khám cơ bản',
+        'Ghi ra: huyết áp, răng, mắt, tầm soát ung thư cổ tử cung và khám ngực.',
       ],
-      ['Chuẩn bị trước buổi khám', 'Mang theo ba câu hỏi viết ra giấy. Vào phòng khám rồi rất dễ quên.'],
       [
-        'Hỏi lại',
-        '“Bác sĩ có thể giải thích bằng từ đơn giản không?” là một câu hỏi hay. Bạn cũng có thể xin ý kiến của một bác sĩ thứ hai.',
+        'Hỏi bao lâu khám một lần',
+        'Hỏi bác sĩ: “Mỗi mục này em cần khám bao lâu một lần?” Rồi ghi ngày vào lịch.',
+      ],
+      ['Mang theo ba câu hỏi', 'Viết ra giấy trước buổi khám. Vào phòng khám rồi rất dễ quên.'],
+      [
+        'Hỏi lại nếu chưa hiểu',
+        'Hãy nói: “Bác sĩ giải thích đơn giản hơn giúp em được không?” Bạn cũng có thể hỏi ý kiến một bác sĩ khác.',
       ],
     ],
-    say: 'Mình coi trọng sức khỏe của mình như coi trọng sức khỏe của mọi người.',
+    say: 'Sức khỏe của mình cũng quan trọng như của mọi người.',
     tonight: 'Đặt lịch hoặc lên kế hoạch cho một buổi khám mà bạn cứ né tránh.',
   },
 });

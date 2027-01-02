@@ -2,45 +2,34 @@ defineGuides('skin', 'everyday', [
   {
     id: 'skin-type',
     title: 'How to know your skin type',
-    why: 'The best product for your friend may be wrong for you. Learn your skin first, then shop.',
+    why: 'When you know your skin type, you can buy products that suit you.',
     tips: [
-      [
-        'Do the bare-face test',
-        'Wash with a gentle cleanser, use nothing, and wait an hour. Then look and touch.',
-      ],
+      ['Wash your face', 'Use a gentle cleanser. Do not put anything on after.'],
+      ['Wait one hour', 'Then look in the mirror and touch your skin.'],
       [
         'Read the result',
-        'Tight all over is dry. Shiny all over is oily. A shiny forehead and nose with drier cheeks is combination.',
+        'Tight all over means dry, and shiny all over means oily. A shiny forehead and nose with drier cheeks means combination.',
       ],
       [
-        'Notice sensitivity',
-        'If products often sting or make you red, you have sensitive skin as well. Choose short ingredient lists without perfume.',
+        'Check if it is sensitive',
+        'If products often sting or make you red, it is. Choose short ingredient lists without perfume.',
       ],
-      [
-        'Check again',
-        'Skin changes with weather, hormones and age. Repeat the test when the season changes.',
-      ],
+      ['Repeat the test each season', 'Skin changes with weather, hormones and age.'],
     ],
-    say: 'I work with my skin, not against it.',
-    tonight: 'Do the bare-face test before you apply anything.',
+    say: 'I learn what my skin needs.',
+    tonight: 'Do this test before you put anything on your face.',
   },
   {
     id: 'skin-morning',
     title: 'How to do a morning routine',
-    why: 'Mornings are for protection. Three steps are enough, and they take about three minutes.',
+    why: 'In about three minutes, you protect your skin for the day.',
     tips: [
+      ['Wash your face', 'Use a gentle cleanser. If your skin is dry, lukewarm water may be enough.'],
+      ['Add vitamin C if you like', 'Put it on before moisturizer. You can skip this step.'],
+      ['Put on moisturizer', 'Use a light gel for oily skin. Use a cream for dry skin.'],
       [
-        'Cleanse lightly',
-        'Use a gentle cleanser. If your skin is dry, lukewarm water may be enough in the morning.',
-      ],
-      ['Moisturize', 'Oily skin needs it too, so choose a light gel. Dry skin will like a cream.'],
-      [
-        'Finish with sunscreen',
-        'Broad spectrum, SPF 30 or higher, every day. It protects against sunburn, dark spots and early lines.',
-      ],
-      [
-        'Add vitamin C if you like',
-        'It goes after cleansing and before moisturizer. It is a nice extra, not a duty.',
+        'Finish with sunscreen every day',
+        'Choose broad spectrum, SPF 30 or higher. It protects against sunburn, dark spots and early lines.',
       ],
     ],
     say: 'Three quiet minutes, just for my face.',
@@ -49,43 +38,38 @@ defineGuides('skin', 'everyday', [
   {
     id: 'skin-evening',
     title: 'How to do an evening routine',
-    why: 'Evenings are for cleaning off the day and helping your skin repair itself.',
+    why: 'You clean off the day and help your skin repair itself at night.',
     tips: [
+      ['Remove makeup and sunscreen', 'If you wear them, massage an oil or balm onto your face first.'],
+      ['Wash your face', 'Use a gentle cleanser.'],
+      ['Use one active product', 'Choose it for one goal, like acne. Too many at once often makes skin red.'],
+      ['Put on moisturizer', 'Apply it to your face and neck while your skin is a little damp.'],
       [
-        'Take everything off',
-        'If you wear makeup or sunscreen, use an oil or balm first, then a gentle cleanser.',
+        'Clean your pillowcase and brushes',
+        'Change your pillowcase every week. Wash your makeup brushes often.',
       ],
-      [
-        'Treat one thing',
-        'Choose one active product for one goal. Too many at once often means red, angry skin.',
-      ],
-      ['Seal with moisturizer', 'Apply it while your skin is still a little damp. Do not forget your neck.'],
-      ['Clean what touches you', 'Change your pillowcase every week and wash your makeup brushes often.'],
     ],
-    say: 'I wash the day off and keep the lesson.',
-    tonight: 'Take off your makeup, even if you are tired. Especially if you are tired.',
+    say: 'The day is over, and I take care of me.',
+    tonight: 'Take off your makeup, even if you are tired.',
   },
   {
     id: 'skin-sunscreen',
     title: 'How to wear sunscreen well',
-    why: 'If you buy only one skin product, make it this one. It protects your health as well as your glow.',
+    why: 'Good sunscreen habits protect both your health and your skin’s glow.',
     tips: [
       [
-        'Use enough',
-        'Draw two lines on your fingers, from base to tip. That is about right for face and neck.',
+        'Measure two fingers',
+        'Draw a line of sunscreen on two fingers, from base to tip. This is enough for face and neck.',
+      ],
+      [
+        'Use it on cloudy days too',
+        'UVA light passes through clouds and window glass. Put it on if you sit by a window.',
       ],
       [
         'Put it on again',
-        'Every two hours outdoors, and after swimming or sweating. A stick or a cushion is easy over makeup.',
+        'Do this every two hours outdoors, and after swimming or sweating. Use a stick or cushion over makeup.',
       ],
-      [
-        'Wear it on grey days',
-        'UVA light passes through clouds and window glass. If you sit by a window, it counts.',
-      ],
-      [
-        'Add shade',
-        'A hat, sunglasses and the shady side of the street help. Sunscreen should not work alone.',
-      ],
+      ['Cover up and find shade', 'Wear a hat and sunglasses. Walk on the shady side of the street.'],
     ],
     say: 'I protect what I love.',
     tonight: 'Check the date on your sunscreen, and replace it if it is too old.',
@@ -93,26 +77,24 @@ defineGuides('skin', 'everyday', [
   {
     id: 'skin-shop',
     title: 'How to shop for skin care',
-    why: 'Expensive does not mean better. A calm routine of three good products wins against a full shelf.',
+    why: 'You spend less and buy only products that help your skin.',
     tips: [
       [
-        'Buy for a need',
-        'Name the problem first: dry, oily, spots. If a product solves nothing, leave it in the shop.',
+        'Name your skin problem',
+        'Is it dry, oily or spotty? If a product does not help with it, leave it in the shop.',
       ],
       [
-        'Know a few names',
-        'Glycerin and hyaluronic acid hold water. Ceramides support the barrier. Niacinamide helps with oil and redness.',
+        'Read the ingredients',
+        'Glycerin and hyaluronic acid hold water, and ceramides support the skin barrier. Niacinamide helps with oil and redness.',
       ],
+      ['Test it on a small area', 'Use it there for a few days before you put it on your whole face.'],
+      ['Add one product at a time', 'Wait two weeks before you add another.'],
       [
-        'One new thing at a time',
-        'Try it on a small area for a few days. Then wait two weeks before you add another.',
-      ],
-      [
-        'Be patient',
-        'Most products need six to twelve weeks. Stop earlier only if your skin burns, itches or swells.',
+        'Give it time',
+        'Most products need six to twelve weeks. Stop earlier if your skin burns, itches or swells.',
       ],
     ],
-    say: 'I do not need a full shelf to be cared for.',
-    tonight: 'Finish or give away one product before you buy another.',
+    say: 'Three good products are enough for me.',
+    tonight: 'Choose one product to finish before you buy another.',
   },
 ]);

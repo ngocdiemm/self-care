@@ -336,4 +336,7 @@ defineWords([
   ['luxury', 'cao cấp; sang trọng; xa xỉ', '奢华 (shēhuá); 奢侈; 奢侈品'],
   ['lovely', 'xinh; đáng yêu; dễ thương', '美 (měi); 可爱'],
   ['lying', 'đang nằm; nằm', '躺着 (tǎngzhe)'],
+  ['invent', 'bịa ra; phát minh', '编造 (biānzào); 发明'],
+  ['interrupts', 'ngắt lời', '打断 (dǎduàn)'],
+  ['hip-width', 'rộng bằng hông', '与髋同宽 (yǔ kuān tóng kuān)'],
 ]);

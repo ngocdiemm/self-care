@@ -1,22 +1,22 @@
 translateGuides('vi', {
   'day-lunar-new-year': {
     title: 'Những điều nên làm vào Tết Nguyên đán',
-    why: 'Năm mới là một trang mới: nhà cửa sạch sẽ, mâm cơm đầy đặn và mọi người sum họp.',
+    why: 'Bạn bước vào năm mới với nhà cửa sạch sẽ và một bữa cơm sum họp.',
     tips: [
-      ['Dọn dẹp và buông bỏ', 'Quét nhà trước mùng Một. Cho đi những bộ đồ bạn không còn mặc.'],
-      ['Mang mùa xuân về nhà', 'Chọn hoa tươi hoặc một cành đang nở rộ. Treo thứ gì đó màu đỏ và vàng.'],
-      ['Nấu một món của gia đình', 'Nấu món cả nhà thích cùng mẹ. Ghi lại công thức của mẹ.'],
+      ['Dọn nhà', 'Quét hết các phòng trước mùng Một. Cho đi những bộ đồ bạn không còn mặc.'],
+      ['Trang trí nhà bằng hoa', 'Mua hoa tươi hoặc một cành đang nở rộ. Treo thêm một món màu đỏ và vàng.'],
       [
         'Chuẩn bị lì xì',
         'Cho tiền mới vào bao đỏ để mừng tuổi các em nhỏ và ông bà. Lời chúc chân thành quan trọng hơn số tiền.',
       ],
+      ['Nấu một món của gia đình', 'Cùng mẹ nấu một món cả nhà thích. Ghi lại công thức của mẹ.'],
       [
         'Mặc áo dài hoặc sườn xám',
-        'Chọn bộ làm bạn thấy mình thật xinh. Chụp một tấm ảnh đẹp với cả nhà, năm nào cũng vậy.',
+        'Chọn bộ bạn thấy mình xinh nhất. Chụp một tấm ảnh đẹp với cả nhà, năm nào cũng vậy.',
       ],
       [
-        'Trả lời câu hỏi bằng nụ cười',
-        '“Chừng nào con lấy chồng?” “Khi nào con sẵn sàng ạ. Cô ăn thử kẹo này đi!”',
+        'Mỉm cười khi bị hỏi chuyện riêng',
+        'Nếu cô bác hỏi chuyện chồng con, hãy nói: “Khi nào sẵn sàng con cưới ạ. Cô ăn thử kẹo này đi!”',
       ],
     ],
     say: 'Năm mới, trái tim dịu dàng, khởi đầu tươi mới.',
@@ -24,65 +24,80 @@ translateGuides('vi', {
   },
   'day-christmas': {
     title: 'Những điều nên làm vào Giáng sinh',
-    why: 'Giáng sinh vẫn có thể ấm cúng dù không có tuyết, tiệc lớn hay cây thông đắt tiền.',
+    why: 'Bạn có một Giáng sinh ấm cúng mà không cần tuyết, tiệc lớn hay cây thông đắt tiền.',
     tips: [
-      ['Thắp sáng một góc nhỏ', 'Một cây thông nhỏ, đèn vàng ấm và chiếc cốc bạn thích nhất là đủ.'],
       [
-        'Tặng món nhỏ mà riêng',
-        'Một lá thư, một tấm ảnh lồng khung hoặc bánh quy tự làm. Đặt ngân sách và giữ đúng.',
+        'Đặt ngân sách và chuẩn bị quà',
+        'Tặng một lá thư, một tấm ảnh lồng khung hoặc bánh quy tự làm. Đừng tiêu quá số tiền đã định.',
       ],
       [
-        'Đi ngắm đèn',
-        'Buổi tối, dạo quanh thành phố với một người bạn quý mến. Mặc ấm và mua một món gì nóng hổi.',
+        'Trang trí một góc nhỏ',
+        'Đặt một cây thông nhỏ và đèn vàng ấm vào một góc nhà. Thêm chiếc cốc bạn thích nhất.',
       ],
-      ['Xem một bộ phim kinh điển', 'Chăn ấm, bắp rang, cất điện thoại đi.'],
-      ['Làm một việc tử tế', 'Tặng đồ chơi hoặc quần áo ấm, hoặc mời một người bạn đang ở một mình.'],
       [
-        'Năm nay ở một mình? Hãy lên kế hoạch',
-        'Chọn một bữa ngon, một cuộc gọi và một bộ phim trước khi ngày ấy đến. Có kế hoạch thì nỗi cô đơn sẽ nhỏ thôi.',
+        'Làm một việc tử tế',
+        'Tặng đồ chơi hoặc quần áo ấm cho người cần. Bạn cũng có thể mời một người bạn đang ở một mình.',
       ],
+      [
+        'Lên kế hoạch nếu bạn ở một mình',
+        'Chọn trước một bữa ngon, một bộ phim và một người để gọi điện. Có kế hoạch, bạn sẽ bớt cô đơn.',
+      ],
+      ['Đi dạo ngắm đèn', 'Buổi tối, rủ một người bạn quý mến ra phố. Mặc ấm và mua một món nóng hổi.'],
+      ['Xem một bộ phim kinh điển', 'Lấy chăn và bắp rang. Cất điện thoại đi cho tới khi hết phim.'],
     ],
     say: 'Ánh đèn ấm, buổi tối chậm rãi, vậy là đủ.',
     tonight: 'Viết tên ba người và một ý tưởng quà nhỏ cho mỗi người.',
   },
   'day-new-year-eve': {
     title: 'Những điều nên làm vào đêm giao thừa Tết Dương lịch',
-    why: 'Bạn không cần một bữa tiệc hoàn hảo. Bạn chỉ cần một lời tạm biệt dịu dàng và một lời chào nho nhỏ.',
+    why: 'Bạn khép lại năm cũ nhẹ nhàng, về nhà an toàn và đón năm mới thật khỏe khoắn.',
     tips: [
-      ['Nhìn lại thật dịu dàng', 'Viết ra mười khoảnh khắc đẹp của năm. Ảnh trong máy sẽ giúp bạn nhớ lại.'],
-      ['Để lại một điều phía sau', 'Viết một điều bạn muốn chấm dứt, rồi xé tờ giấy đi.'],
       [
-        'Chọn một từ',
-        'Không phải mười mục tiêu năm mới. Chỉ một từ cho cả năm, như “dũng cảm”, “bình yên” hoặc “khỏe mạnh”.',
+        'Viết ra mười khoảnh khắc đẹp',
+        'Nghĩ lại một năm qua và viết thành danh sách. Xem ảnh trong máy để dễ nhớ hơn.',
       ],
       [
-        'Tìm chỗ xem pháo hoa',
-        'Một sân thượng, một cây cầu hoặc cửa sổ nhà bạn. Đi sớm và giữ túi sát bên mình.',
+        'Viết một điều bạn muốn dừng lại',
+        'Chọn một điều bạn không muốn mang sang năm mới. Viết ra giấy rồi xé tờ giấy đi.',
+      ],
+      [
+        'Chọn một từ cho năm mới',
+        'Chọn một từ như “dũng cảm”, “bình yên” hoặc “khỏe mạnh”. Bạn không cần tới mười mục tiêu.',
       ],
       [
         'Tính trước đường về',
-        'Đặt xe trước nửa đêm, chia sẻ vị trí của bạn, và không bao giờ đi cùng người lái xe đã uống say.',
+        'Đặt xe trước nửa đêm và chia sẻ vị trí cho một người bạn. Không bao giờ đi cùng người lái xe đã uống rượu bia.',
       ],
-      ['Ngủ nướng', 'Hãy để buổi sáng đầu tiên trôi thật chậm. Không có gì phải bắt đầu lúc 6 giờ sáng.'],
+      [
+        'Đi sớm để xem pháo hoa',
+        'Chọn một sân thượng, một cây cầu hoặc cửa sổ nhà bạn. Giữ túi sát bên mình.',
+      ],
+      ['Ngủ nướng sáng hôm sau', 'Tắt báo thức đi. Đừng hẹn việc gì lúc 6 giờ sáng.'],
     ],
     say: 'Mình tự hào về một năm mình đã vượt qua và người phụ nữ mình đã trở thành.',
     tonight: 'Lướt lại ảnh của bạn và lưu mười tấm yêu thích vào một album.',
   },
   'day-valentine': {
     title: 'Những điều nên làm vào ngày Valentine',
-    why: 'Tình yêu có nhiều hình dáng: người yêu, bạn bè, gia đình, và chính bạn.',
+    why: 'Bạn thể hiện tình yêu với người yêu, bạn bè, gia đình hoặc chính mình.',
     tips: [
-      ['Viết tay', 'Ba câu về điều bạn yêu ở người ấy. Họ sẽ giữ nó lâu hơn cả hoa.'],
-      ['Nấu ăn cùng nhau', 'Mì Ý, nến, một danh sách nhạc. Thường còn dễ chịu hơn một nhà hàng đông nghẹt.'],
-      ['Lặp lại buổi hẹn đầu tiên', 'Quay lại con đường ấy, gọi món uống ấy, và chụp lại đúng tấm ảnh ấy.'],
-      ['Ăn mừng cùng bạn bè', 'Gửi hoa cho cô bạn thân hoặc đi ăn tối với hội chị em.'],
-      [
-        'Hẹn hò với chính mình',
-        'Mua hoa hồng, mặc chiếc váy đẹp, đi xem phim. Độc thân không phải là phòng chờ.',
-      ],
       [
         'Nói ra điều bạn muốn',
-        'Đừng bắt người ấy phải đoán. “Mình rất thích được tặng hoa” cũng là một câu lãng mạn.',
+        'Nói trước với người ấy để họ khỏi phải đoán. Ví dụ: “Em rất thích được tặng hoa.”',
+      ],
+      ['Viết tay một tấm thiệp', 'Viết ba câu về điều bạn yêu ở người ấy. Có khi họ giữ nó còn lâu hơn hoa.'],
+      [
+        'Cùng nhau nấu bữa tối',
+        'Nấu mì Ý, thắp nến và mở nhạc. Thường còn dễ chịu hơn một nhà hàng đông nghẹt.',
+      ],
+      [
+        'Lặp lại buổi hẹn đầu tiên',
+        'Quay lại con đường ấy và gọi đúng món uống ấy. Chụp lại tấm ảnh giống hồi đó.',
+      ],
+      ['Làm điều gì đó cho bạn bè', 'Gửi hoa cho cô bạn thân. Hoặc đi ăn tối với hội chị em.'],
+      [
+        'Tự đưa mình đi chơi',
+        'Nếu bạn độc thân, hãy tự mua hoa hồng cho mình. Mặc chiếc váy bạn thích và đi xem phim.',
       ],
     ],
     say: 'Mình trao đi yêu thương, và mình xứng đáng được nhận lại.',
@@ -90,17 +105,20 @@ translateGuides('vi', {
   },
   'day-mid-autumn': {
     title: 'Những điều nên làm vào Tết Trung thu',
-    why: 'Đây là lúc trăng sáng nhất, nên hãy ra ngoài, ngước nhìn lên và chia nhau chút ngọt ngào.',
+    why: 'Bạn được ngắm trăng sáng và ăn bánh ngọt cùng những người mình thương.',
     tips: [
-      ['Chia nhau chiếc bánh trung thu', 'Cắt miếng nhỏ và uống cùng trà. Thử một vị mới.'],
       [
-        'Làm lồng đèn',
-        'Một chiếc đèn ông sao bằng giấy và tre, hoặc bất cứ hình gì bạn thích. Hãy làm cùng các em nhỏ trong nhà.',
+        'Làm một chiếc lồng đèn',
+        'Dùng giấy và tre làm đèn ông sao, hoặc hình nào bạn thích. Rủ các em nhỏ trong nhà làm cùng.',
       ],
-      ['Dạo phố lồng đèn', 'Đi sớm, mang giày thoải mái và tận hưởng tiếng trống cùng múa lân.'],
-      ['Chụp ảnh trăng', 'Giữ yên điện thoại, chạm vào mặt trăng và giảm độ sáng.'],
-      ['Kể chuyện ngày xưa', 'Chú thỏ trên cung trăng, hoặc những trò ba mẹ chơi hồi nhỏ.'],
-      ['Gọi cho người ở xa', 'Mọi người đang ngắm cùng một vầng trăng.'],
+      ['Gọi cho người ở xa', 'Gọi trước bữa tối và hỏi thăm họ. Nhắc họ tối nay cũng ngắm trăng nhé.'],
+      ['Chia nhau chiếc bánh trung thu', 'Cắt bánh thành miếng nhỏ và uống cùng trà. Thử một vị mới.'],
+      ['Kể một câu chuyện ngày xưa', 'Kể chuyện chú thỏ trên cung trăng. Hoặc hỏi ba mẹ hồi nhỏ hay làm gì.'],
+      ['Đi phố lồng đèn', 'Đi sớm và mang giày thoải mái. Xem múa lân và nghe tiếng trống.'],
+      [
+        'Chụp một tấm ảnh trăng',
+        'Giữ yên điện thoại và chạm vào mặt trăng trên màn hình. Sau đó giảm độ sáng.',
+      ],
     ],
     say: 'Dưới ánh trăng này, không ai mình thương là ở xa.',
     tonight: 'Tối nay hãy bước ra ngoài và ngắm trăng hai phút.',

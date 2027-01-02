@@ -11,7 +11,7 @@ Web self-care cho phụ nữ tự tin, hiện đại, bằng tiếng Anh, tiến
 | Physical care | Move, Full body, Eat, sleep, rest, Ways of eating | 38 |
 | Special days | Holidays, Little celebrations, Trips (Guangzhou, Japan) | 21 |
 
-Mỗi bài có 4 đến 6 lời khuyên, một câu để tự nói với mình và một việc nhỏ để làm trong tối nay. Bài có thể lưu lại ở tab **Saved**. Ô cửa đã sáng và bài đã lưu chỉ nằm trong trình duyệt.
+Mỗi bài có 3 đến 6 bước làm theo thứ tự (`tips`: [làm gì, làm thế nào], bắt đầu bằng động từ, mỗi bước một hai câu ngắn), một câu để tự nói với mình và một việc nhỏ để làm trong tối nay. Bài có thể lưu lại ở tab **Saved**. Ô cửa đã sáng và bài đã lưu chỉ nằm trong trình duyệt.
 
 Cuối mỗi trang có footer (`src/app/footer.js`): lời chào của Natalie, lời mời khách tham quan và một lưu ý. Tulip vẽ ở `src/art/shapes/tulips.js`: mọc trong cỏ, cắm bình hoặc thành bó.
 

@@ -1,15 +1,16 @@
 translateGuides('vi', {
   'move-start': {
     title: 'Cách bắt đầu tập thể dục',
-    why: 'Bài tập tốt nhất là bài mà bạn sẽ tập lại. Hãy bắt đầu ít hơn nhiều so với mức bạn nghĩ mình nên tập.',
+    why: 'Bạn tạo được thói quen dễ giữ, vì bạn bắt đầu từ một chút thôi.',
     tips: [
-      ['Bắt đầu với mười phút', 'Mười phút, ba lần một tuần. Khi đã thấy quen, hãy thêm năm phút nữa.'],
+      ['Chọn môn bạn thích', 'Thử nhảy, bơi, đạp xe hoặc leo núi. Nếu ghét chạy thì bạn không cần chạy.'],
+      ['Soạn đồ từ tối hôm trước', 'Để giày và đồ tập ngay cạnh giường.'],
+      ['Tập mười phút', 'Mỗi tuần tập ba lần. Ví dụ: thứ Hai, thứ Tư và thứ Sáu.'],
+      ['Thêm năm phút', 'Khi mười phút đã thấy quen, bạn hãy tăng thêm.'],
       [
-        'Hướng tới mục tiêu tuần',
-        'Dần dần, hãy tiến tới 150 phút vận động vừa phải mỗi tuần, cộng thêm tập sức mạnh hai ngày.',
+        'Tăng dần tới mục tiêu tuần',
+        'Từ từ tiến tới 150 phút vận động vừa phải mỗi tuần. Thêm hai ngày tập sức mạnh.',
       ],
-      ['Chọn niềm vui', 'Nhảy, bơi, đạp xe, leo núi. Bạn không cần phải chạy nếu bạn ghét chạy.'],
-      ['Làm cho dễ bắt đầu', 'Soạn sẵn giày và quần áo từ tối hôm trước. Dẹp hết mọi cái cớ nhỏ.'],
     ],
     say: 'Mình vận động vì thương cơ thể này, không phải để trừng phạt nó.',
     tonight: 'Đặt đồ tập ở chỗ bạn sẽ nhìn thấy.',
@@ -17,17 +18,15 @@ translateGuides('vi', {
   },
   'move-walk': {
     title: 'Cách yêu thích việc đi bộ',
-    why: 'Đi bộ miễn phí, nhẹ nhàng và tốt cho cả tim lẫn tâm trạng. Nó cũng chẳng cần năng khiếu gì.',
+    why: 'Đi bộ miễn phí, nhẹ nhàng, tốt cho tim và cả tâm trạng.',
     tips: [
-      ['Gắn nó vào ngày của bạn', 'Đi bộ trong lúc gọi điện cho bạn bè, hoặc xuống xe buýt sớm một trạm.'],
-      ['Tìm tốc độ của bạn', 'Tốc độ vừa phải là khi bạn vẫn nói chuyện được, nhưng không hát được.'],
+      ['Chọn lúc để đi bộ', 'Đi bộ trong lúc gọi điện cho bạn. Hoặc xuống xe buýt sớm một trạm.'],
+      ['Chọn đường an toàn', 'Chọn đường có đèn sáng. Đi buổi tối thì gửi lộ trình cho một người quen.'],
+      ['Để trống một bên tai', 'Chỉ đeo một bên tai nghe để còn nghe tiếng xe cộ.'],
+      ['Tìm tốc độ vừa sức', 'Đi nhanh tới mức vẫn nói chuyện được mà không hát được.'],
       [
-        'Quên con số mười nghìn đi',
-        'Đó không phải con số thần kỳ. Nhiều bước hơn tuần trước đã là tin vui rồi.',
-      ],
-      [
-        'Đi cho an toàn',
-        'Chọn đường sáng đèn, để trống một bên tai, và chia sẻ lộ trình với ai đó khi đi buổi tối.',
+        'So với tuần trước',
+        'Mỗi tuần xem số bước một lần. Nhiều hơn một chút là tốt rồi, không cần đủ mười nghìn.',
       ],
     ],
     say: 'Từng con phố một.',
@@ -35,23 +34,18 @@ translateGuides('vi', {
   },
   'move-strength': {
     title: 'Cách trở nên khỏe mạnh hơn',
-    why: 'Tập sức mạnh bảo vệ xương và cơ khi bạn lớn tuổi dần. Nó sẽ không vô tình biến bạn thành người đô con đâu.',
+    why: 'Tập sức mạnh giúp bảo vệ xương và cơ khi bạn lớn tuổi dần.',
     tips: [
+      ['Học năm động tác cơ bản', 'Tập ngồi xổm, đẩy, kéo, gập hông và xách tạ đi bộ.'],
+      ['Tập với tạ nhẹ', 'Học đúng tư thế trước. Sau đó mới tăng tạ.'],
       [
-        'Học năm động tác',
-        'Ngồi xổm, đẩy, kéo, gập hông và xách tạ đi bộ. Chúng bao gồm gần như mọi thứ trong đời sống hằng ngày.',
+        'Để ý hai lần cuối',
+        'Hai lần này nên thấy nặng mà bạn vẫn giữ được. Nếu không giữ được, hãy giảm tạ.',
       ],
+      ['Nghỉ một ngày', 'Cơ phát triển trong lúc bạn nghỉ. Cách một ngày rồi hãy tập lại nhóm cơ đó.'],
       [
-        'Bắt đầu nhẹ',
-        'Học đúng tư thế trước, rồi mới tăng tạ. Hai lần lặp cuối nên thấy nặng nhưng vẫn kiểm soát được.',
-      ],
-      [
-        'Nghỉ giữa các ngày tập',
-        'Cơ phát triển trong lúc bạn nghỉ. Hãy cách một ngày rồi mới tập lại cùng một nhóm cơ.',
-      ],
-      [
-        'Đo sức mạnh, không đo kích cỡ',
-        'Hãy ăn mừng lần chống đẩy đầu tiên hay chiếc túi nặng bạn tự xách một mình. Con số trên cân nói được ít hơn thế.',
+        'Ghi lại điều bạn làm được',
+        'Ví dụ: lần chống đẩy đầu tiên, hay túi nặng bạn tự xách. Nó cho bạn biết nhiều hơn cái cân.',
       ],
     ],
     say: 'Mình đang xây một cơ thể đủ sức gánh vác cuộc đời mình.',
@@ -59,39 +53,31 @@ translateGuides('vi', {
   },
   'move-stretch': {
     title: 'Cách thư giãn cơ thể sau một ngày ngồi nhiều',
-    why: 'Cổ cứng và lưng mỏi thường do ngồi yên quá lâu, không phải do già.',
+    why: 'Cổ và lưng bạn đỡ cứng mỏi hơn khi bạn vận động trong ngày.',
     tips: [
+      ['Nâng màn hình lên', 'Để cạnh trên màn hình gần ngang tầm mắt. Bạn có thể kê vài cuốn sách.'],
       [
         'Đứng dậy thường xuyên',
-        'Cứ ba mươi đến sáu mươi phút, hãy đứng dậy một hai phút. Đi lấy nước hay đi vệ sinh cũng tính.',
+        'Cứ 30 đến 60 phút, đứng dậy một hai phút. Đi lấy nước hay đi vệ sinh cũng tính.',
       ],
+      ['Mở rộng lồng ngực', 'Đan hai tay sau lưng. Nhẹ nhàng nâng tay lên và hít thở.'],
       [
-        'Mở rộng lồng ngực',
-        'Đan hai tay sau lưng, nhẹ nhàng nâng lên và hít thở. Động tác này cân bằng lại hàng giờ gõ phím.',
-      ],
-      ['Nâng màn hình lên', 'Cạnh trên màn hình nên gần ngang tầm mắt. Cổ bạn sẽ cảm ơn bạn.'],
-      [
-        'Giãn cơ mà không đau',
-        'Giữ mỗi động tác khoảng ba mươi giây. Bạn nên thấy căng, không bao giờ đau nhói.',
+        'Giữ ba mươi giây',
+        'Động tác giãn cơ nào cũng giữ như vậy. Bạn nên thấy căng, không bao giờ đau nhói.',
       ],
     ],
-    say: 'Mình tạo thêm khoảng trống trong cơ thể.',
+    say: 'Mình cho cơ thể nghỉ ngồi một chút.',
     tonight: 'Nằm trên sàn và gác chân lên tường trong năm phút.',
   },
   'move-stay': {
     title: 'Cách duy trì vận động khi bận rộn',
-    why: 'Kế hoạch hoàn hảo sẽ vỡ trong một tuần bận rộn. Kế hoạch linh hoạt thì trụ lại được.',
+    why: 'Tuần bận bạn vẫn vận động được, vì đã có sẵn một bài ngắn.',
     tips: [
-      [
-        'Có một phiên bản mini',
-        'Chuẩn bị một bài tập đầy đủ và một bài năm phút. Vào những ngày tệ, bản mini vẫn được tính.',
-      ],
-      ['Đặt lịch', 'Ghi giờ vận động vào lịch như một cuộc họp. Bạn đâu dễ gì hủy hẹn với sếp.'],
-      ['Tìm bạn đồng hành', 'Một người bạn đang đợi bạn mạnh hơn cả động lực.'],
-      [
-        'Bắt đầu lại thật nhanh',
-        'Sau khi ốm hoặc đi nghỉ, hãy tập một nửa so với trước đây. Rồi tăng dần trở lại.',
-      ],
+      ['Viết ra hai bài tập', 'Soạn một bài đầy đủ. Rồi soạn thêm một bài chỉ năm phút.'],
+      ['Ghi vào lịch', 'Chọn ngày và giờ cụ thể, giống như khi hẹn một cuộc họp.'],
+      ['Rủ một người bạn', 'Hãy nhắn: “Thứ Ba sáu giờ mình đi bộ chung nha?”'],
+      ['Ngày mệt thì tập năm phút', 'Nếu mệt hoặc bận, chỉ cần tập bài ngắn. Như vậy vẫn được tính.'],
+      ['Tập lại từ một nửa', 'Sau khi ốm hoặc đi nghỉ, tập một nửa so với trước. Rồi tăng dần lên.'],
     ],
     say: 'Một chút thôi cũng vẫn tính.',
     tonight: 'Viết ra bài tập năm phút của riêng bạn.',

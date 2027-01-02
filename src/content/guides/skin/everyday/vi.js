@@ -1,44 +1,33 @@
 translateGuides('vi', {
   'skin-type': {
     title: 'Cách nhận biết loại da của bạn',
-    why: 'Sản phẩm tốt nhất với bạn của bạn có thể lại không hợp với bạn. Hãy hiểu làn da mình trước, rồi mới mua sắm.',
+    why: 'Biết loại da của mình, bạn sẽ mua được sản phẩm hợp với mình.',
     tips: [
-      [
-        'Thử để mặt mộc',
-        'Rửa mặt bằng sữa rửa mặt dịu nhẹ, không bôi gì cả và đợi một tiếng. Sau đó soi gương và chạm thử lên da.',
-      ],
+      ['Rửa mặt', 'Dùng sữa rửa mặt dịu nhẹ. Rửa xong đừng bôi gì cả.'],
+      ['Đợi một tiếng', 'Sau đó soi gương và chạm thử lên da.'],
       [
         'Đọc kết quả',
-        'Căng khắp mặt là da khô. Bóng khắp mặt là da dầu. Trán và mũi bóng còn hai má khô hơn là da hỗn hợp.',
+        'Căng khắp mặt là da khô, còn bóng khắp mặt là da dầu. Trán và mũi bóng mà hai má khô hơn là da hỗn hợp.',
       ],
       [
-        'Để ý độ nhạy cảm',
-        'Nếu mỹ phẩm hay làm bạn châm chích hoặc đỏ da, thì da bạn còn là da nhạy cảm nữa. Hãy chọn loại có bảng thành phần ngắn và không hương liệu.',
+        'Xem da có nhạy cảm không',
+        'Nếu mỹ phẩm hay làm da châm chích hoặc đỏ thì là có. Hãy chọn loại có bảng thành phần ngắn, không hương liệu.',
       ],
-      [
-        'Kiểm tra lại',
-        'Da thay đổi theo thời tiết, nội tiết tố và tuổi tác. Hãy thử lại mỗi khi chuyển mùa.',
-      ],
+      ['Thử lại mỗi khi chuyển mùa', 'Da thay đổi theo thời tiết, nội tiết tố và tuổi tác.'],
     ],
-    say: 'Mình chiều theo làn da, không chống lại nó.',
-    tonight: 'Làm bài thử mặt mộc trước khi bôi bất cứ thứ gì.',
+    say: 'Mình tìm hiểu xem da mình cần gì.',
+    tonight: 'Làm bài thử này trước khi bôi bất cứ thứ gì lên mặt.',
   },
   'skin-morning': {
     title: 'Cách chăm sóc da buổi sáng',
-    why: 'Buổi sáng là lúc để bảo vệ da. Ba bước là đủ, và chỉ mất khoảng ba phút.',
+    why: 'Chỉ khoảng ba phút, da bạn được bảo vệ cho cả ngày.',
     tips: [
+      ['Rửa mặt', 'Dùng sữa rửa mặt dịu nhẹ. Nếu da bạn khô, chỉ nước ấm nhẹ có thể đã đủ.'],
+      ['Thêm vitamin C nếu thích', 'Bôi trước kem dưỡng ẩm. Bạn có thể bỏ qua bước này.'],
+      ['Thoa kem dưỡng ẩm', 'Da dầu thì dùng loại gel mỏng nhẹ. Da khô thì dùng dạng kem.'],
       [
-        'Làm sạch nhẹ nhàng',
-        'Dùng sữa rửa mặt dịu nhẹ. Nếu da bạn khô, buổi sáng chỉ cần nước ấm nhẹ có thể đã đủ.',
-      ],
-      ['Dưỡng ẩm', 'Da dầu cũng cần dưỡng ẩm, nên hãy chọn loại gel mỏng nhẹ. Da khô sẽ thích dạng kem.'],
-      [
-        'Kết thúc bằng kem chống nắng',
-        'Chọn loại phổ rộng, SPF 30 trở lên, và dùng mỗi ngày. Nó giúp bạn tránh cháy nắng, đốm nâu và nếp nhăn sớm.',
-      ],
-      [
-        'Thêm vitamin C nếu thích',
-        'Bôi sau khi rửa mặt và trước kem dưỡng ẩm. Có thì tốt, chứ không bắt buộc.',
+        'Bôi kem chống nắng mỗi ngày',
+        'Chọn loại phổ rộng, SPF 30 trở lên. Nó giúp bạn tránh cháy nắng, đốm nâu và nếp nhăn sớm.',
       ],
     ],
     say: 'Ba phút yên tĩnh, chỉ dành cho gương mặt mình.',
@@ -46,68 +35,64 @@ translateGuides('vi', {
   },
   'skin-evening': {
     title: 'Cách chăm sóc da buổi tối',
-    why: 'Buổi tối là lúc rửa trôi một ngày dài và giúp da tự phục hồi.',
+    why: 'Bạn rửa sạch một ngày dài và giúp da tự phục hồi ban đêm.',
     tips: [
       [
-        'Tẩy sạch mọi thứ',
-        'Nếu bạn trang điểm hoặc bôi kem chống nắng, hãy dùng dầu hoặc sáp tẩy trang trước, rồi đến sữa rửa mặt dịu nhẹ.',
+        'Tẩy trang và kem chống nắng',
+        'Nếu hôm đó bạn có dùng, hãy mát-xa dầu hoặc sáp tẩy trang lên mặt trước.',
       ],
+      ['Rửa mặt', 'Dùng sữa rửa mặt dịu nhẹ.'],
       [
-        'Chỉ trị một vấn đề',
-        'Chọn một sản phẩm đặc trị cho một mục tiêu. Dùng quá nhiều thứ cùng lúc thường khiến da đỏ và kích ứng.',
+        'Dùng một sản phẩm đặc trị',
+        'Chọn cho một mục tiêu, ví dụ trị mụn. Dùng quá nhiều thứ cùng lúc thường khiến da bị đỏ.',
       ],
-      ['Khóa ẩm bằng kem dưỡng', 'Thoa khi da vẫn còn hơi ẩm. Đừng quên vùng cổ nhé.'],
-      ['Giữ sạch những gì chạm vào mặt', 'Thay vỏ gối mỗi tuần và giặt cọ trang điểm thường xuyên.'],
+      ['Thoa kem dưỡng ẩm', 'Thoa lên mặt và cổ khi da còn hơi ẩm.'],
+      ['Giặt vỏ gối và cọ', 'Thay vỏ gối mỗi tuần. Giặt cọ trang điểm thường xuyên.'],
     ],
-    say: 'Mình rửa trôi ngày hôm nay và giữ lại bài học.',
-    tonight: 'Hãy tẩy trang, dù bạn có mệt. Nhất là khi bạn mệt.',
+    say: 'Một ngày đã xong, giờ mình chăm sóc mình.',
+    tonight: 'Hãy tẩy trang, dù bạn có mệt.',
   },
   'skin-sunscreen': {
     title: 'Cách dùng kem chống nắng đúng',
-    why: 'Nếu chỉ mua một món chăm sóc da, hãy chọn món này. Nó bảo vệ cả sức khỏe lẫn vẻ rạng rỡ của bạn.',
+    why: 'Dùng kem chống nắng đúng sẽ bảo vệ cả sức khỏe lẫn vẻ rạng rỡ của bạn.',
     tips: [
       [
-        'Bôi đủ lượng',
-        'Vẽ hai đường kem trên hai ngón tay, từ gốc đến đầu ngón. Chừng đó là vừa cho mặt và cổ.',
-      ],
-      [
-        'Bôi lại',
-        'Hai tiếng một lần khi ở ngoài trời, và sau khi bơi hoặc đổ mồ hôi. Dạng thỏi hoặc cushion rất dễ dặm lên lớp trang điểm.',
+        'Lấy kem bằng hai ngón tay',
+        'Vẽ một đường kem trên mỗi ngón, từ gốc đến đầu ngón. Chừng đó là vừa cho mặt và cổ.',
       ],
       [
         'Bôi cả ngày trời âm u',
-        'Tia UVA xuyên qua được mây và kính cửa sổ. Ngồi cạnh cửa sổ thì cũng tính là có nắng.',
+        'Tia UVA xuyên qua được mây và kính cửa sổ. Ngồi cạnh cửa sổ thì cũng nên bôi.',
       ],
       [
-        'Thêm bóng râm',
-        'Mũ, kính râm và phía có bóng mát trên đường đều giúp ích. Đừng để kem chống nắng phải làm việc một mình.',
+        'Bôi lại',
+        'Bôi lại hai tiếng một lần khi ở ngoài trời, và sau khi bơi hoặc đổ mồ hôi. Nếu có trang điểm, dùng dạng thỏi hoặc cushion.',
       ],
+      ['Che chắn và tìm bóng râm', 'Đội mũ và đeo kính râm. Đi bên phía đường có bóng mát.'],
     ],
     say: 'Mình bảo vệ những gì mình yêu.',
     tonight: 'Xem hạn dùng của kem chống nắng, và thay tuýp mới nếu đã quá cũ.',
   },
   'skin-shop': {
     title: 'Cách mua đồ chăm sóc da',
-    why: 'Đắt không có nghĩa là tốt hơn. Một quy trình nhẹ nhàng với ba món tốt vẫn hơn cả một kệ đầy ắp.',
+    why: 'Bạn tốn ít tiền hơn và chỉ mua món thật sự giúp da.',
     tips: [
       [
-        'Mua vì cần',
-        'Hãy gọi tên vấn đề trước: khô, dầu hay mụn. Nếu món đồ chẳng giải quyết được gì, cứ để nó lại cửa hàng.',
+        'Gọi tên vấn đề của da',
+        'Da bạn khô, dầu hay có mụn? Nếu món đồ không giúp được, cứ để nó lại cửa hàng.',
       ],
       [
-        'Biết vài cái tên',
-        'Glycerin và hyaluronic acid giữ nước. Ceramide hỗ trợ hàng rào bảo vệ da. Niacinamide giúp giảm dầu và mẩn đỏ.',
+        'Đọc thành phần',
+        'Glycerin và hyaluronic acid giữ nước, còn ceramide hỗ trợ hàng rào bảo vệ da. Niacinamide giúp giảm dầu và mẩn đỏ.',
       ],
+      ['Thử trên một vùng da nhỏ', 'Dùng ở đó vài ngày trước khi bôi lên cả mặt.'],
+      ['Mỗi lần chỉ thêm một món', 'Đợi hai tuần rồi mới thêm món khác.'],
       [
-        'Mỗi lần một món mới',
-        'Thử trên một vùng da nhỏ trong vài ngày. Sau đó đợi hai tuần rồi mới thêm món khác.',
-      ],
-      [
-        'Kiên nhẫn',
-        'Hầu hết sản phẩm cần sáu đến mười hai tuần. Chỉ dừng sớm hơn nếu da bạn bị rát, ngứa hoặc sưng.',
+        'Cho sản phẩm thời gian',
+        'Hầu hết sản phẩm cần sáu đến mười hai tuần. Dừng sớm hơn nếu da bị rát, ngứa hoặc sưng.',
       ],
     ],
-    say: 'Mình không cần một kệ đầy mỹ phẩm mới là được chăm sóc.',
-    tonight: 'Dùng hết hoặc tặng đi một món trước khi mua món khác.',
+    say: 'Ba món tốt là đủ với mình rồi.',
+    tonight: 'Chọn một món để dùng hết trước khi mua món khác.',
   },
 });

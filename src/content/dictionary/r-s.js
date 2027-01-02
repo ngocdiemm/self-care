@@ -431,4 +431,10 @@ defineWords([
   ['swimsuit', 'đồ bơi; áo tắm', '泳衣 (yǒngyī); 泳装'],
   ['swing', 'vung; đung đưa', '摆动 (bǎidòng)'],
   ['system', 'hệ thống', '系统 (xìtǒng); 体系'],
+  ['strangers', 'người lạ', '陌生人 (mòshēngrén)'],
+  ['student', 'sinh viên; học sinh', '学生 (xuésheng)'],
+  ['settings', 'cài đặt', '设置 (shèzhì)'],
+  ['sight', 'tầm mắt; tầm nhìn', '视线 (shìxiàn)'],
+  ['spotty', 'có mụn; lốm đốm', '长痘的 (zhǎng dòu de)'],
+  ['smoke', 'hút thuốc; khói', '吸烟 (xīyān); 抽烟; 烟'],
 ]);

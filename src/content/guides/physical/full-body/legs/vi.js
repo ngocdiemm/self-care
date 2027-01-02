@@ -1,16 +1,17 @@
 translateGuides('vi', {
   'fb-squat': {
     title: 'Cách tập squat',
-    why: 'Đây là động tác bạn dùng mỗi khi ngồi xuống và đứng lên. Nó giúp đùi và hông khỏe.',
+    why: 'Đùi và hông khỏe giúp bạn mỗi khi ngồi xuống và đứng lên.',
     tips: [
+      ['Đứng mở hai chân', 'Hai chân rộng bằng vai. Mũi chân hơi mở ra ngoài.'],
+      ['Ngồi lùi ra sau', 'Làm như có một chiếc ghế ngay phía sau bạn.'],
+      ['Đứng lên lại', 'Dùng cả bàn chân đẩy sàn để đứng dậy.'],
       [
-        'Cách tập',
-        'Hai chân rộng bằng vai, mũi chân hơi mở. Ngồi lùi ra sau như có ghế, rồi đẩy sàn để đứng lên.',
+        'Kiểm tra tư thế',
+        'Nếu gối chụm vào, hãy đẩy nhẹ ra, cùng hướng với mũi chân. Cả bàn chân luôn chạm sàn. Bạn thấy mỏi ở mặt trước đùi và mông.',
       ],
-      ['Cảm nhận ở đâu', 'Mặt trước đùi và mông. Cả bàn chân luôn chạm sàn.'],
-      ['Lỗi hay gặp', 'Gối chụm vào trong. Hãy đẩy nhẹ gối ra, cùng hướng với mũi chân.'],
       [
-        'Dễ hơn, khó hơn',
+        'Tập 8 lần',
         'Dễ hơn: ngồi hẳn xuống ghế rồi đứng lên. Khó hơn: ôm một cuốn sách nặng, hoặc hạ xuống trong bốn giây.',
       ],
     ],
@@ -19,16 +20,17 @@ translateGuides('vi', {
   },
   'fb-lunge': {
     title: 'Cách tập chùng chân ra sau',
-    why: 'Tập từng chân giúp bạn giữ thăng bằng. Bước ra sau thường nhẹ cho gối hơn bước tới trước.',
+    why: 'Bạn tập được thăng bằng, và bước ra sau thường nhẹ cho gối hơn.',
     tips: [
+      ['Đứng hai chân rộng bằng hông', 'Nếu khó giữ thăng bằng, hãy vịn một tay vào ghế.'],
+      ['Bước một chân ra sau', 'Gập cả hai gối. Dừng lại khi gối sau gần chạm sàn.'],
+      ['Đẩy người trở về', 'Dùng gót chân trước đẩy sàn để đứng lên.'],
       [
-        'Cách tập',
-        'Bước một chân ra sau và gập cả hai gối. Dừng ngay trên sàn, rồi đẩy bằng gót chân trước để trở về.',
+        'Kiểm tra tư thế',
+        'Nếu bị ngã ngang, là do hai chân nằm trên một đường. Hãy để chân rộng bằng hông. Bạn thấy mỏi ở đùi và mông của chân trước.',
       ],
-      ['Cảm nhận ở đâu', 'Đùi và mông của chân trước.'],
-      ['Lỗi hay gặp', 'Hai chân nằm trên một đường mảnh nên bạn bị ngã ngang. Hãy để chân rộng bằng hông.'],
       [
-        'Dễ hơn, khó hơn',
+        'Tập mỗi chân 5 lần',
         'Dễ hơn: vịn ghế và chỉ xuống một nửa. Khó hơn: cầm chai nước, hoặc tập hết một chân rồi mới đổi.',
       ],
     ],
@@ -37,27 +39,32 @@ translateGuides('vi', {
   },
   'fb-wall-sit': {
     title: 'Cách tập ngồi tựa tường',
-    why: 'Không có gì chuyển động mà đùi vẫn làm việc rất chăm. Bài này hợp với hôm bạn muốn vừa tập vừa xem phim.',
+    why: 'Đùi bạn khỏe lên, mà bạn còn có thể vừa tập vừa xem phim.',
     tips: [
+      ['Đứng tựa lưng vào tường', 'Áp lưng vào tường. Đặt hai bàn chân cách tường một bước.'],
+      ['Trượt xuống rồi giữ yên', 'Dừng khi gối gập như đang ngồi ghế. Giữ yên ở đó và thở đều.'],
+      ['Trượt lên lại', 'Dùng hai bàn chân đẩy và đứng lên từ từ.'],
       [
-        'Cách tập',
-        'Đứng tựa lưng vào tường, hai bàn chân cách tường một bước. Trượt xuống tới khi gối gập như đang ngồi ghế, rồi giữ yên.',
+        'Kiểm tra tư thế',
+        'Đừng chống tay lên đùi để đỡ: chỉ đặt tay thật nhẹ. Bạn thấy mỏi ở mặt trước đùi. Thấy nóng và hơi run là bình thường.',
       ],
-      ['Cảm nhận ở đâu', 'Mặt trước đùi. Thấy nóng và hơi run là bình thường.'],
-      ['Lỗi hay gặp', 'Chống tay lên đùi để đỡ. Hãy đặt tay thật nhẹ và thở đều.'],
-      ['Dễ hơn, khó hơn', 'Dễ hơn: chỉ trượt xuống một nửa. Khó hơn: giữ 40 giây.'],
+      ['Giữ 20 giây, hai lần', 'Nghỉ giữa hai lần. Dễ hơn: chỉ trượt xuống một nửa. Khó hơn: giữ 40 giây.'],
     ],
     say: 'Mình vẫn bình tĩnh được khi mọi thứ khó lên.',
     tonight: 'Giữ 20 giây, nghỉ, rồi làm lại một lần.',
   },
   'fb-calf-raise': {
     title: 'Cách tập nhón gót',
-    why: 'Bắp chân giúp bạn đi bộ, leo cầu thang và nhảy múa. Động tác nhỏ này tập cạnh chiếc ghế nào cũng được.',
+    why: 'Bắp chân khỏe giúp bạn đi bộ, leo cầu thang và nhảy múa.',
     tips: [
-      ['Cách tập', 'Vịn ghế và đứng thẳng. Nâng hai gót chân thật chậm, dừng một giây, rồi hạ xuống chậm.'],
-      ['Cảm nhận ở đâu', 'Mặt sau của cẳng chân.'],
-      ['Lỗi hay gặp', 'Nhún lên nhún xuống thật nhanh. Tập chậm thì mới có tác dụng.'],
-      ['Dễ hơn, khó hơn', 'Dễ hơn: vịn ghế bằng cả hai tay. Khó hơn: đứng từng chân một.'],
+      ['Vịn vào ghế', 'Đứng thẳng, hai bàn chân chạm sàn.'],
+      ['Nâng hai gót chân thật chậm', 'Dừng một giây ở điểm cao nhất.'],
+      ['Hạ xuống chậm', 'Đưa hai gót chân về lại sàn.'],
+      [
+        'Kiểm tra tư thế',
+        'Đừng nhún lên nhún xuống: tập chậm mới có tác dụng. Bạn nên thấy mỏi ở mặt sau cẳng chân.',
+      ],
+      ['Nhón gót 12 lần', 'Dễ hơn: vịn ghế bằng cả hai tay. Khó hơn: đứng từng chân một.'],
     ],
     say: 'Bước nhỏ vẫn đưa mình lên cao.',
     tonight: 'Tập 12 lần trong lúc đánh răng.',

@@ -7,10 +7,17 @@
 .guide h1 { margin-top: 6px; font-size: clamp(36px, 4.6vw, 54px); }
 .why { max-width: 44em; margin-top: 8px; font-size: 20px; }
 .columns { display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr); gap: 14px; margin-top: 20px; }
-.tips { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.tips li { padding: 18px 20px; border-radius: 22px; background: var(--paper); color: var(--ink); }
-.tips h2 { margin-bottom: 6px; font-size: 22px; }
-.guide aside { display: grid; gap: 14px; }
+
+/* The steps, from top to bottom. A line joins the numbers. */
+.tips { padding: 20px 24px; border-radius: 22px; background: var(--paper); color: var(--ink); }
+.tips li { position: relative; display: flex; gap: 16px; padding-bottom: 18px; }
+.tips li:last-child { padding-bottom: 0; }
+.tips li:not(:last-child)::before { content: ''; position: absolute; top: 36px; bottom: 0; left: 17px; width: 2px; background: color-mix(in srgb, var(--ink) 22%, transparent); }
+.tips .number { width: 36px; height: 36px; margin: 0; background: var(--light); font-size: 19px; }
+.tips h2 { padding-top: 5px; font-size: 22px; }
+.tips p { margin-top: 2px; }
+
+.guide aside { display: grid; align-content: start; gap: 14px; }
 .say, .tonight { position: relative; padding: 18px 20px; border-radius: 22px; }
 .say { background: var(--light); color: var(--ink); }
 .say q { display: block; margin-top: 4px; font-size: 24px; font-weight: 700; line-height: 1.22; }
@@ -27,20 +34,15 @@
 .next svg { flex: none; width: 22px; fill: none; stroke: currentColor; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s; }
 .next:hover svg { transform: translateX(4px); }
 
-/* A guide with six tips spreads over three columns, so there is less to scroll. */
-@media (min-width: 1021px) {
-  .columns:has(li:nth-child(5)) { grid-template-columns: 1fr; }
-  .columns:has(li:nth-child(5)) .tips { grid-template-columns: repeat(3, 1fr); }
-  .columns:has(li:nth-child(5)) aside { grid-template-columns: 1fr 1fr; }
-}
-
 @media (max-width: 1020px) {
   .columns { grid-template-columns: 1fr; }
   .guide aside { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 640px) {
-  .tips, .guide aside { grid-template-columns: 1fr; gap: 10px; }
+  .guide aside { grid-template-columns: 1fr; gap: 10px; }
+  .tips { padding: 16px; }
+  .tips li { gap: 12px; }
   .columns { gap: 10px; }
   .why { font-size: 18px; }
   .next { margin-left: 0; }

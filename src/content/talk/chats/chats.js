@@ -46,7 +46,7 @@ const GUIDE_TOPICS = {
   ],
   vilect: [
     [['What is one small step?', 'Một bước nhỏ là gì?', '一小步是什么？'], (words) => words.tonight],
-    [['What do people forget?', 'Người ta hay quên điều gì?', '大家常忘记什么？'], tipOf(1)],
+    [['What is step two?', 'Bước hai là gì?', '第二步是什么？'], tipOf(1)],
   ],
   sherry: [[['Tell me your favourite part', 'Kể đoạn bạn thích nhất đi', '说说你最喜欢的一段'], tipOf(2)]],
   cheryl: [

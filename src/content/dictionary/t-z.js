@@ -343,4 +343,9 @@ defineWords([
   ['your', 'của bạn; của các bạn', '你的 (nǐ de); 你们的; 您的'],
   ['yourself', 'chính bạn; bản thân bạn; bản thân; tự; tự mình', '你自己 (nǐ zìjǐ); 自己; 亲自'],
   ['zero', 'số không; không', '零 (líng); 零点'],
+  ['unclear', 'chưa rõ; không rõ', '不清楚 (bù qīngchu)'],
+  ['unwell', 'không khỏe', '不舒服 (bù shūfu)'],
+  ['tomato', 'cà chua', '番茄 (fānqié); 西红柿'],
+  ['wednesday', 'thứ Tư', '星期三 (xīngqīsān); 周三'],
+  ['thirsty', 'khát; khát nước', '口渴 (kǒukě)'],
 ]);

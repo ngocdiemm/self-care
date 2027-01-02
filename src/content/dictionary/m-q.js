@@ -405,4 +405,9 @@ defineWords([
   ['quiet', 'yên tĩnh; im lặng; yên ắng; yên; yên lặng; lặng', '安静 (ānjìng); 宁静; 安; 平'],
   ['quiet hours', 'giờ yên tĩnh', '安静时间 (ānjìng shíjiān)'],
   ['qipao', 'sườn xám', '旗袍 (qípáo)'],
+  ['match', 'hợp; khớp', '搭配 (dāpèi); 相配'],
+  ['nearby', 'gần đó; ở gần', '附近 (fùjìn)'],
+  ['must-haves', 'điều bắt buộc; thứ phải có', '必备条件 (bìbèi tiáojiàn)'],
+  ['proper', 'đúng; tử tế', '合适的 (héshì de); 像样的'],
+  ['onto', 'lên; lên trên', '到……上 (dào … shàng)'],
 ]);

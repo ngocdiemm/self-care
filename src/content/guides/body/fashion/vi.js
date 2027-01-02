@@ -1,31 +1,28 @@
 translateGuides('vi', {
   'wear-shape': {
     title: 'Cách mặc đẹp cho dáng đồng hồ cát, đùi đầy đặn',
-    why: 'Vòng eo của bạn vốn đã là điểm nhấn. Đồ đẹp là đồ đi theo eo và để vải rơi thoải mái qua đùi. Không cần mặc váy.',
+    why: 'Bạn sẽ biết chọn đồ khoe được eo mà đùi vẫn thoải mái.',
     tips: [
       [
-        'Khoe vòng eo',
-        'Sơ vin vạt trước, thêm thắt lưng mảnh, hoặc chọn áo ngắn vừa chạm eo. Áo rộng phủ qua hông che mất đường nét đẹp nhất của bạn.',
+        'Chọn quần cạp cao',
+        'Lấy kiểu ống rộng hoặc ống đứng. Vải nên rơi thẳng xuống từ chỗ đầy nhất của đùi.',
       ],
       [
-        'Cạp cao, ống rộng hoặc ống đứng',
-        'Ống quần nên rơi thẳng xuống từ chỗ đầy nhất của đùi. Chân trông dài hơn và không chỗ nào bị căng.',
+        'Thử vừa hông và đùi trước',
+        'Mua cỡ mặc thoải mái ở hai chỗ này. Nếu eo bị rộng, nhờ thợ may bóp lại.',
+      ],
+      ['Xem chất vải', 'Chọn vải trơn, dày vừa phải. Vải quá mỏng hoặc quá bóng dễ bám và lộ từng nếp gấp.'],
+      [
+        'Chọn áo cổ mở',
+        'Thử áo cổ chữ V, cổ vuông hoặc áo vạt chéo. Tránh mặc áo thùng thình với quần ống rộng.',
       ],
       [
-        'Chọn vừa đùi trước',
-        'Mua quần vừa hông và đùi trước. Nếu eo bị rộng, thợ may có thể bóp lại, sửa nhỏ và không tốn nhiều.',
-      ],
-      [
-        'Mở phần cổ áo',
-        'Cổ chữ V, cổ vuông và áo vạt chéo kéo ánh nhìn lên trên và cân lại phần hông. Áo thùng thình đi với quần rộng dễ che mất cả dáng.',
-      ],
-      [
-        'Chọn vải có độ rủ',
-        'Vải trơn, dày vừa lướt nhẹ qua đùi. Vải quá mỏng hoặc quá bóng dễ bám và lộ từng nếp gấp.',
+        'Để lộ vòng eo',
+        'Sơ vin vạt áo trước hoặc đeo thắt lưng mảnh. Bạn cũng có thể mặc áo ngắn vừa chạm eo.',
       ],
       [
         'Ngồi thử trước khi mua',
-        'Trong phòng thử, hãy ngồi, cúi và bước lên một bậc. Nếu quần cấn hoặc tuột, là do kiểu cắt sai, không phải do cơ thể bạn.',
+        'Trong phòng thử, hãy ngồi, cúi và bước lên một bậc. Nếu quần cấn hoặc tuột, thử kiểu khác.',
       ],
     ],
     say: 'Quần áo phải vừa với mình. Mình không phải ép mình cho vừa quần áo.',
@@ -33,62 +30,55 @@ translateGuides('vi', {
   },
   'wear-rack': {
     title: 'Cách gói tủ đồ gọn trong một sào',
-    why: 'Năm áo và bốn quần đã phối được hai mươi bộ. Ít đồ mà vừa vặn vẫn hơn cả tủ đồ không vừa.',
+    why: 'Chỉ với năm áo và bốn quần vừa vặn, bạn phối được hai mươi bộ.',
     tips: [
+      ['Giữ lại đồ đang vừa', 'Mặc thử hết đồ bạn có. Chỉ treo lên sào những món đang vừa với bạn.'],
+      ['Chọn ba màu', 'Chọn hai màu trầm và một màu vui. Như vậy gần như món nào cũng phối được với nhau.'],
       [
-        'Bốn chiếc quần',
-        'Jeans ống đứng màu đậm, quần ống rộng đen, quần ống rộng màu kem và quần short may gọn. Tất cả đều cạp cao.',
+        'Treo bốn chiếc quần cạp cao',
+        'Chọn jeans ống đứng màu đậm, quần ống rộng đen, quần ống rộng màu kem và quần short may gọn.',
       ],
       [
-        'Năm chiếc áo',
-        'Một sơ mi trắng, một áo thun ôm vừa, một áo vạt chéo, một áo len mỏng và một áo có màu làm bạn mỉm cười.',
+        'Treo năm chiếc áo',
+        'Chọn sơ mi trắng, áo thun ôm vừa, áo vạt chéo, áo len mỏng và một áo có màu vui của bạn.',
       ],
-      [
-        'Ba lớp khoác',
-        'Một blazer cài ở eo, một áo khoác ngắn và một áo khoác ấm. Áo khoác ngắn giữ cho vòng eo luôn lộ ra.',
-      ],
-      [
-        'Chọn màu cùng một nhà',
-        'Chọn hai màu trầm và một màu vui. Khi đó gần như món nào trên sào cũng phối được với nhau.',
-      ],
+      ['Treo ba chiếc áo khoác', 'Chọn một blazer cài ở eo, một áo khoác ngắn và một áo khoác ấm.'],
     ],
     say: 'Mình có ít đồ hơn, và món nào mình cũng thích.',
-    tonight: 'Chỉ treo lên những món đang vừa với bạn rồi đếm xem phối được mấy bộ.',
+    tonight: 'Treo lên ba món đang vừa với bạn.',
   },
   'wear-class': {
     title: 'Mặc gì đi học',
-    why: 'Bạn sẽ ngồi hàng giờ và đi bộ nhiều. Thoải mái là trước hết, mà vẫn có thể gọn gàng.',
+    why: 'Bạn ngồi hàng giờ, đi bộ nhiều mà trông vẫn gọn gàng.',
     tips: [
-      ['Mặc bộ này', 'Jeans ống đứng cạp cao màu xanh đậm, áo thun ôm vừa và sơ mi khoác mở bên ngoài.'],
-      ['Vì sao đẹp', 'Áo thun làm lộ eo, còn sơ mi mở tạo hai đường dọc dài trên người.'],
+      ['Mặc jeans xanh đậm', 'Chọn kiểu cạp cao, ống đứng. Ngồi thử một lần xem có thoải mái không.'],
+      ['Mặc áo thun ôm vừa', 'Sơ vin vào để lộ eo. Khoác thêm một chiếc sơ mi mở cúc bên ngoài.'],
       [
-        'Hoàn thiện',
-        'Giày thể thao trắng và túi dài tới eo. Túi chạm ngang hông làm phần đó trông rộng hơn.',
+        'Mang giày thể thao và túi',
+        'Đi giày thể thao trắng. Chọn túi dài tới eo, vì túi chạm ngang hông làm hông trông rộng hơn.',
       ],
-      [
-        'Đổi một chút',
-        'Hôm nào buồn ngủ, mặc quần len ống rộng với hoodie ngắn. Êm như đồ ngủ mà trông vẫn có chủ ý.',
-      ],
+      ['Đổi bộ khi buồn ngủ', 'Mặc quần len ống rộng với hoodie ngắn. Bộ này mềm mà trông vẫn gọn.'],
     ],
     say: 'Mình trông đúng là mình, và mình sẵn sàng để học.',
     tonight: 'Để sẵn quần jeans và áo cho ngày mai lên ghế.',
   },
   'wear-present': {
     title: 'Mặc gì khi trình bày với giáo sư',
-    why: 'Bộ đồ tốt nhất để thuyết trình là bộ mà bạn quên mất mình đang mặc. Khi đó mọi chú ý dành cho ý tưởng.',
+    why: 'Bạn thấy thoải mái nên chỉ cần nghĩ đến ý tưởng, khỏi lo về quần áo.',
     tips: [
-      ['Mặc bộ này', 'Quần ống rộng cạp cao màu đen, áo vạt chéo màu kem và blazer mềm cài ở eo.'],
       [
-        'Vì sao đẹp',
-        'Một đường màu tối từ eo xuống sàn trông điềm tĩnh và cao hơn. Áo sáng màu đưa ánh nhìn về gương mặt bạn.',
+        'Mặc quần ống rộng đen',
+        'Chọn kiểu cạp cao. Một đường màu tối từ eo xuống sàn trông điềm tĩnh và cao hơn.',
       ],
+      ['Mặc áo vạt chéo màu kem', 'Màu sáng đưa ánh nhìn của mọi người về gương mặt bạn.'],
       [
-        'Hoàn thiện',
-        'Giày gót thấp hoặc giày lười mà bạn đứng được cả tiếng. Buộc tóc lại nếu bạn hay vuốt tóc lúc hồi hộp.',
+        'Thêm blazer và giày thấp',
+        'Cài blazer mềm ở eo. Đi giày gót thấp hoặc giày lười mà bạn đứng được cả tiếng.',
       ],
+      ['Buộc tóc lại', 'Làm vậy nếu bạn hay vuốt tóc lúc hồi hộp.'],
       [
-        'Mặc thử khi tập nói',
-        'Tập nói một lần với nguyên bộ đồ. Đừng bao giờ mang giày mới đúng ngày hôm đó.',
+        'Tập nói với nguyên bộ đồ',
+        'Mặc bộ này và nói thử một lần. Đừng bao giờ mang giày mới đúng ngày hôm đó.',
       ],
     ],
     say: 'Mình thoải mái, nên giọng mình có thể rõ ràng.',
@@ -96,80 +86,63 @@ translateGuides('vi', {
   },
   'wear-interview': {
     title: 'Mặc gì đi phỏng vấn',
-    why: 'Bạn muốn họ nhớ điều bạn nói. Đồ sạch sẽ, đơn giản và vừa vặn là đủ để làm việc đó.',
+    why: 'Đồ sạch sẽ, đơn giản và vừa vặn giúp họ nhớ điều bạn nói.',
     tips: [
-      ['Mặc bộ này', 'Một bộ suit quần màu xanh navy hoặc xám, ống đứng, đi với áo trơn sáng màu.'],
-      ['Vì sao đẹp', 'Trên dưới cùng màu tạo thành một đường dài. Chiếc cúc áo khoác đánh dấu vòng eo.'],
+      ['Chọn suit xanh navy hoặc xám', 'Lấy quần ống đứng và áo khoác cùng màu.'],
+      ['Mặc áo trơn sáng màu', 'Mặc bên trong áo khoác. Cài cúc áo khoác để thấy rõ vòng eo.'],
       [
-        'Hoàn thiện',
-        'Bông tai nhỏ, giày kín mũi và túi đựng vừa một tập hồ sơ. Là hơi quần từ tối hôm trước.',
+        'Thêm giày, bông tai và túi',
+        'Mang giày kín mũi và bông tai nhỏ. Cầm theo túi đựng vừa một tập hồ sơ.',
       ],
       [
-        'Để ý môi trường',
-        'Nếu là văn phòng sáng tạo, đổi áo khoác thành áo len gọn. Khi chưa chắc, hãy mặc chỉn chu hơn họ một bậc.',
+        'Chỉnh theo văn phòng',
+        'Nếu là nơi làm sáng tạo, đổi áo khoác thành áo len gọn. Khi chưa chắc, hãy mặc chỉn chu hơn họ một chút.',
       ],
+      ['Là hơi quần', 'Làm từ tối hôm trước, rồi treo sẵn cả bộ lên.'],
     ],
     say: 'Mình ăn mặc chỉn chu vì mình tôn trọng công việc của mình.',
     tonight: 'Mặc thử bộ suit, ngồi xuống và xem có chỗ nào bị căng không.',
   },
   'wear-weekend': {
     title: 'Mặc gì đi cà phê, dạo cuối tuần',
-    why: 'Đồ cuối tuần là để đi dạo, cười và ăn thêm một miếng bánh. Mềm mại, dễ chịu mà eo vẫn còn đó.',
+    why: 'Bạn có một bộ mềm mại, dễ chịu để đi dạo, cười và ăn bánh.',
     tips: [
-      ['Mặc bộ này', 'Quần ống rộng màu kem, áo len ngắn có màu và giày thể thao.'],
+      ['Mặc quần ống rộng màu kem', 'Ống rộng giúp đùi bạn cử động thoải mái.'],
+      ['Mặc áo len ngắn có màu', 'Chọn áo dừng đúng chỗ cạp quần bắt đầu. Chân bạn sẽ trông dài hơn.'],
       [
-        'Vì sao đẹp',
-        'Áo len ngắn dừng đúng chỗ cạp quần bắt đầu, nên chân trông dài hơn. Ống rộng cho đùi thoải mái.',
+        'Thêm giày thể thao và phụ kiện',
+        'Mang túi đeo vai nhỏ, kính râm và một chiếc kẹp tóc. Một món lấp lánh là đủ.',
       ],
-      ['Hoàn thiện', 'Một chiếc kẹp tóc, túi đeo vai nhỏ và kính râm. Một món lấp lánh là đủ.'],
-      [
-        'Đổi một chút',
-        'Thử quần short hơi xòe, dài tới giữa đùi. Gấu bó thì cấn vào chân, gấu rộng thì bay nhẹ.',
-      ],
+      ['Đổi sang quần short', 'Chọn quần rộng, hơi xòe, dài tới giữa đùi. Gấu bó sẽ cấn vào chân.'],
     ],
     say: 'Mình mặc cho ngày mà mình muốn có.',
     tonight: 'Chọn một màu vui cho cuối tuần này.',
   },
   'wear-date': {
     title: 'Mặc gì đi hẹn hò',
-    why: 'Bạn không cần đầm mới thấy mình xinh. Hãy mặc đồ để bạn ăn, đi dạo và cười thoải mái.',
+    why: 'Bạn thấy mình xinh mà vẫn ăn, đi dạo và cười thoải mái.',
     tips: [
-      [
-        'Mặc bộ này',
-        'Quần ống rộng màu tối bằng satin mềm, áo vạt chéo ôm vừa màu đỏ hoặc hồng và thắt lưng mảnh.',
-      ],
-      [
-        'Vì sao đẹp',
-        'Áo vạt chéo đi theo đường cong, còn satin tối màu chuyển động nhẹ nhàng. Màu sắc nằm hết gần nụ cười của bạn.',
-      ],
-      [
-        'Hoàn thiện',
-        'Bông tai dài, túi nhỏ và đôi giày đi bộ được thật. Mang theo áo khoác mỏng cho lúc về.',
-      ],
-      [
-        'Đổi một chút',
-        'Hẹn ban ngày thì mặc jeans ống đứng với cùng chiếc áo đó. Trông thư thả mà không cẩu thả.',
-      ],
+      ['Mặc quần satin màu tối', 'Chọn vải mềm và ống rộng.'],
+      ['Mặc áo đỏ hoặc hồng', 'Chọn áo vạt chéo ôm vừa. Đeo thắt lưng mảnh ở eo.'],
+      ['Chọn giày đi bộ được', 'Đeo thêm bông tai dài và túi nhỏ. Mang theo áo khoác mỏng cho lúc về.'],
+      ['Đổi bộ khi hẹn ban ngày', 'Mặc jeans ống đứng với cùng chiếc áo đó.'],
     ],
     say: 'Mình đến với chính con người mình, vậy là đủ xinh rồi.',
-    tonight: 'Chọn bông tai trước, rồi phối đồ theo đó.',
+    tonight: 'Chọn đôi bông tai bạn muốn đeo.',
   },
   'wear-party': {
     title: 'Mặc gì đi tiệc, đi đám cưới',
-    why: 'Jumpsuit hay một bộ lụa cũng lộng lẫy như đầm dạ hội. Mà còn nhảy được nữa.',
+    why: 'Bạn có một bộ đồ thật lộng lẫy mà vẫn nhảy được.',
     tips: [
-      ['Mặc bộ này', 'Jumpsuit ống rộng, cổ chữ V, có thắt lưng, màu xanh ngọc, đỏ rượu hoặc xanh đậm.'],
       [
-        'Vì sao đẹp',
-        'Một màu từ vai xuống sàn làm bạn trông cao hơn. Thắt lưng đưa vòng eo vào giữa câu chuyện.',
+        'Chọn jumpsuit ống rộng',
+        'Tìm kiểu cổ chữ V màu xanh ngọc, đỏ rượu hoặc xanh đậm. Một màu từ trên xuống giúp bạn trông cao hơn.',
       ],
+      ['Hoặc mặc một bộ lụa', 'Nếu không có jumpsuit, mặc sơ mi lụa với quần ống rộng cùng màu.'],
+      ['Thêm thắt lưng, giày gót vuông', 'Đeo thắt lưng ở eo. Thêm bông tai vàng và ví cầm tay nhỏ.'],
       [
-        'Hoàn thiện',
-        'Bông tai vàng, ví cầm tay nhỏ và giày gót vuông. Nếu đi đám cưới, hãy hỏi quy định trang phục và nhường màu trắng cho cô dâu chú rể.',
-      ],
-      [
-        'Đổi một chút',
-        'Không có jumpsuit? Áo sơ mi lụa với quần ống rộng cùng màu cũng cho đường dài như vậy.',
+        'Hỏi trang phục nếu đi đám cưới',
+        'Hỏi cô dâu chú rể hoặc gia đình xem nên mặc gì. Nhường màu trắng cho cô dâu chú rể.',
       ],
     ],
     say: 'Mình mặc quần vẫn tỏa sáng.',
@@ -177,26 +150,19 @@ translateGuides('vi', {
   },
   'wear-weather': {
     title: 'Mặc gì khi trời quá nóng hoặc quá lạnh',
-    why: 'Thời tiết là thứ duy nhất bạn không cãi được. Mặc cho hợp trời trước, rồi mới làm đẹp.',
+    why: 'Trời nóng hay lạnh, bạn vẫn dễ chịu và vẫn đẹp.',
     tips: [
-      [
-        'Ngày nóng',
-        'Quần vải lanh rộng hoặc short xòe với áo mỏng không tay. Không khí lưu thông quanh chân nên bạn mát hơn.',
-      ],
+      ['Xem thời tiết', 'Xem nhiệt độ ngày mai rồi mới chọn đồ.'],
+      ['Mặc đồ rộng khi trời nóng', 'Chọn quần vải lanh rộng hoặc short xòe với áo mỏng không tay.'],
       [
         'Chống cọ xát đùi',
-        'Mặc thêm quần đùi mỏng bên trong hoặc dùng thỏi chống cọ xát. Đùi chạm nhau là bình thường, còn da đau rát thì không cần phải chịu đựng.',
+        'Mặc thêm quần đùi mỏng, hơi dài bên trong hoặc dùng thỏi chống cọ xát. Đùi chạm nhau là bình thường, nhưng bạn không cần chịu đau rát.',
       ],
-      [
-        'Ngày lạnh',
-        'Quần len ống rộng mặc ngoài legging mỏng, áo len ôm vừa và áo khoác có đai. Chiếc đai giữ dáng cho bạn dưới nhiều lớp áo.',
-      ],
-      [
-        'Giữ ấm đúng chỗ',
-        'Khăn quàng, tất ấm và bốt cổ ngắn dưới ống quần có ích hơn là thêm một chiếc áo len dày.',
-      ],
+      ['Mặc quần len khi trời lạnh', 'Chọn ống rộng và mặc legging mỏng bên trong.'],
+      ['Thêm áo len và áo khoác', 'Mặc áo len ôm vừa. Chọn áo khoác có đai để vẫn thấy dáng.'],
+      ['Giữ ấm cổ và chân', 'Quàng khăn, đi tất ấm và mang bốt cổ ngắn dưới ống quần.'],
     ],
     say: 'Mình có thể thoải mái mà vẫn là mình.',
-    tonight: 'Xem thời tiết ngày mai và treo sẵn một bộ hoàn chỉnh lên cửa.',
+    tonight: 'Treo sẵn một bộ hoàn chỉnh cho ngày mai lên cửa.',
   },
 });

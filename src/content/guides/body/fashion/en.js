@@ -2,31 +2,31 @@ defineGuides('body', 'fashion', [
   {
     id: 'wear-shape',
     title: 'How to dress an hourglass shape with fuller thighs',
-    why: 'Your waist is already the star. Good clothes follow it, and let the fabric fall freely over your thighs. No skirt needed.',
+    why: 'You learn to pick clothes that show your waist and feel loose on your thighs.',
     tips: [
       [
-        'Show the waist',
-        'Tuck in the front of your top, add a slim belt, or choose a top that ends at the waist. A long loose top hides your best line.',
+        'Choose high-waist trousers',
+        'Pick wide or straight legs. The fabric should fall straight down from the fullest part of your thigh.',
       ],
       [
-        'High waist, wide or straight leg',
-        'The leg should fall straight down from the fullest part of your thigh. Your legs look longer, and nothing pulls.',
+        'Fit your hips and thighs first',
+        'Buy the size that is comfortable there. If the waist is loose, ask a tailor to take it in.',
       ],
       [
-        'Fit the thigh first',
-        'Buy trousers that sit well on your hips and thighs. If the waist is loose, a tailor can take it in, which is a small and cheap repair.',
+        'Check the fabric',
+        'Choose smooth, medium-weight fabric. Very thin or shiny fabric clings and shows every fold.',
       ],
       [
-        'Open the neckline',
-        'V-necks, square necks and wrap tops lead the eye up and balance your hips. Boxy tops with wide trousers can hide the whole shape.',
+        'Add an open neckline',
+        'Try a V-neck, a square neck or a wrap top. Avoid boxy tops with wide trousers.',
       ],
       [
-        'Choose fabric that hangs',
-        'Smooth, medium-weight fabric skims the thigh. Very thin or shiny fabric clings and shows every fold.',
+        'Show your waist',
+        'Tuck in the front of your top or add a slim belt. Or wear a top that ends at the waist.',
       ],
       [
-        'Sit down before you buy',
-        'Sit, bend and climb one step in the fitting room. If it pinches or slides down, it is the wrong cut, not the wrong body.',
+        'Sit before you buy',
+        'Sit, bend and climb one step in the fitting room. If it pinches or slides down, try another cut.',
       ],
     ],
     say: 'Clothes should fit me. I do not have to fit them.',
@@ -35,42 +35,46 @@ defineGuides('body', 'fashion', [
   {
     id: 'wear-rack',
     title: 'How to build a small wardrobe on one rack',
-    why: 'Five tops and four bottoms already make twenty outfits. Fewer clothes that fit are better than a full wardrobe that does not.',
+    why: 'With five tops and four bottoms that fit, you can make twenty outfits.',
     tips: [
       [
-        'Four bottoms',
-        'Dark straight jeans, black wide trousers, cream wide trousers and tailored shorts. All with a high waist.',
+        'Keep only clothes that fit',
+        'Try on everything you own. Put only the pieces that fit you today on the rack.',
       ],
       [
-        'Five tops',
-        'A white shirt, a fitted tee, a wrap top, a thin knit and one top in a colour that makes you smile.',
+        'Choose three colours',
+        'Pick two calm colours and one happy colour. Then almost everything goes together.',
       ],
       [
-        'Three layers',
-        'A blazer that closes at the waist, a short jacket and a warm coat. Short jackets keep your waist in view.',
+        'Hang four high-waist bottoms',
+        'Choose dark straight jeans, black wide trousers, cream wide trousers and tailored shorts.',
       ],
       [
-        'Keep to one colour family',
-        'Choose two calm colours and one happy colour. Then almost everything on the rack goes together.',
+        'Hang five tops',
+        'Choose a white shirt, a fitted tee, a wrap top, a thin knit and one top in your happy colour.',
       ],
+      ['Hang three layers', 'Choose a blazer that closes at the waist, a short jacket and a warm coat.'],
     ],
     say: 'I own less, and I like all of it.',
-    tonight: 'Hang up only the pieces that fit you today and count the outfits.',
+    tonight: 'Hang up three pieces that fit you today.',
   },
   {
     id: 'wear-class',
     title: 'What to wear to class',
-    why: 'You will sit for hours and walk a lot. Comfort comes first, and it can still look sharp.',
+    why: 'You can sit for hours, walk a lot and still look neat.',
     tips: [
-      ['Wear this', 'High-waist straight jeans in dark blue, a fitted tee and an open shirt on top.'],
-      ['Why it works', 'The tee shows your waist, and the open shirt draws two long lines down the body.'],
       [
-        'Finish it',
-        'White sneakers and a bag that ends at the waist. A bag that hits your hip makes that part look wider.',
+        'Start with dark blue jeans',
+        'Choose a high waist and straight legs. Sit down once to check they are comfortable.',
+      ],
+      ['Add a fitted tee', 'Tuck it in to show your waist. Wear an open shirt on top.'],
+      [
+        'Put on sneakers and a bag',
+        'Wear white sneakers. Choose a bag that ends at your waist, because one at your hips makes them look wider.',
       ],
       [
-        'Change it up',
-        'On sleepy days, wear wide knit trousers with a short hoodie. It feels like pyjamas and looks like a plan.',
+        'Change it on sleepy days',
+        'Wear wide knit trousers with a short hoodie. It is soft and still looks neat.',
       ],
     ],
     say: 'I look like myself, and I am ready to learn.',
@@ -79,21 +83,22 @@ defineGuides('body', 'fashion', [
   {
     id: 'wear-present',
     title: 'What to wear to present to your professor',
-    why: 'The best outfit for speaking is one you forget about. Then all your attention goes to your idea.',
+    why: 'You feel comfortable, so you can think about your idea and not your clothes.',
     tips: [
       [
-        'Wear this',
-        'Black high-waist wide trousers, a cream wrap top and a soft blazer that closes at the waist.',
+        'Start with black wide trousers',
+        'Choose a high waist. One dark line from waist to floor looks calm and tall.',
       ],
+      ['Add a cream wrap top', 'The light colour brings people’s eyes to your face.'],
       [
-        'Why it works',
-        'One dark line from waist to floor looks calm and tall. The light top brings people to your face.',
+        'Add a blazer and low shoes',
+        'Close the soft blazer at your waist. Wear low heels or loafers you can stand in for an hour.',
       ],
+      ['Tie your hair back', 'Do this if you touch your hair when you are nervous.'],
       [
-        'Finish it',
-        'Low heels or loafers you can stand in for an hour. Tie your hair back if you touch it when you are nervous.',
+        'Practise in the full outfit',
+        'Give your talk once in these clothes. Never wear new shoes on the day itself.',
       ],
-      ['Do a rehearsal in it', 'Practise once in the full outfit. Never wear new shoes on the day itself.'],
     ],
     say: 'I am comfortable, so my voice can be clear.',
     tonight: 'Say your first sentence aloud while you wear the outfit.',
@@ -101,21 +106,19 @@ defineGuides('body', 'fashion', [
   {
     id: 'wear-interview',
     title: 'What to wear to an interview',
-    why: 'You want them to remember what you said. Clean, simple and well fitted does that job.',
+    why: 'Clean, simple clothes that fit help people remember what you said.',
     tips: [
-      ['Wear this', 'A trouser suit in navy or grey, with straight legs and a plain light top.'],
+      ['Choose a navy or grey suit', 'Pick trousers with straight legs and a jacket in the same colour.'],
+      ['Add a plain light top', 'Wear it under the jacket. Close the jacket button to mark your waist.'],
       [
-        'Why it works',
-        'The same colour on top and below makes one long line. The jacket button marks your waist.',
+        'Add shoes, earrings and a bag',
+        'Wear closed shoes and small earrings. Take a bag that holds a folder.',
       ],
       [
-        'Finish it',
-        'Small earrings, closed shoes and a bag that holds a folder. Steam the trousers the night before.',
+        'Match the office',
+        'For a creative office, change the jacket for a neat knit. If you are not sure, dress one step smarter.',
       ],
-      [
-        'Read the place',
-        'For a creative office, change the jacket for a neat knit. When you are not sure, go one step smarter than the team.',
-      ],
+      ['Steam the trousers', 'Do it the night before, then hang up the whole outfit.'],
     ],
     say: 'I dressed with care because I respect my own work.',
     tonight: 'Try the suit on, sit down and check that nothing pulls.',
@@ -123,17 +126,20 @@ defineGuides('body', 'fashion', [
   {
     id: 'wear-weekend',
     title: 'What to wear for coffee and weekends',
-    why: 'Weekend clothes are for walking, laughing and one more cake. Soft and easy, with your waist still there.',
+    why: 'You get a soft, easy outfit for walking, laughing and eating cake.',
     tips: [
-      ['Wear this', 'Cream wide trousers, a short coloured knit and sneakers.'],
+      ['Start with cream wide trousers', 'The wide legs give your thighs room to move.'],
       [
-        'Why it works',
-        'The short knit ends where the trousers begin, so your legs look longer. The wide leg gives your thighs room.',
+        'Add a short coloured knit',
+        'Choose one that ends where the trousers begin. Your legs will look longer.',
       ],
-      ['Finish it', 'A hair clip, a small shoulder bag and sunglasses. One bling thing is enough.'],
       [
-        'Change it up',
-        'Try shorts with a little flare that end mid-thigh. Tight hems cut into the leg, and loose ones float.',
+        'Add sneakers and small things',
+        'Take a small shoulder bag, sunglasses and a hair clip. One shiny piece is enough.',
+      ],
+      [
+        'Try shorts for a change',
+        'Choose loose, flared shorts that end mid-thigh. Tight hems cut into the leg.',
       ],
     ],
     say: 'I dress for the day I want to have.',
@@ -142,42 +148,36 @@ defineGuides('body', 'fashion', [
   {
     id: 'wear-date',
     title: 'What to wear on a date',
-    why: 'You do not need a dress to feel lovely. Wear something you can eat, walk and laugh in.',
+    why: 'You feel lovely in clothes that let you eat, walk and laugh.',
     tips: [
-      ['Wear this', 'Dark wide trousers in soft satin, a fitted wrap top in red or pink and a slim belt.'],
+      ['Start with dark satin trousers', 'Choose soft fabric and wide legs.'],
+      ['Add a red or pink top', 'Wear a fitted wrap top. Put a slim belt at your waist.'],
       [
-        'Why it works',
-        'The wrap top follows your curves, and the dark satin moves softly. All the colour is near your smile.',
+        'Add shoes you can walk in',
+        'Take long earrings and a small bag too. Bring a light jacket for the way home.',
       ],
-      [
-        'Finish it',
-        'Long earrings, a small bag and shoes you can really walk in. Bring a light jacket for the way home.',
-      ],
-      [
-        'Change it up',
-        'For a daytime date, wear straight jeans with the same top. It looks relaxed but not careless.',
-      ],
+      ['Change it for daytime', 'Wear straight jeans with the same top.'],
     ],
     say: 'I came as myself, and that is lovely enough.',
-    tonight: 'Choose the earrings first, then build the outfit around them.',
+    tonight: 'Choose the earrings you want to wear.',
   },
   {
     id: 'wear-party',
     title: 'What to wear to a party or a wedding',
-    why: 'A jumpsuit or a silky set is as festive as a gown. And you can dance in it.',
+    why: 'You get a festive outfit that you can also dance in.',
     tips: [
-      ['Wear this', 'A wide-leg jumpsuit with a V-neck and a belt, in emerald, wine or deep blue.'],
       [
-        'Why it works',
-        'One colour from shoulder to floor makes you look tall. The belt puts your waist in the middle of the story.',
+        'Choose a wide-leg jumpsuit',
+        'Look for a V-neck in emerald, wine or deep blue. One colour makes you look taller.',
       ],
       [
-        'Finish it',
-        'Gold earrings, a small clutch and block heels. For a wedding, ask about the dress code and leave white to the couple.',
+        'Or wear a silky set',
+        'If you have no jumpsuit, wear a silky shirt with wide trousers in the same colour.',
       ],
+      ['Add a belt and block heels', 'Put the belt at your waist. Add gold earrings and a small clutch.'],
       [
-        'Change it up',
-        'No jumpsuit? A silky shirt with wide trousers in the same colour gives the same long line.',
+        'Check the wedding dress code',
+        'Ask the couple or the family what to wear. Leave white to the couple.',
       ],
     ],
     say: 'I can shine in trousers.',
@@ -186,26 +186,19 @@ defineGuides('body', 'fashion', [
   {
     id: 'wear-weather',
     title: 'What to wear on very hot or cold days',
-    why: 'Weather is the one thing you cannot argue with. Dress for it first, then make it pretty.',
+    why: 'You stay comfortable in the heat or cold and still look nice.',
     tips: [
+      ['Check the weather', 'Look at tomorrow’s temperature before you choose your clothes.'],
+      ['Wear loose clothes when hot', 'Choose linen trousers or flared shorts with a light sleeveless top.'],
       [
-        'On a hot day',
-        'Loose linen trousers or flared shorts with a light sleeveless top. Air moves around your legs, and you stay cool.',
+        'Protect your thighs from rubbing',
+        'Wear thin, longer undershorts or use an anti-chafing stick. Thighs that touch are normal, but do not just accept sore skin.',
       ],
-      [
-        'Stop thigh rubbing',
-        'Wear thin, longer undershorts or use an anti-chafing stick. Thighs that touch are normal, and sore skin is not something to put up with.',
-      ],
-      [
-        'On a cold day',
-        'Wide wool trousers with thin leggings under them, a fitted knit and a coat with a belt. The belt keeps your shape under the layers.',
-      ],
-      [
-        'Keep warm parts warm',
-        'A scarf, warm socks and ankle boots under the trousers do more than one more thick jumper.',
-      ],
+      ['Wear wool trousers when cold', 'Choose wide legs and put thin leggings under them.'],
+      ['Add a knit and a coat', 'Wear a fitted knit. Choose a coat with a belt to keep your shape.'],
+      ['Cover your neck and feet', 'Wear a scarf, warm socks and ankle boots under your trousers.'],
     ],
     say: 'I can be comfortable and still look like me.',
-    tonight: 'Check tomorrow’s weather and hang one full outfit on the door.',
+    tonight: 'Hang one full outfit for tomorrow on the door.',
   },
 ]);

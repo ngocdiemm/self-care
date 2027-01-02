@@ -324,4 +324,8 @@ defineWords([
   ['during', 'trong; trong suốt', '在……期间 (zài … qījiān); 期间'],
   ['duty', 'nghĩa vụ; nhiệm vụ', '责任 (zérèn); 义务'],
   ['dye', 'nhuộm; thuốc nhuộm', '染 (rǎn); 染发; 染料'],
+  ['condom', 'bao cao su', '避孕套 (bìyùntào); 安全套'],
+  ['decorate', 'trang trí', '装饰 (zhuāngshì); 布置'],
+  ['complaint', 'lời phàn nàn', '抱怨 (bàoyuàn)'],
+  ['cloudy', 'nhiều mây; âm u', '多云 (duōyún)'],
 ]);

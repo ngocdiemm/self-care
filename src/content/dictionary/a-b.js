@@ -332,4 +332,11 @@ defineWords([
   ['bye', 'tạm biệt; tạm biệt nhé', '再见 (zàijiàn)'],
   ['ao dai', 'áo dài', '奥黛 (àodài)'],
   ['blossoms', 'hoa nở; hoa', '花朵 (huāduǒ); 花'],
+  ['bake', 'nướng; nướng bánh', '烘焙 (hōngbèi); 烤'],
+  ['activity', 'hoạt động', '活动 (huódòng)'],
+  ['beats', 'tốt hơn; đập', '胜过 (shèngguò); 跳动'],
+  ['aside', 'sang một bên; để riêng', '一边 (yìbiān)'],
+  ['bounce', 'nhún; nảy', '弹动 (tándòng); 弹'],
+  ['banana', 'chuối', '香蕉 (xiāngjiāo)'],
+  ['brightening', 'làm sáng da', '提亮 (tíliàng)'],
 ]);

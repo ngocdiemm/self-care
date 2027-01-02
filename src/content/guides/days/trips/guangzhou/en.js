@@ -5,27 +5,27 @@ defineGuides(
     {
       id: 'trip-gz-plan',
       title: 'How to get ready for Guangzhou',
-      why: 'Guangzhou is big, warm and easy to love. An hour of preparation at home saves you a day of small problems there.',
+      why: 'One hour of preparation at home saves you many small problems in Guangzhou.',
       tips: [
         [
           'Choose your month',
           'October to December is usually dry and mild. Summer is hot, wet and stormy, so plan slow afternoons inside.',
         ],
         [
-          'Look out for the Canton Fair',
-          'This huge trade fair takes place in spring and in autumn. Hotels fill up and cost more, so check its dates before you book.',
-        ],
-        [
-          'Set up payment at home',
-          'Install Alipay or WeChat Pay, add your bank card and confirm your passport before you fly. Bring a second card and a little cash.',
-        ],
-        [
-          'Prepare your phone',
-          'Some apps and websites you use every day may not open there. Download a map, a translator and your hotel address in Chinese.',
+          'Check the Canton Fair dates',
+          'This big trade fair is in spring and autumn, when hotels fill up and cost more. Check its dates before you book.',
         ],
         [
           'Check the entry rules',
-          'Visa rules depend on your passport and they change. Read the page of the Chinese embassy, not an old blog.',
+          'Visa rules depend on your passport, and they change. Read the Chinese embassy page, not an old blog.',
+        ],
+        [
+          'Set up payment at home',
+          'Install Alipay or WeChat Pay, add your card and confirm your passport before you fly. Bring a second card and some cash.',
+        ],
+        [
+          'Prepare your phone',
+          'Some of your usual apps and websites may not open there. Download a map, a translator and your hotel address in Chinese.',
         ],
       ],
       say: 'I prepare a little, and then I let the city surprise me.',
@@ -34,28 +34,25 @@ defineGuides(
     {
       id: 'trip-gz-days',
       title: 'How to spend three days in Guangzhou',
-      why: 'Three days are enough for old lanes, good food and one night by the river. You do not have to see everything.',
+      why: 'In three days you can see old lanes, eat well and enjoy the river at night.',
       tips: [
         [
-          'Day one, the old west',
-          'Start early at the Chen Clan Ancestral Hall, with its carved roofs. Walk on to Yongqing Fang, and end under the big trees of Shamian Island.',
+          'Use the metro',
+          'It is quick and clean, with signs in English. Many foreign bank cards work directly at the gates.',
         ],
         [
-          'Day two, green and local',
-          'Climb the hill in Yuexiu Park to the Five Rams statue. In the afternoon, stroll along Beijing Road, where you can see the old road under glass.',
+          'Spend day one in old streets',
+          'Start early at the Chen Clan Ancestral Hall. Walk to Yongqing Fang, then end under the big trees of Shamian Island.',
         ],
         [
-          'Day three, the new city',
+          'Spend day two around Yuexiu Park',
+          'Climb the hill in the park to the Five Rams statue. Later, see the old road under glass on Beijing Road.',
+        ],
+        [
+          'Spend day three somewhere modern',
           'Visit the Guangdong Museum and the library in Zhujiang New Town. Stay until the Canton Tower lights up.',
         ],
-        [
-          'Move by metro',
-          'The metro is quick and clean, and signs are also in English. Many foreign bank cards work directly at the gates.',
-        ],
-        [
-          'Leave one empty hour a day',
-          'Sit in a tea house or a park and watch people dance. That hour is often the one you remember.',
-        ],
+        ['Keep one free hour a day', 'Sit in a tea house or a park. Rest and watch people dance.'],
       ],
       say: 'I do not collect places. I collect moments.',
       tonight: 'Choose one place for each day, and leave the rest open.',
@@ -63,27 +60,27 @@ defineGuides(
     {
       id: 'trip-gz-eat',
       title: 'How to enjoy dim sum in Guangzhou',
-      why: 'People here say “drink tea” when they mean a long, slow meal with small plates. It is a way to spend a morning together.',
+      why: 'You can order dim sum with ease and enjoy a long, slow morning together.',
       tips: [
         [
           'Go in the morning',
-          'Tea houses are liveliest from early morning until noon. On weekends you may wait, so take a number and relax.',
+          'Tea houses are liveliest from early morning until noon. On weekends, take a number and wait for your table.',
         ],
         [
-          'Begin with tea',
-          'Choose a tea first. Many people rinse their cup and bowl with the first hot tea, and you can do it too.',
+          'Choose a tea first',
+          'Many people rinse their cup and bowl with the first hot tea. You can do it too.',
         ],
         [
-          'Order four classics',
-          'Try shrimp dumplings, pork and shrimp dumplings, rice noodle rolls and egg tarts. Two or three plates a person are a good start.',
+          'Say what you cannot eat',
+          'Show a note in Chinese about your allergy or diet. Shrimp, pork and peanuts are in many dishes.',
         ],
         [
-          'Say thank you with two fingers',
-          'When somebody pours your tea, tap the table lightly with two fingers. It is a quiet local thank you.',
+          'Order four classic dishes',
+          'Try shrimp dumplings, pork and shrimp dumplings, rice noodle rolls and egg tarts. Start with two or three plates a person.',
         ],
         [
-          'Tell them what you cannot eat',
-          'Show your allergy or diet written in Chinese. Shrimp, pork and peanuts are in many dishes.',
+          'Tap the table to say thanks',
+          'When somebody pours your tea, tap the table lightly with two fingers. Local people say thank you this way.',
         ],
       ],
       say: 'I eat slowly, and I enjoy every bite.',
@@ -92,23 +89,23 @@ defineGuides(
     {
       id: 'trip-gz-old',
       title: 'How to walk through old Guangzhou',
-      why: 'The old streets have arcades, coloured glass and cats in doorways. They are best on foot, slowly and with good shoes.',
+      why: 'You see old arcades, coloured glass and cats on a slow, comfortable walk.',
       tips: [
         [
-          'Look up',
-          'The old houses reach over the pavement, so you can walk in the shade. The prettiest windows are on the second floor.',
+          'Wear light, comfortable clothes',
+          'Choose light cotton, flat shoes and a small umbrella for sun and rain. If you rent a qipao, try sitting down.',
         ],
         [
-          'Dress for heat and photos',
-          'Choose light cotton, flat shoes and a small umbrella for sun and rain. If you rent a qipao, take one you can sit down in.',
+          'Look up at the old houses',
+          'They reach over the pavement, so you can walk in the shade. Look for the prettiest windows on the second floor.',
         ],
         [
-          'Be a kind photographer',
-          'People live here. Ask before you photograph a person, and do not block a door for a picture.',
+          'Ask before you take photos',
+          'People live here, so ask before you photograph a person. Do not block a door for a picture.',
         ],
         [
           'Buy one small thing',
-          'Look for tea, a hand fan or a little embroidery. One thing with a story is better than ten without one.',
+          'Look for tea, a hand fan or a little embroidery. Choose one thing that will remind you of this walk.',
         ],
       ],
       say: 'I walk slowly, and the street tells me its story.',
@@ -117,27 +114,27 @@ defineGuides(
     {
       id: 'trip-gz-river',
       title: 'How to spend a night by the Pearl River',
-      why: 'After dark the bridges and the Canton Tower change colour. It is a beautiful evening, even if you spend nothing.',
+      why: 'You see the bridges and the Canton Tower change colour, even if you spend nothing.',
       tips: [
         [
-          'Walk before you pay',
-          'The path along the river is free and full of runners, dancers and families. Come before sunset and stay for the lights.',
+          'Tell a friend your plan',
+          'Send your hotel and your plan for the evening. In China, call 110 for the police and 120 for an ambulance.',
+        ],
+        [
+          'Walk by the river before sunset',
+          'The path is free, and many runners, dancers and families go there. Stay until the lights come on.',
+        ],
+        [
+          'Look at the tower',
+          'The best view is from across the water. If you want to go up, choose a clear day and book ahead.',
         ],
         [
           'Take a boat if you like',
-          'Night cruises start from several piers and take about an hour. Buy the ticket at the pier or in an official app, not from a stranger.',
+          'Night cruises leave from several piers and take about an hour. Buy tickets there or in an official app, not from strangers.',
         ],
         [
-          'See the tower from outside',
-          'The best view of the tower is from across the water. If you want to go up, choose a clear day and book ahead.',
-        ],
-        [
-          'Plan your way back',
+          'Go home safely',
           'Check the time of the last metro. If you take a car, order it in an app and compare the number plate.',
-        ],
-        [
-          'Keep somebody informed',
-          'Send a friend your hotel and your plan for the evening. In China, call 110 for the police and 120 for an ambulance.',
         ],
       ],
       say: 'The lights are for me too.',

@@ -2,73 +2,68 @@ defineGuides('mental', 'family', [
   {
     id: 'family-talk',
     title: 'How to talk with your parents',
-    why: 'They grew up in another world. You will not agree on everything, but you can still feel close.',
+    why: 'You can feel close to your parents, even when you do not agree.',
     tips: [
+      ['Start with an easy question', 'Ask about a recipe, a song or how they met.'],
       [
-        'Start with small talk',
-        'Ask about a recipe, a song or how they met. Easy talks make the hard ones possible.',
+        'Explain your daily life',
+        'Say “My work is online, so I look busy at home.” They often worry about what they cannot see.',
       ],
       [
-        'Explain your world',
-        '“My work is online, so I look busy at home.” They often worry about what they cannot see.',
-      ],
-      [
-        'Look for the love behind the words',
-        '“Have you eaten?” or “You are too thin” may be their way to say “I care about you”.',
+        'Listen for the care',
+        '“Have you eaten?” may mean “I care about you.” Answer warmly, like “Yes, I had soup. And you?”',
       ],
       [
         'Stay calm when you disagree',
-        '“I understand why you worry. I will think about it.” You do not have to win or give in today.',
+        'Say “I understand why you worry. I will think about it.” You do not have to decide today.',
       ],
     ],
-    say: 'We speak different languages of love.',
+    say: 'We show love in different ways.',
     tonight: 'Call home and ask one question about when they were young.',
   },
   {
     id: 'build-boundaries',
     title: 'How to build healthy boundaries',
-    why: 'A boundary is not a wall. It is a door, and you decide when it opens.',
+    why: 'Clear limits protect your time and energy, and you decide what they are.',
     tips: [
       [
-        'Follow the resentment',
-        'If you say yes and feel angry later, there was a limit you did not say. Start there.',
+        'Find what makes you angry',
+        'Think of a time you said yes and felt angry later. You need a limit there.',
       ],
       [
-        'Say no in one line',
-        '“Thank you for asking, but I can’t this time.” No long story, no invented excuse.',
+        'Choose one small limit',
+        'Start with something easy, like no messages after nine or not lending your favourite dress.',
       ],
       [
-        'Expect some discomfort',
-        'People who liked your endless yes may complain. That does not mean you are wrong.',
+        'Say no in one sentence',
+        'Say “Thank you for asking, but I can’t this time.” Do not invent an excuse.',
       ],
       [
-        'Begin with something easy',
-        'No messages after nine. No lending your favourite dress. Small limits train you for big ones.',
+        'Stay calm if they complain',
+        'Keep your limit and say the same sentence again. A complaint does not mean you are wrong.',
       ],
     ],
-    say: 'Every no protects a more important yes.',
-    tonight: 'Choose one small limit and say it to one person this week.',
+    say: 'When I say no, I keep time for what matters.',
+    tonight: 'Choose one small limit to tell one person this week.',
   },
   {
     id: 'deal-family-pressure',
     title: 'How to deal with family pressure',
-    why: '“When will you get married?” can come from love and still feel heavy. You can respect your family and keep your own life.',
+    why: 'You can respect your family and still make your own choices.',
     tips: [
       [
-        'Hear the fear behind it',
-        'Many parents ask because they worry about you. “I know you want me to be safe” can soften the talk.',
-      ],
-      [
         'Prepare one answer',
-        '“I will tell you when there is news. How is your garden?” Say it with a smile, every time.',
+        'For “When will you get married?”, practise “I will tell you when there is news. How is your garden?”',
       ],
+      ['Say it with a smile', 'Use the same answer every time they ask.'],
       [
-        'Share proof, not promises',
-        'Show them your calm life: your work, your savings, your friends. It answers more than an argument.',
+        'Show that you understand them',
+        'Many parents ask because they worry. Say “I know you want me to be safe.”',
       ],
+      ['Show them your life', 'Tell them about your work, your savings and your friends.'],
       [
-        'Choose the moment',
-        'Do not discuss big things at a full dinner table. Talk to one person, in private, when nobody is tired.',
+        'Talk to one person in private',
+        'For big topics, choose a time when nobody is tired. Avoid the full dinner table.',
       ],
     ],
     say: 'I can love them and still choose for myself.',
@@ -77,23 +72,20 @@ defineGuides('mental', 'family', [
   {
     id: 'family-ageing',
     title: 'How to care for ageing parents',
-    why: 'One day the roles begin to change. You can look after them with love and still look after yourself.',
+    why: 'You can look after your parents with love and still look after yourself.',
     tips: [
+      ['Ask before you help', 'Say “Would it help if I came with you to the doctor?” Let them decide.'],
       [
-        'Ask before you help',
-        '“Would it help if I came with you to the doctor?” They are still adults, and pride matters.',
-      ],
-      [
-        'Make simple lists',
+        'Make one health list',
         'Write down medicines, doctors, papers and phone numbers. Keep one copy at home and one on your phone.',
       ],
       [
         'Share the work',
-        'Talk with brothers, sisters and relatives about who does what. One person cannot carry it all.',
+        'Talk with brothers, sisters and relatives. Decide who does what, because one person cannot do it all.',
       ],
       [
-        'Enjoy them now',
-        'Take photos, cook together, record their stories. Not every visit has to be about health.',
+        'Enjoy time together',
+        'On some visits, do not talk about health. Take photos, cook together and record their stories.',
       ],
     ],
     say: 'I am a good daughter, even when I rest.',
@@ -103,23 +95,14 @@ defineGuides('mental', 'family', [
   {
     id: 'family-live',
     title: 'How to live with family as an adult',
-    why: 'Living with family can be warm and cheap, and a little crowded. Good habits keep the love in it.',
+    why: 'Clear rules and good habits make living with family easier and warmer.',
     tips: [
-      [
-        'Agree on the basics',
-        'Talk about bills, cleaning, guests and quiet hours. Clear rules prevent silent anger.',
-      ],
-      [
-        'Do your part without being asked',
-        'Cook on Tuesdays, pay one bill, take out the rubbish. It shows that you are a grown-up here.',
-      ],
-      [
-        'Make a private corner',
-        'A closed door, headphones or an hour in the cafe. Needing space is not a lack of love.',
-      ],
-      ['Spend good time together', 'One meal a week without phones or old arguments.'],
+      ['Agree on the house rules', 'Talk about bills, cleaning, guests and quiet hours.'],
+      ['Do your part without being asked', 'Cook on Tuesdays, pay one bill, or take out the rubbish.'],
+      ['Take some time alone', 'Close your door, wear headphones, or spend an hour in a cafe.'],
+      ['Eat together once a week', 'Put the phones away. Do not bring up old arguments.'],
     ],
     say: 'I can live at home and still have my own life.',
-    tonight: 'Do one job at home that is usually done by somebody else.',
+    tonight: 'Do one job at home that somebody else usually does.',
   },
 ]);

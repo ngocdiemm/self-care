@@ -287,4 +287,7 @@ defineWords([
   ['guilty', 'áy náy; có lỗi', '内疚 (nèijiù); 有罪'],
   ['guitar', 'đàn guitar; guitar', '吉他 (jítā)'],
   ['gym', 'phòng tập; phòng gym', '健身房 (jiànshēnfáng)'],
+  ['ex', 'người yêu cũ', '前任 (qiánrèn)'],
+  ['fried', 'chiên; rán', '炒的 (chǎo de); 油炸的'],
+  ['earphone', 'tai nghe', '耳机 (ěrjī)'],
 ]);
